@@ -1,0 +1,26 @@
+{
+  "id": "20_terrain_10",
+  "path": "terrains/20_terrain_10",
+  "name": "Desert Sand Dunes (Stepped) #10",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#E9C46A",
+      "#B88B4A",
+      "#F4A261"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 393,
+    "faces": 348,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      1.7
+    ]
+  }
+}

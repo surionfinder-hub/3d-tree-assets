@@ -1,0 +1,26 @@
+{
+  "id": "56_terrain_46",
+  "path": "terrains/56_terrain_46",
+  "name": "Volcanic Magma (Stepped) #46",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#212121",
+      "#121212",
+      "#FF5722"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 377,
+    "faces": 336,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      1.59
+    ]
+  }
+}

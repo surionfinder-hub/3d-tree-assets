@@ -1,0 +1,26 @@
+{
+  "id": "37_terrain_27",
+  "path": "terrains/37_terrain_27",
+  "name": "Marble Terrace #27",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#ECEFF1",
+      "#90A4AE",
+      "#CFD8DC"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.897
+    ]
+  }
+}

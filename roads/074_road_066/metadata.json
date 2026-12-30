@@ -1,0 +1,26 @@
+{
+  "id": "074_road_066",
+  "path": "roads/074_road_066",
+  "name": "Up/Down Slope Ramp #66",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      6.84,
+      16.237,
+      4.296
+    ]
+  }
+}

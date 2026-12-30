@@ -1,0 +1,26 @@
+{
+  "id": "098_road_090",
+  "path": "roads/098_road_090",
+  "name": "Banked Racing Turn #90",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      11.09,
+      14.174,
+      2.614
+    ]
+  }
+}

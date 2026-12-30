@@ -1,0 +1,26 @@
+{
+  "id": "19_terrain_09",
+  "path": "terrains/19_terrain_09",
+  "name": "Grass Terrace #09",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#4CAF50",
+      "#6D4C41",
+      "#8BC34A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.881
+    ]
+  }
+}

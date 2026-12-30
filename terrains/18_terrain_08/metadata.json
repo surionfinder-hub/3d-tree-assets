@@ -1,0 +1,26 @@
+{
+  "id": "18_terrain_08",
+  "path": "terrains/18_terrain_08",
+  "name": "Canyon Farmland #08",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#C96F4B",
+      "#6D4C41",
+      "#8D6E63"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.899
+    ]
+  }
+}

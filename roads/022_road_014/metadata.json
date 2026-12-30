@@ -1,0 +1,26 @@
+{
+  "id": "022_road_014",
+  "path": "roads/022_road_014",
+  "name": "Double-S Mountain #14",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      13.14,
+      21.99,
+      3.622
+    ]
+  }
+}

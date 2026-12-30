@@ -1,0 +1,26 @@
+{
+  "id": "15_terrain_05",
+  "path": "terrains/15_terrain_05",
+  "name": "Snow Glacier #05",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#F0F4F8",
+      "#607D8B",
+      "#80DEEA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.899
+    ]
+  }
+}

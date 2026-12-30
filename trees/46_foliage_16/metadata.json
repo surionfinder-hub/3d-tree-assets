@@ -1,0 +1,25 @@
+{
+  "id": "46_foliage_16",
+  "path": "trees/46_foliage_16",
+  "name": "Normal Grass Patch #16",
+  "group": "trees",
+  "category": "Grass & Bushes",
+  "palette": {
+    "primary": [
+      "#8BC34A",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 352,
+    "faces": 196,
+    "dimensions_m": [
+      1.867,
+      1.733,
+      0.756
+    ]
+  }
+}

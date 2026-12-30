@@ -1,0 +1,25 @@
+{
+  "id": "53_foliage_23",
+  "path": "trees/53_foliage_23",
+  "name": "Flowering Bush #23",
+  "group": "trees",
+  "category": "Grass & Bushes",
+  "palette": {
+    "primary": [
+      "#1B5E20",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 938,
+    "faces": 1056,
+    "dimensions_m": [
+      1.833,
+      2.004,
+      1.126
+    ]
+  }
+}

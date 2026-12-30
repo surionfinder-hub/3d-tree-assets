@@ -1,0 +1,26 @@
+{
+  "id": "40_terrain_30",
+  "path": "terrains/40_terrain_30",
+  "name": "Volcanic Magma #30",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#212121",
+      "#121212",
+      "#FF5722"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 377,
+    "faces": 336,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.902
+    ]
+  }
+}

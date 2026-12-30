@@ -1,0 +1,26 @@
+{
+  "id": "47_terrain_37",
+  "path": "terrains/47_terrain_37",
+  "name": "Snow Glacier (Stepped) #37",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#F0F4F8",
+      "#607D8B",
+      "#80DEEA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 409,
+    "faces": 360,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      2.74
+    ]
+  }
+}

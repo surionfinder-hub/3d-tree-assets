@@ -1,0 +1,25 @@
+{
+  "id": "48_foliage_18",
+  "path": "trees/48_foliage_18",
+  "name": "Flowering Bush #18",
+  "group": "trees",
+  "category": "Grass & Bushes",
+  "palette": {
+    "primary": [
+      "#43A047",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 938,
+    "faces": 1056,
+    "dimensions_m": [
+      1.751,
+      1.982,
+      1.025
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "46_terrain_36",
+  "path": "terrains/46_terrain_36",
+  "name": "Mountain Cliff #36",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#546E7A",
+      "#263238",
+      "#78909C"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      1.862
+    ]
+  }
+}

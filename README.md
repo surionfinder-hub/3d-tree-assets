@@ -1,29 +1,29 @@
-# 3D Assets Pack v6.1 (536 Total Assets)
+# 3D Assets Pack v7.0 (716 Total Assets)
 
 [![Live 3D Viewer](https://img.shields.io/badge/Live_3D_Viewer-GitHub_Pages-3fb950?style=for-the-badge)](https://surionfinder-hub.github.io/3d-tree-assets/)
-[![Version](https://img.shields.io/badge/Version-v6.1-orange?style=for-the-badge)](https://github.com/surionfinder-hub/3d-tree-assets/releases/tag/v6.1)
+[![Version](https://img.shields.io/badge/Version-v7.0-orange?style=for-the-badge)](https://github.com/surionfinder-hub/3d-tree-assets/releases/tag/v7.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)
-[![Total Assets](https://img.shields.io/badge/3D_Assets-536_Models-purple?style=for-the-badge)](#folder-structure)
+[![Total Assets](https://img.shields.io/badge/3D_Assets-716_Models-purple?style=for-the-badge)](#folder-structure)
 
-A massive, free, open-source **536-asset 3D game & simulation library** generated with **Blender 4.0.2** (`bpy`, `bmesh`, `mathutils`) — ready for **Three.js**, **Godot**, **Unity**, **Unreal Engine**, and **Blender**.
+A massive, free, open-source **716-asset 3D game & simulation library** generated with **Blender 4.0.2** (`bpy`, `bmesh`, `mathutils`) — ready for **Three.js**, **Godot**, **Unity**, **Unreal Engine**, and **Blender**.
 
-👉 **[Open Live Interactive 3D Viewer (All 536 Assets)](https://surionfinder-hub.github.io/3d-tree-assets/)**
+👉 **[Open Live Interactive 3D Viewer (All 716 Assets)](https://surionfinder-hub.github.io/3d-tree-assets/)**
 
 ---
 
-## Folder Structure (536 Assets)
+## Folder Structure (716 Assets)
 ```text
 3d-tree-assets/
 ├── vehicles/         # 200 3D vehicles (cars, supercars, bikes, ambulances, fire, police, BSF/commando, tow trucks, tractors, tanks, missile trucks, jets, helicopters, airliners) — with visible interiors!
 ├── tools_weapons/    # 100 game-ready tools, stylized weapons, ammo, magazines, melee & attachments
 ├── buildings/        # 160 lit 3D buildings across 9 subfolders
 ├── figures/          # 22 smooth articulated & animated figures (men, women, children, animals) + movement_controller.js
-├── trees/            # 30 unique colorful 3D trees
-├── terrains/         # 10 3D terrain tiles (grass, marble, sand, rock, snow, lava, dirt, cobble, water, terracotta)
-├── roads/            # 8 modular concrete & asphalt roads
+├── trees/            # 55 unique 3D trees, grass tufts, tall pampas, ferns & flowering bushes
+├── terrains/         # 65 sculpted 3D terrains & multi-tier stepped terraces (grass, marble, sand, rock, snow, lava, dirt, cobble, water, terracotta)
+├── roads/            # 108 straight, curved, winding S-curve, hairpin, up-down, banked & bridge roads
 ├── props/            # 6 environment props
 ├── index.html        # Live interactive Three.js v6.0 viewer
-├── assets_v6.json    # Unified manifest for all 536 assets
+├── assets_v7.json    # Unified manifest for all 536 assets
 └── generate_*.py     # Reproducible Blender 4.0 generators
 ```
 
@@ -65,6 +65,9 @@ A massive, free, open-source **536-asset 3D game & simulation library** generate
 | [`buildings/airport_transport/`](./buildings/airport_transport) | **10** | Airport Transport |
 
 ## Previews
+### v7.0 Expansion — Grass & Bushes · 55 Stepped Terraces/Terrains · 100 Winding, Hilly & Bridge Roads
+![v7.0 Showcase](./v7_showcase.png)
+
 ### v6.1 Sculpted Vehicles (Distinct Shapes, Doors, Handles, Mirrors, Grilles & Alloy Wheels)
 ![v6.1 Sculpted Vehicles Showcase](./vehicles_v61_showcase.png)
 

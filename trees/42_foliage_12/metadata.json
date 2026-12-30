@@ -1,0 +1,25 @@
+{
+  "id": "42_foliage_12",
+  "path": "trees/42_foliage_12",
+  "name": "Tall Pampas Grass #12",
+  "group": "trees",
+  "category": "Grass & Bushes",
+  "palette": {
+    "primary": [
+      "#7CB342",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 600,
+    "faces": 494,
+    "dimensions_m": [
+      1.39,
+      1.377,
+      1.907
+    ]
+  }
+}

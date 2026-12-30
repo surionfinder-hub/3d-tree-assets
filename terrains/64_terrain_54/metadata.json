@@ -1,0 +1,26 @@
+{
+  "id": "64_terrain_54",
+  "path": "terrains/64_terrain_54",
+  "name": "Volcanic Magma #54",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#212121",
+      "#121212",
+      "#FF5722"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 377,
+    "faces": 336,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.869
+    ]
+  }
+}

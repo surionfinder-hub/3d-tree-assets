@@ -1,0 +1,26 @@
+{
+  "id": "25_terrain_15",
+  "path": "terrains/25_terrain_15",
+  "name": "Coastal Water #15",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#00BCD4",
+      "#D7B484",
+      "#E0F7FA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.64
+    ]
+  }
+}

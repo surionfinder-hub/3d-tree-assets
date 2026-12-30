@@ -1,0 +1,26 @@
+{
+  "id": "44_terrain_34",
+  "path": "terrains/44_terrain_34",
+  "name": "Desert Sand Dunes (Stepped) #34",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#E9C46A",
+      "#B88B4A",
+      "#F4A261"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 401,
+    "faces": 354,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      2.22
+    ]
+  }
+}

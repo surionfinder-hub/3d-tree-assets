@@ -1,0 +1,26 @@
+{
+  "id": "31_terrain_21",
+  "path": "terrains/31_terrain_21",
+  "name": "Snow Glacier #21",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#F0F4F8",
+      "#607D8B",
+      "#80DEEA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.856
+    ]
+  }
+}

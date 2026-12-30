@@ -1,0 +1,25 @@
+{
+  "id": "38_foliage_08",
+  "path": "trees/38_foliage_08",
+  "name": "Flowering Bush #08",
+  "group": "trees",
+  "category": "Grass & Bushes",
+  "palette": {
+    "primary": [
+      "#8BC34A",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 938,
+    "faces": 1056,
+    "dimensions_m": [
+      1.633,
+      1.993,
+      1.19
+    ]
+  }
+}

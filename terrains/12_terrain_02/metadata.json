@@ -1,0 +1,26 @@
+{
+  "id": "12_terrain_02",
+  "path": "terrains/12_terrain_02",
+  "name": "Desert Sand Dunes #02",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#E9C46A",
+      "#B88B4A",
+      "#F4A261"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.97
+    ]
+  }
+}

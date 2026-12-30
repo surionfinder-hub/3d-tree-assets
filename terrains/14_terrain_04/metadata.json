@@ -1,0 +1,26 @@
+{
+  "id": "14_terrain_04",
+  "path": "terrains/14_terrain_04",
+  "name": "Mountain Cliff (Stepped) #04",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#546E7A",
+      "#263238",
+      "#78909C"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 409,
+    "faces": 360,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      2.74
+    ]
+  }
+}

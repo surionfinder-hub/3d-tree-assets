@@ -1,0 +1,26 @@
+{
+  "id": "091_road_083",
+  "path": "roads/091_road_083",
+  "name": "Winding S-Curve #83",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      14.881,
+      22.348,
+      2.041
+    ]
+  }
+}

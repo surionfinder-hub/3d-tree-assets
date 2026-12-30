@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3D Assets Pack v6.1 — 536 Assets (Vehicles, Tools, Buildings, Figures, Trees, Terrains, Roads, Props)</title>
+  <title>3D Assets Pack v6.1 — 716 Assets (Vehicles, Tools, Buildings, Figures, Trees, Terrains, Roads, Props)</title>
   <style>
     :root {
       --bg: #0d1117;
@@ -147,8 +147,8 @@
     <aside class="sidebar">
       <div class="sidebar-header">
         <div class="title">
-          <span>3D Assets Pack v6.2</span>
-          <span class="badge" id="countBadge">536</span>
+          <span>3D Assets Pack v7.0</span>
+          <span class="badge" id="countBadge">716</span>
         </div>
         <input id="search" class="search" type="text" placeholder="Search (indian, cow, llama, oak, road...)" />
         <div class="tabs" id="tabs"></div>
@@ -598,12 +598,12 @@
       renderer.render(scene, camera);
     })();
 
-    fetch('./assets_v6.json')
+    fetch('./assets_v7.json')
       .then(r => r.json())
       .then(data => {
         allAssets = data.assets;
         // Start on Vehicles tab so users immediately explore v6.0!
-        activeGroup = 'vehicles';
+        activeGroup = 'roads';
         applyFilter();
       })
       .catch(err => {

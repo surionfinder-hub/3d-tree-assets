@@ -1,0 +1,26 @@
+{
+  "id": "52_terrain_42",
+  "path": "terrains/52_terrain_42",
+  "name": "Desert Sand Dunes #42",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#E9C46A",
+      "#B88B4A",
+      "#F4A261"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.97
+    ]
+  }
+}

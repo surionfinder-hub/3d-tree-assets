@@ -1,0 +1,26 @@
+{
+  "id": "025_road_017",
+  "path": "roads/025_road_017",
+  "name": "Hill Crest Hump #17",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      6.84,
+      16.416,
+      4.099
+    ]
+  }
+}

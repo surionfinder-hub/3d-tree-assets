@@ -1,0 +1,26 @@
+{
+  "id": "50_terrain_40",
+  "path": "terrains/50_terrain_40",
+  "name": "Canyon Farmland (Stepped) #40",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#C96F4B",
+      "#6D4C41",
+      "#8D6E63"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 409,
+    "faces": 360,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      2.74
+    ]
+  }
+}

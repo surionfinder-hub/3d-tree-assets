@@ -1,0 +1,26 @@
+{
+  "id": "059_road_051",
+  "path": "roads/059_road_051",
+  "name": "Straight Road #51",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 320,
+    "faces": 234,
+    "dimensions_m": [
+      7.84,
+      12.0,
+      0.48
+    ]
+  }
+}

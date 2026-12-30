@@ -1,0 +1,26 @@
+{
+  "id": "036_road_028",
+  "path": "roads/036_road_028",
+  "name": "Sine Wave Up-Down #28",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      10.605,
+      20.071,
+      4.402
+    ]
+  }
+}

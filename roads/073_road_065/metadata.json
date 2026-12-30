@@ -1,0 +1,26 @@
+{
+  "id": "073_road_065",
+  "path": "roads/073_road_065",
+  "name": "180\u00b0 Hairpin Turn #65",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      16.316,
+      8.431,
+      3.455
+    ]
+  }
+}

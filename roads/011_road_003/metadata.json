@@ -1,0 +1,26 @@
+{
+  "id": "011_road_003",
+  "path": "roads/011_road_003",
+  "name": "Winding S-Curve #03",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      13.895,
+      21.538,
+      1.941
+    ]
+  }
+}

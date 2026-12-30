@@ -1,0 +1,26 @@
+{
+  "id": "29_terrain_19",
+  "path": "terrains/29_terrain_19",
+  "name": "Marble Terrace (Stepped) #19",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#ECEFF1",
+      "#90A4AE",
+      "#CFD8DC"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 401,
+    "faces": 354,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      2.22
+    ]
+  }
+}

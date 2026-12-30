@@ -1,0 +1,26 @@
+{
+  "id": "59_terrain_49",
+  "path": "terrains/59_terrain_49",
+  "name": "Grass Terrace (Stepped) #49",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#4CAF50",
+      "#6D4C41",
+      "#8BC34A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 409,
+    "faces": 360,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      2.74
+    ]
+  }
+}

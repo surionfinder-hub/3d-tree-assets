@@ -1,0 +1,26 @@
+{
+  "id": "078_road_070",
+  "path": "roads/078_road_070",
+  "name": "Banked Racing Turn #70",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      11.09,
+      14.174,
+      2.614
+    ]
+  }
+}

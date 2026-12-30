@@ -1,0 +1,26 @@
+{
+  "id": "038_road_030",
+  "path": "roads/038_road_030",
+  "name": "Banked Racing Turn #30",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 464,
+    "faces": 342,
+    "dimensions_m": [
+      11.605,
+      14.81,
+      2.832
+    ]
+  }
+}

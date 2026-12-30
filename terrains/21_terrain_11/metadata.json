@@ -1,0 +1,26 @@
+{
+  "id": "21_terrain_11",
+  "path": "terrains/21_terrain_11",
+  "name": "Marble Terrace #11",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#ECEFF1",
+      "#90A4AE",
+      "#CFD8DC"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.876
+    ]
+  }
+}

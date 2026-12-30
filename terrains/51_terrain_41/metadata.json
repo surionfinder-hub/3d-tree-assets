@@ -1,0 +1,26 @@
+{
+  "id": "51_terrain_41",
+  "path": "terrains/51_terrain_41",
+  "name": "Grass Terrace #41",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#4CAF50",
+      "#6D4C41",
+      "#8BC34A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.85
+    ]
+  }
+}

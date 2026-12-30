@@ -1,0 +1,26 @@
+{
+  "id": "027_road_019",
+  "path": "roads/027_road_019",
+  "name": "Elevated Bridge Viaduct #19",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 512,
+    "faces": 378,
+    "dimensions_m": [
+      10.423,
+      15.923,
+      5.034
+    ]
+  }
+}

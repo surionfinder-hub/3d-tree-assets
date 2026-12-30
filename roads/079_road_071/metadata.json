@@ -1,0 +1,26 @@
+{
+  "id": "079_road_071",
+  "path": "roads/079_road_071",
+  "name": "Straight Road #71",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 320,
+    "faces": 234,
+    "dimensions_m": [
+      9.04,
+      12.0,
+      0.48
+    ]
+  }
+}

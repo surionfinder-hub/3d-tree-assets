@@ -1,0 +1,25 @@
+{
+  "id": "55_foliage_25",
+  "path": "trees/55_foliage_25",
+  "name": "Woodland Fern #25",
+  "group": "trees",
+  "category": "Grass & Bushes",
+  "palette": {
+    "primary": [
+      "#2E7D32",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 172,
+    "faces": 110,
+    "dimensions_m": [
+      1.206,
+      1.475,
+      1.272
+    ]
+  }
+}

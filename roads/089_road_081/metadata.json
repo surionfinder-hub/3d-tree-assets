@@ -1,0 +1,26 @@
+{
+  "id": "089_road_081",
+  "path": "roads/089_road_081",
+  "name": "Straight Road #81",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 320,
+    "faces": 234,
+    "dimensions_m": [
+      6.84,
+      12.0,
+      0.48
+    ]
+  }
+}

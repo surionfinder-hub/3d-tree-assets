@@ -1,0 +1,25 @@
+{
+  "id": "39_foliage_09",
+  "path": "trees/39_foliage_09",
+  "name": "Garden Hedge #09",
+  "group": "trees",
+  "category": "Grass & Bushes",
+  "palette": {
+    "primary": [
+      "#2E7D32",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 224,
+    "faces": 252,
+    "dimensions_m": [
+      2.85,
+      1.055,
+      1.44
+    ]
+  }
+}

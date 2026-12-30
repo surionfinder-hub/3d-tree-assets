@@ -1,0 +1,26 @@
+{
+  "id": "33_terrain_23",
+  "path": "terrains/33_terrain_23",
+  "name": "Coastal Water #23",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#00BCD4",
+      "#D7B484",
+      "#E0F7FA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 369,
+    "faces": 330,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      0.64
+    ]
+  }
+}

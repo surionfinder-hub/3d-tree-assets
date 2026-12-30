@@ -1,0 +1,26 @@
+{
+  "id": "41_terrain_31",
+  "path": "terrains/41_terrain_31",
+  "name": "Coastal Water (Stepped) #31",
+  "group": "terrains",
+  "category": "Terrains & Terraces",
+  "palette": {
+    "primary": [
+      "#00BCD4",
+      "#D7B484",
+      "#E0F7FA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 401,
+    "faces": 354,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      2.22
+    ]
+  }
+}

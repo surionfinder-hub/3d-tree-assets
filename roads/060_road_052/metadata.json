@@ -1,0 +1,26 @@
+{
+  "id": "060_road_052",
+  "path": "roads/060_road_052",
+  "name": "Sweeping Curve #52",
+  "group": "roads",
+  "category": "Winding & Hilly Roads",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 320,
+    "faces": 234,
+    "dimensions_m": [
+      10.218,
+      13.716,
+      0.968
+    ]
+  }
+}
