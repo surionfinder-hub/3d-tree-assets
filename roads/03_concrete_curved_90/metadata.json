@@ -1,0 +1,28 @@
+{
+  "id": "03_concrete_curved_90",
+  "path": "roads/03_concrete_curved_90",
+  "name": "Curved Concrete 90\u00b0",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 388,
+    "faces": 372,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.38
+    ]
+  }
+}

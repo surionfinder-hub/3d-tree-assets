@@ -1,0 +1,28 @@
+{
+  "id": "06_highway_asphalt_divider",
+  "path": "roads/06_highway_asphalt_divider",
+  "name": "Highway Asphalt + Divider",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#343A40",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 104,
+    "faces": 78,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.82
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "02_concrete_crosswalk",
+  "path": "roads/02_concrete_crosswalk",
+  "name": "Concrete Crosswalk",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#F8F9FA",
+      "#CFD4DA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 88,
+    "faces": 66,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.39
+    ]
+  }
+}

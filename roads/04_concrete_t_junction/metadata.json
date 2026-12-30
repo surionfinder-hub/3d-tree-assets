@@ -1,0 +1,28 @@
+{
+  "id": "04_concrete_t_junction",
+  "path": "roads/04_concrete_t_junction",
+  "name": "Concrete T-Junction",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#FFC107",
+      "#F8F9FA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 96,
+    "faces": 72,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.39
+    ]
+  }
+}

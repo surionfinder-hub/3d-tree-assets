@@ -1,0 +1,28 @@
+{
+  "id": "04_mountain_rock",
+  "path": "terrains/04_mountain_rock",
+  "name": "Mountain Granite Rock",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#607D8B",
+      "#37474F",
+      "#558B2F"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 353,
+    "faces": 402,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      1.392
+    ]
+  }
+}

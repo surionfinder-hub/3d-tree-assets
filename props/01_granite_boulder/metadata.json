@@ -1,0 +1,27 @@
+{
+  "id": "01_granite_boulder",
+  "path": "props/01_granite_boulder",
+  "name": "Mossy Granite Boulder",
+  "group": "props",
+  "category": "Prop",
+  "palette": {
+    "primary": [
+      "#78909C",
+      "#558B2F"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 96,
+    "faces": 180,
+    "dimensions_m": [
+      2.844,
+      2.142,
+      1.89
+    ]
+  }
+}

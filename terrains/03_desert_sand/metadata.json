@@ -1,0 +1,28 @@
+{
+  "id": "03_desert_sand",
+  "path": "terrains/03_desert_sand",
+  "name": "Desert Sand Dunes",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#E9C46A",
+      "#D4A373",
+      "#B88B4A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 537,
+    "faces": 610,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.912
+    ]
+  }
+}

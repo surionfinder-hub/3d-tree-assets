@@ -19,7 +19,7 @@ from mathutils import Vector, Matrix, Euler
 
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-OUTPUT_DIR = SCRIPT_DIR
+OUTPUT_DIR = os.path.join(SCRIPT_DIR, "trees")
 
 
 # ---------------------------------------------------------------------------

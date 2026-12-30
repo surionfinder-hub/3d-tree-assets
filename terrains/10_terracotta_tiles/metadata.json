@@ -1,0 +1,28 @@
+{
+  "id": "10_terracotta_tiles",
+  "path": "terrains/10_terracotta_tiles",
+  "name": "Terracotta Clay Tiles",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#D86A42",
+      "#E68A5C",
+      "#8D6E63"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 136,
+    "faces": 102,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.59
+    ]
+  }
+}

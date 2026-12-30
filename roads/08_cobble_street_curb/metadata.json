@@ -1,0 +1,28 @@
+{
+  "id": "08_cobble_street_curb",
+  "path": "roads/08_cobble_street_curb",
+  "name": "Cobble Street + Curb",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#7A7D80",
+      "#CFD4DA",
+      "#343A40"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 344,
+    "faces": 258,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.42
+    ]
+  }
+}

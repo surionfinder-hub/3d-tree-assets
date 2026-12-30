@@ -1,0 +1,28 @@
+{
+  "id": "05_snow_tundra",
+  "path": "terrains/05_snow_tundra",
+  "name": "Snow Tundra Ice",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#F0F4F8",
+      "#80DEEA",
+      "#546E7A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 417,
+    "faces": 462,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.853
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "04_wooden_fence",
+  "path": "props/04_wooden_fence",
+  "name": "Cedar Wooden Fence",
+  "group": "props",
+  "category": "Prop",
+  "palette": {
+    "primary": [
+      "#8D5A34",
+      "#6E4323"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 72,
+    "faces": 54,
+    "dimensions_m": [
+      4.24,
+      0.24,
+      1.525
+    ]
+  }
+}

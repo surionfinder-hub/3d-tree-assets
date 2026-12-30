@@ -1,0 +1,27 @@
+{
+  "id": "03_street_lamp",
+  "path": "props/03_street_lamp",
+  "name": "Modern Street Lamp",
+  "group": "props",
+  "category": "Prop",
+  "palette": {
+    "primary": [
+      "#263238",
+      "#FFD54F"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 64,
+    "faces": 42,
+    "dimensions_m": [
+      1.386,
+      0.56,
+      4.3
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "07_cracked_old_concrete",
+  "path": "roads/07_cracked_old_concrete",
+  "name": "Aged Cracked Concrete",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#8E918B",
+      "#3B3E3B",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 96,
+    "faces": 72,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.43
+    ]
+  }
+}

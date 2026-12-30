@@ -1,0 +1,28 @@
+{
+  "id": "02_white_marble",
+  "path": "terrains/02_white_marble",
+  "name": "White Marble Tiles",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#F5F5F7",
+      "#90A4AE",
+      "#CFD8DC"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 152,
+    "faces": 114,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.556
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "01_straight_concrete_2lane",
+  "path": "roads/01_straight_concrete_2lane",
+  "name": "Straight Concrete 2-Lane",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#CFD4DA",
+      "#FFC107"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 64,
+    "faces": 48,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.39
+    ]
+  }
+}

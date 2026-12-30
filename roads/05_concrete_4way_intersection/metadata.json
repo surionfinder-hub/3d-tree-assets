@@ -1,0 +1,28 @@
+{
+  "id": "05_concrete_4way_intersection",
+  "path": "roads/05_concrete_4way_intersection",
+  "name": "Concrete 4-Way Crossroads",
+  "group": "roads",
+  "category": "Road",
+  "palette": {
+    "primary": [
+      "#9EA4AA",
+      "#F8F9FA",
+      "#CFD4DA"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 168,
+    "faces": 126,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.39
+    ]
+  }
+}

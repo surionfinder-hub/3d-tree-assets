@@ -1,0 +1,27 @@
+{
+  "id": "05_concrete_barrier",
+  "path": "props/05_concrete_barrier",
+  "name": "Concrete Highway Barrier",
+  "group": "props",
+  "category": "Prop",
+  "palette": {
+    "primary": [
+      "#B8BEC4",
+      "#FF6D00"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 48,
+    "faces": 36,
+    "dimensions_m": [
+      3.2,
+      0.68,
+      1.17
+    ]
+  }
+}

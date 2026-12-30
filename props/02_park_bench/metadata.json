@@ -1,0 +1,27 @@
+{
+  "id": "02_park_bench",
+  "path": "props/02_park_bench",
+  "name": "Wooden Park Bench",
+  "group": "props",
+  "category": "Prop",
+  "palette": {
+    "primary": [
+      "#A1662F",
+      "#2B3036"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 120,
+    "faces": 90,
+    "dimensions_m": [
+      2.15,
+      0.785,
+      1.1
+    ]
+  }
+}

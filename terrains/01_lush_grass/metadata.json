@@ -1,0 +1,28 @@
+{
+  "id": "01_lush_grass",
+  "path": "terrains/01_lush_grass",
+  "name": "Lush Grass Field",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#4CAF50",
+      "#7CB342",
+      "#6D4C41"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 521,
+    "faces": 430,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      1.03
+    ]
+  }
+}

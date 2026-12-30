@@ -1,0 +1,28 @@
+{
+  "id": "09_shallow_water",
+  "path": "terrains/09_shallow_water",
+  "name": "Shallow Rippled Water",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#00BCD4",
+      "#E0F7FA",
+      "#D7B484"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 433,
+    "faces": 378,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.599
+    ]
+  }
+}

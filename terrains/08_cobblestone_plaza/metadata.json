@@ -1,0 +1,28 @@
+{
+  "id": "08_cobblestone_plaza",
+  "path": "terrains/08_cobblestone_plaza",
+  "name": "Cobblestone Plaza",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#9E9E9E",
+      "#B0A89F",
+      "#5D5A58"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 296,
+    "faces": 222,
+    "dimensions_m": [
+      6.024,
+      6.0,
+      0.638
+    ]
+  }
+}

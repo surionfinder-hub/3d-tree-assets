@@ -1,0 +1,28 @@
+{
+  "id": "06_volcanic_lava",
+  "path": "terrains/06_volcanic_lava",
+  "name": "Volcanic Lava Basalt",
+  "group": "terrains",
+  "category": "Terrain",
+  "palette": {
+    "primary": [
+      "#212121",
+      "#FF5722",
+      "#FF6D00"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 88,
+    "faces": 66,
+    "dimensions_m": [
+      6.0,
+      6.0,
+      0.65
+    ]
+  }
+}

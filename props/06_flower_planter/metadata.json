@@ -1,0 +1,28 @@
+{
+  "id": "06_flower_planter",
+  "path": "props/06_flower_planter",
+  "name": "Concrete Flower Planter",
+  "group": "props",
+  "category": "Prop",
+  "palette": {
+    "primary": [
+      "#CFD4DA",
+      "#388E3C",
+      "#EC407A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 200,
+    "faces": 300,
+    "dimensions_m": [
+      2.1,
+      2.1,
+      1.42
+    ]
+  }
+}
