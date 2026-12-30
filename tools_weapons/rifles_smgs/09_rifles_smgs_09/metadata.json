@@ -1,0 +1,27 @@
+{
+  "id": "09_rifles_smgs_09",
+  "path": "tools_weapons/rifles_smgs/09_rifles_smgs_09",
+  "name": "Game Rifle / SMG #09",
+  "group": "tools_weapons",
+  "subgroup": "rifles_smgs",
+  "category": "Rifles Smgs",
+  "palette": {
+    "primary": [
+      "#2B3036",
+      "#1C1F23",
+      "#6C757D"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 112,
+    "faces": 78,
+    "dimensions_m": [
+      0.055,
+      0.704,
+      0.306
+    ]
+  }
+}

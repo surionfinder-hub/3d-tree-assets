@@ -1,0 +1,27 @@
+{
+  "id": "09_military_vehicles_09",
+  "path": "vehicles/military_vehicles/09_military_vehicles_09",
+  "name": "Tank / Missile Truck #09",
+  "group": "vehicles",
+  "subgroup": "military_vehicles",
+  "category": "Military Vehicles",
+  "palette": {
+    "primary": [
+      "#6D597A",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 96,
+    "faces": 60,
+    "dimensions_m": [
+      1.51,
+      1.51,
+      4.31
+    ]
+  }
+}

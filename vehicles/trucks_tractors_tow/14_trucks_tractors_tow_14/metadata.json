@@ -1,0 +1,27 @@
+{
+  "id": "14_trucks_tractors_tow_14",
+  "path": "vehicles/trucks_tractors_tow/14_trucks_tractors_tow_14",
+  "name": "Truck / Tractor / Tow #14",
+  "group": "vehicles",
+  "subgroup": "trucks_tractors_tow",
+  "category": "Trucks Tractors Tow",
+  "palette": {
+    "primary": [
+      "#588157",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 272,
+    "faces": 168,
+    "dimensions_m": [
+      2.52,
+      3.4,
+      2.389
+    ]
+  }
+}

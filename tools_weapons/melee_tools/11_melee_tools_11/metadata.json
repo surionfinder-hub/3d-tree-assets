@@ -1,0 +1,27 @@
+{
+  "id": "11_melee_tools_11",
+  "path": "tools_weapons/melee_tools/11_melee_tools_11",
+  "name": "Melee / Tool #11",
+  "group": "tools_weapons",
+  "subgroup": "melee_tools",
+  "category": "Melee Tools",
+  "palette": {
+    "primary": [
+      "#5C6352",
+      "#2D3129",
+      "#A8B09A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 16,
+    "faces": 12,
+    "dimensions_m": [
+      0.085,
+      0.22,
+      0.543
+    ]
+  }
+}

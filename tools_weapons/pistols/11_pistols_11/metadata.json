@@ -1,0 +1,27 @@
+{
+  "id": "11_pistols_11",
+  "path": "tools_weapons/pistols/11_pistols_11",
+  "name": "Tactical Pistol #11",
+  "group": "tools_weapons",
+  "subgroup": "pistols",
+  "category": "Pistols",
+  "palette": {
+    "primary": [
+      "#5C6352",
+      "#2D3129",
+      "#A8B09A"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 88,
+    "faces": 60,
+    "dimensions_m": [
+      0.061,
+      0.356,
+      0.204
+    ]
+  }
+}

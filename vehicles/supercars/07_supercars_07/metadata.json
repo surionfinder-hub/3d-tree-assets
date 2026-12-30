@@ -1,0 +1,27 @@
+{
+  "id": "07_supercars_07",
+  "path": "vehicles/supercars/07_supercars_07",
+  "name": "Luxury Supercar #07",
+  "group": "vehicles",
+  "subgroup": "supercars",
+  "category": "Supercars",
+  "palette": {
+    "primary": [
+      "#6F42C1",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 352,
+    "faces": 228,
+    "dimensions_m": [
+      2.202,
+      4.59,
+      1.337
+    ]
+  }
+}

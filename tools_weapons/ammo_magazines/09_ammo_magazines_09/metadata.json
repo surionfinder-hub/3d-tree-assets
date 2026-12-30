@@ -1,0 +1,27 @@
+{
+  "id": "09_ammo_magazines_09",
+  "path": "tools_weapons/ammo_magazines/09_ammo_magazines_09",
+  "name": "Ammo / Magazine #09",
+  "group": "tools_weapons",
+  "subgroup": "ammo_magazines",
+  "category": "Ammo Magazines",
+  "palette": {
+    "primary": [
+      "#2B3036",
+      "#1C1F23",
+      "#6C757D"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 144,
+    "faces": 84,
+    "dimensions_m": [
+      0.088,
+      0.028,
+      0.163
+    ]
+  }
+}

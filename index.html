@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3D Assets Pack v5.0 — 236 Assets (Buildings, Figures, Trees, Terrains, Roads, Props)</title>
+  <title>3D Assets Pack v6.0 — 536 Assets (Vehicles, Tools, Buildings, Figures, Trees, Terrains, Roads, Props)</title>
   <style>
     :root {
       --bg: #0d1117;
@@ -36,7 +36,7 @@
       font-size: 13px; outline: none;
     }
     .search:focus { border-color: var(--accent); }
-    .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 8px; }
+    .tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 8px; }
     .subtabs { display: none; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
     .subtabs.show { display: flex; }
     .subtabs .tab { padding: 4px 7px; font-size: 10.5px; }
@@ -147,8 +147,8 @@
     <aside class="sidebar">
       <div class="sidebar-header">
         <div class="title">
-          <span>3D Assets Pack v5.0</span>
-          <span class="badge" id="countBadge">236</span>
+          <span>3D Assets Pack v6.0</span>
+          <span class="badge" id="countBadge">536</span>
         </div>
         <input id="search" class="search" type="text" placeholder="Search (indian, cow, llama, oak, road...)" />
         <div class="tabs" id="tabs"></div>
@@ -285,6 +285,8 @@
     const elSpeedVal = document.getElementById('speedVal');
 
     const GROUPS = [
+      { id: 'vehicles', label: 'Vehicles' },
+      { id: 'tools_weapons', label: 'Tools' },
       { id: 'buildings', label: 'Buildings' },
       { id: 'figures', label: 'Figures' },
       { id: 'trees', label: 'Trees' },
@@ -293,6 +295,28 @@
       { id: 'props', label: 'Props' },
     ];
     const SUBGROUPS_BY_GROUP = {
+      vehicles: [
+        { id: 'all', label: 'All' },
+        { id: 'cars', label: 'Cars' },
+        { id: 'supercars', label: 'Luxury' },
+        { id: 'motorcycles_cycles', label: 'Bikes' },
+        { id: 'taxis_vans', label: 'Taxi/Bus' },
+        { id: 'emergency', label: 'Emgcy' },
+        { id: 'security_commando', label: 'BSF/Cmd' },
+        { id: 'trucks_tractors_tow', label: 'Truck/Tow' },
+        { id: 'military_vehicles', label: 'Tank/Msl' },
+        { id: 'aircraft_helicopters', label: 'Air/Heli' },
+      ],
+      tools_weapons: [
+        { id: 'all', label: 'All' },
+        { id: 'pistols', label: 'Pistols' },
+        { id: 'rifles_smgs', label: 'Rifles' },
+        { id: 'snipers_shotguns', label: 'Snip/Shot' },
+        { id: 'heavy_launchers', label: 'Launch' },
+        { id: 'ammo_magazines', label: 'Ammo' },
+        { id: 'melee_tools', label: 'Tools' },
+        { id: 'attachments_gear', label: 'Gear' },
+      ],
       figures: [
         { id: 'all', label: 'All' },
         { id: 'men', label: 'Men' },
@@ -574,12 +598,12 @@
       renderer.render(scene, camera);
     })();
 
-    fetch('./assets_v5.json')
+    fetch('./assets_v6.json')
       .then(r => r.json())
       .then(data => {
         allAssets = data.assets;
-        // Start on Buildings tab so users immediately explore v5.0 architecture!
-        activeGroup = 'buildings';
+        // Start on Vehicles tab so users immediately explore v6.0!
+        activeGroup = 'vehicles';
         applyFilter();
       })
       .catch(err => {

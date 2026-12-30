@@ -1,0 +1,27 @@
+{
+  "id": "04_heavy_launchers_04",
+  "path": "tools_weapons/heavy_launchers/04_heavy_launchers_04",
+  "name": "Heavy Launcher #04",
+  "group": "tools_weapons",
+  "subgroup": "heavy_launchers",
+  "category": "Heavy Launchers",
+  "palette": {
+    "primary": [
+      "#C9B38C",
+      "#3E2F1E",
+      "#D4A359"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 140,
+    "faces": 86,
+    "dimensions_m": [
+      0.213,
+      1.49,
+      0.33
+    ]
+  }
+}

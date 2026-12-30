@@ -1,0 +1,5416 @@
+{
+  "count": 200,
+  "subgroups": {
+    "cars": 32,
+    "supercars": 20,
+    "motorcycles_cycles": 18,
+    "taxis_vans": 16,
+    "emergency": 20,
+    "security_commando": 16,
+    "trucks_tractors_tow": 26,
+    "military_vehicles": 22,
+    "aircraft_helicopters": 30
+  },
+  "assets": [
+    {
+      "id": "01_cars_01",
+      "path": "vehicles/cars/01_cars_01",
+      "name": "City Car / SUV #01",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.049,
+          4.364,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "02_cars_02",
+      "path": "vehicles/cars/02_cars_02",
+      "name": "City Car / SUV #02",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.125,
+          4.503,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "03_cars_03",
+      "path": "vehicles/cars/03_cars_03",
+      "name": "City Car / SUV #03",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.143,
+          4.227,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "04_cars_04",
+      "path": "vehicles/cars/04_cars_04",
+      "name": "City Car / SUV #04",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.055,
+          4.219,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "05_cars_05",
+      "path": "vehicles/cars/05_cars_05",
+      "name": "City Car / SUV #05",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.099,
+          4.333,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "06_cars_06",
+      "path": "vehicles/cars/06_cars_06",
+      "name": "City Car / SUV #06",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.091,
+          4.158,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "07_cars_07",
+      "path": "vehicles/cars/07_cars_07",
+      "name": "City Car / SUV #07",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.134,
+          4.4,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "08_cars_08",
+      "path": "vehicles/cars/08_cars_08",
+      "name": "City Car / SUV #08",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.159,
+          4.646,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "09_cars_09",
+      "path": "vehicles/cars/09_cars_09",
+      "name": "City Car / SUV #09",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.083,
+          4.738,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "10_cars_10",
+      "path": "vehicles/cars/10_cars_10",
+      "name": "City Car / SUV #10",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.192,
+          4.206,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "11_cars_11",
+      "path": "vehicles/cars/11_cars_11",
+      "name": "City Car / SUV #11",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.193,
+          4.389,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "12_cars_12",
+      "path": "vehicles/cars/12_cars_12",
+      "name": "City Car / SUV #12",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.109,
+          4.829,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "13_cars_13",
+      "path": "vehicles/cars/13_cars_13",
+      "name": "City Car / SUV #13",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.199,
+          4.166,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "14_cars_14",
+      "path": "vehicles/cars/14_cars_14",
+      "name": "City Car / SUV #14",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.039,
+          4.277,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "15_cars_15",
+      "path": "vehicles/cars/15_cars_15",
+      "name": "City Car / SUV #15",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.072,
+          4.657,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "16_cars_16",
+      "path": "vehicles/cars/16_cars_16",
+      "name": "City Car / SUV #16",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.048,
+          4.236,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "17_cars_17",
+      "path": "vehicles/cars/17_cars_17",
+      "name": "City Car / SUV #17",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.191,
+          4.47,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "18_cars_18",
+      "path": "vehicles/cars/18_cars_18",
+      "name": "City Car / SUV #18",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.087,
+          4.585,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "19_cars_19",
+      "path": "vehicles/cars/19_cars_19",
+      "name": "City Car / SUV #19",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.175,
+          4.316,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "20_cars_20",
+      "path": "vehicles/cars/20_cars_20",
+      "name": "City Car / SUV #20",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.04,
+          4.159,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "21_cars_21",
+      "path": "vehicles/cars/21_cars_21",
+      "name": "City Car / SUV #21",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.19,
+          4.388,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "22_cars_22",
+      "path": "vehicles/cars/22_cars_22",
+      "name": "City Car / SUV #22",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.2,
+          4.336,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "23_cars_23",
+      "path": "vehicles/cars/23_cars_23",
+      "name": "City Car / SUV #23",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.078,
+          4.406,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "24_cars_24",
+      "path": "vehicles/cars/24_cars_24",
+      "name": "City Car / SUV #24",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.175,
+          4.405,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "25_cars_25",
+      "path": "vehicles/cars/25_cars_25",
+      "name": "City Car / SUV #25",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.135,
+          4.245,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "26_cars_26",
+      "path": "vehicles/cars/26_cars_26",
+      "name": "City Car / SUV #26",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.149,
+          4.373,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "27_cars_27",
+      "path": "vehicles/cars/27_cars_27",
+      "name": "City Car / SUV #27",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.097,
+          4.53,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "28_cars_28",
+      "path": "vehicles/cars/28_cars_28",
+      "name": "City Car / SUV #28",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.171,
+          4.44,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "29_cars_29",
+      "path": "vehicles/cars/29_cars_29",
+      "name": "City Car / SUV #29",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.078,
+          4.508,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "30_cars_30",
+      "path": "vehicles/cars/30_cars_30",
+      "name": "City Car / SUV #30",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.07,
+          4.163,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "31_cars_31",
+      "path": "vehicles/cars/31_cars_31",
+      "name": "City Car / SUV #31",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.083,
+          4.151,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "32_cars_32",
+      "path": "vehicles/cars/32_cars_32",
+      "name": "City Car / SUV #32",
+      "group": "vehicles",
+      "subgroup": "cars",
+      "category": "Cars",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.182,
+          4.526,
+          1.641
+        ]
+      }
+    },
+    {
+      "id": "01_supercars_01",
+      "path": "vehicles/supercars/01_supercars_01",
+      "name": "Luxury Supercar #01",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#FFD700",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "02_supercars_02",
+      "path": "vehicles/supercars/02_supercars_02",
+      "name": "Luxury Supercar #02",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#111111",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "03_supercars_03",
+      "path": "vehicles/supercars/03_supercars_03",
+      "name": "Luxury Supercar #03",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#DC143C",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "04_supercars_04",
+      "path": "vehicles/supercars/04_supercars_04",
+      "name": "Luxury Supercar #04",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#0077FF",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "05_supercars_05",
+      "path": "vehicles/supercars/05_supercars_05",
+      "name": "Luxury Supercar #05",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#E5E4E2",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "06_supercars_06",
+      "path": "vehicles/supercars/06_supercars_06",
+      "name": "Luxury Supercar #06",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#FF4500",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "07_supercars_07",
+      "path": "vehicles/supercars/07_supercars_07",
+      "name": "Luxury Supercar #07",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#6F42C1",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "08_supercars_08",
+      "path": "vehicles/supercars/08_supercars_08",
+      "name": "Luxury Supercar #08",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#00C9A7",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "09_supercars_09",
+      "path": "vehicles/supercars/09_supercars_09",
+      "name": "Luxury Supercar #09",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#FFD700",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "10_supercars_10",
+      "path": "vehicles/supercars/10_supercars_10",
+      "name": "Luxury Supercar #10",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#111111",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "11_supercars_11",
+      "path": "vehicles/supercars/11_supercars_11",
+      "name": "Luxury Supercar #11",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#DC143C",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "12_supercars_12",
+      "path": "vehicles/supercars/12_supercars_12",
+      "name": "Luxury Supercar #12",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#0077FF",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "13_supercars_13",
+      "path": "vehicles/supercars/13_supercars_13",
+      "name": "Luxury Supercar #13",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#E5E4E2",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "14_supercars_14",
+      "path": "vehicles/supercars/14_supercars_14",
+      "name": "Luxury Supercar #14",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#FF4500",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "15_supercars_15",
+      "path": "vehicles/supercars/15_supercars_15",
+      "name": "Luxury Supercar #15",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#6F42C1",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "16_supercars_16",
+      "path": "vehicles/supercars/16_supercars_16",
+      "name": "Luxury Supercar #16",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#00C9A7",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "17_supercars_17",
+      "path": "vehicles/supercars/17_supercars_17",
+      "name": "Luxury Supercar #17",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#FFD700",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "18_supercars_18",
+      "path": "vehicles/supercars/18_supercars_18",
+      "name": "Luxury Supercar #18",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#111111",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "19_supercars_19",
+      "path": "vehicles/supercars/19_supercars_19",
+      "name": "Luxury Supercar #19",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#DC143C",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "20_supercars_20",
+      "path": "vehicles/supercars/20_supercars_20",
+      "name": "Luxury Supercar #20",
+      "group": "vehicles",
+      "subgroup": "supercars",
+      "category": "Supercars",
+      "palette": {
+        "primary": [
+          "#0077FF",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.202,
+          4.59,
+          1.337
+        ]
+      }
+    },
+    {
+      "id": "01_motorcycles_cycles_01",
+      "path": "vehicles/motorcycles_cycles/01_motorcycles_cycles_01",
+      "name": "Bike / Cycle #01",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "02_motorcycles_cycles_02",
+      "path": "vehicles/motorcycles_cycles/02_motorcycles_cycles_02",
+      "name": "Bike / Cycle #02",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "03_motorcycles_cycles_03",
+      "path": "vehicles/motorcycles_cycles/03_motorcycles_cycles_03",
+      "name": "Bike / Cycle #03",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.92,
+          0.948
+        ]
+      }
+    },
+    {
+      "id": "04_motorcycles_cycles_04",
+      "path": "vehicles/motorcycles_cycles/04_motorcycles_cycles_04",
+      "name": "Bike / Cycle #04",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "05_motorcycles_cycles_05",
+      "path": "vehicles/motorcycles_cycles/05_motorcycles_cycles_05",
+      "name": "Bike / Cycle #05",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "06_motorcycles_cycles_06",
+      "path": "vehicles/motorcycles_cycles/06_motorcycles_cycles_06",
+      "name": "Bike / Cycle #06",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.92,
+          0.948
+        ]
+      }
+    },
+    {
+      "id": "07_motorcycles_cycles_07",
+      "path": "vehicles/motorcycles_cycles/07_motorcycles_cycles_07",
+      "name": "Bike / Cycle #07",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "08_motorcycles_cycles_08",
+      "path": "vehicles/motorcycles_cycles/08_motorcycles_cycles_08",
+      "name": "Bike / Cycle #08",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "09_motorcycles_cycles_09",
+      "path": "vehicles/motorcycles_cycles/09_motorcycles_cycles_09",
+      "name": "Bike / Cycle #09",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.92,
+          0.948
+        ]
+      }
+    },
+    {
+      "id": "10_motorcycles_cycles_10",
+      "path": "vehicles/motorcycles_cycles/10_motorcycles_cycles_10",
+      "name": "Bike / Cycle #10",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "11_motorcycles_cycles_11",
+      "path": "vehicles/motorcycles_cycles/11_motorcycles_cycles_11",
+      "name": "Bike / Cycle #11",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "12_motorcycles_cycles_12",
+      "path": "vehicles/motorcycles_cycles/12_motorcycles_cycles_12",
+      "name": "Bike / Cycle #12",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.92,
+          0.948
+        ]
+      }
+    },
+    {
+      "id": "13_motorcycles_cycles_13",
+      "path": "vehicles/motorcycles_cycles/13_motorcycles_cycles_13",
+      "name": "Bike / Cycle #13",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "14_motorcycles_cycles_14",
+      "path": "vehicles/motorcycles_cycles/14_motorcycles_cycles_14",
+      "name": "Bike / Cycle #14",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "15_motorcycles_cycles_15",
+      "path": "vehicles/motorcycles_cycles/15_motorcycles_cycles_15",
+      "name": "Bike / Cycle #15",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.92,
+          0.948
+        ]
+      }
+    },
+    {
+      "id": "16_motorcycles_cycles_16",
+      "path": "vehicles/motorcycles_cycles/16_motorcycles_cycles_16",
+      "name": "Bike / Cycle #16",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "17_motorcycles_cycles_17",
+      "path": "vehicles/motorcycles_cycles/17_motorcycles_cycles_17",
+      "name": "Bike / Cycle #17",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.88,
+          0.929
+        ]
+      }
+    },
+    {
+      "id": "18_motorcycles_cycles_18",
+      "path": "vehicles/motorcycles_cycles/18_motorcycles_cycles_18",
+      "name": "Bike / Cycle #18",
+      "group": "vehicles",
+      "subgroup": "motorcycles_cycles",
+      "category": "Motorcycles Cycles",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 96,
+        "dimensions_m": [
+          0.68,
+          1.92,
+          0.948
+        ]
+      }
+    },
+    {
+      "id": "01_taxis_vans_01",
+      "path": "vehicles/taxis_vans/01_taxis_vans_01",
+      "name": "Taxi / Van / Bus #01",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.69
+        ]
+      }
+    },
+    {
+      "id": "02_taxis_vans_02",
+      "path": "vehicles/taxis_vans/02_taxis_vans_02",
+      "name": "Taxi / Van / Bus #02",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.42
+        ]
+      }
+    },
+    {
+      "id": "03_taxis_vans_03",
+      "path": "vehicles/taxis_vans/03_taxis_vans_03",
+      "name": "Taxi / Van / Bus #03",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.732,
+          7.76,
+          2.568
+        ]
+      }
+    },
+    {
+      "id": "04_taxis_vans_04",
+      "path": "vehicles/taxis_vans/04_taxis_vans_04",
+      "name": "Taxi / Van / Bus #04",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.69
+        ]
+      }
+    },
+    {
+      "id": "05_taxis_vans_05",
+      "path": "vehicles/taxis_vans/05_taxis_vans_05",
+      "name": "Taxi / Van / Bus #05",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.42
+        ]
+      }
+    },
+    {
+      "id": "06_taxis_vans_06",
+      "path": "vehicles/taxis_vans/06_taxis_vans_06",
+      "name": "Taxi / Van / Bus #06",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.732,
+          7.76,
+          2.568
+        ]
+      }
+    },
+    {
+      "id": "07_taxis_vans_07",
+      "path": "vehicles/taxis_vans/07_taxis_vans_07",
+      "name": "Taxi / Van / Bus #07",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.69
+        ]
+      }
+    },
+    {
+      "id": "08_taxis_vans_08",
+      "path": "vehicles/taxis_vans/08_taxis_vans_08",
+      "name": "Taxi / Van / Bus #08",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.42
+        ]
+      }
+    },
+    {
+      "id": "09_taxis_vans_09",
+      "path": "vehicles/taxis_vans/09_taxis_vans_09",
+      "name": "Taxi / Van / Bus #09",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.732,
+          7.76,
+          2.568
+        ]
+      }
+    },
+    {
+      "id": "10_taxis_vans_10",
+      "path": "vehicles/taxis_vans/10_taxis_vans_10",
+      "name": "Taxi / Van / Bus #10",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.69
+        ]
+      }
+    },
+    {
+      "id": "11_taxis_vans_11",
+      "path": "vehicles/taxis_vans/11_taxis_vans_11",
+      "name": "Taxi / Van / Bus #11",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.42
+        ]
+      }
+    },
+    {
+      "id": "12_taxis_vans_12",
+      "path": "vehicles/taxis_vans/12_taxis_vans_12",
+      "name": "Taxi / Van / Bus #12",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.732,
+          7.76,
+          2.568
+        ]
+      }
+    },
+    {
+      "id": "13_taxis_vans_13",
+      "path": "vehicles/taxis_vans/13_taxis_vans_13",
+      "name": "Taxi / Van / Bus #13",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.69
+        ]
+      }
+    },
+    {
+      "id": "14_taxis_vans_14",
+      "path": "vehicles/taxis_vans/14_taxis_vans_14",
+      "name": "Taxi / Van / Bus #14",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.42
+        ]
+      }
+    },
+    {
+      "id": "15_taxis_vans_15",
+      "path": "vehicles/taxis_vans/15_taxis_vans_15",
+      "name": "Taxi / Van / Bus #15",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 320,
+        "faces": 204,
+        "dimensions_m": [
+          2.732,
+          7.76,
+          2.568
+        ]
+      }
+    },
+    {
+      "id": "16_taxis_vans_16",
+      "path": "vehicles/taxis_vans/16_taxis_vans_16",
+      "name": "Taxi / Van / Bus #16",
+      "group": "vehicles",
+      "subgroup": "taxis_vans",
+      "category": "Taxis Vans",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 328,
+        "faces": 210,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.69
+        ]
+      }
+    },
+    {
+      "id": "01_emergency_01",
+      "path": "vehicles/emergency/01_emergency_01",
+      "name": "Emergency Vehicle #01",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.281,
+          5.36,
+          2.72
+        ]
+      }
+    },
+    {
+      "id": "02_emergency_02",
+      "path": "vehicles/emergency/02_emergency_02",
+      "name": "Emergency Vehicle #02",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 222,
+        "dimensions_m": [
+          2.732,
+          6.56,
+          2.538
+        ]
+      }
+    },
+    {
+      "id": "03_emergency_03",
+      "path": "vehicles/emergency/03_emergency_03",
+      "name": "Emergency Vehicle #03",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "04_emergency_04",
+      "path": "vehicles/emergency/04_emergency_04",
+      "name": "Emergency Vehicle #04",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.281,
+          5.36,
+          2.72
+        ]
+      }
+    },
+    {
+      "id": "05_emergency_05",
+      "path": "vehicles/emergency/05_emergency_05",
+      "name": "Emergency Vehicle #05",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 222,
+        "dimensions_m": [
+          2.732,
+          6.56,
+          2.538
+        ]
+      }
+    },
+    {
+      "id": "06_emergency_06",
+      "path": "vehicles/emergency/06_emergency_06",
+      "name": "Emergency Vehicle #06",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "07_emergency_07",
+      "path": "vehicles/emergency/07_emergency_07",
+      "name": "Emergency Vehicle #07",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.281,
+          5.36,
+          2.72
+        ]
+      }
+    },
+    {
+      "id": "08_emergency_08",
+      "path": "vehicles/emergency/08_emergency_08",
+      "name": "Emergency Vehicle #08",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 222,
+        "dimensions_m": [
+          2.732,
+          6.56,
+          2.538
+        ]
+      }
+    },
+    {
+      "id": "09_emergency_09",
+      "path": "vehicles/emergency/09_emergency_09",
+      "name": "Emergency Vehicle #09",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "10_emergency_10",
+      "path": "vehicles/emergency/10_emergency_10",
+      "name": "Emergency Vehicle #10",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.281,
+          5.36,
+          2.72
+        ]
+      }
+    },
+    {
+      "id": "11_emergency_11",
+      "path": "vehicles/emergency/11_emergency_11",
+      "name": "Emergency Vehicle #11",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 222,
+        "dimensions_m": [
+          2.732,
+          6.56,
+          2.538
+        ]
+      }
+    },
+    {
+      "id": "12_emergency_12",
+      "path": "vehicles/emergency/12_emergency_12",
+      "name": "Emergency Vehicle #12",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "13_emergency_13",
+      "path": "vehicles/emergency/13_emergency_13",
+      "name": "Emergency Vehicle #13",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.281,
+          5.36,
+          2.72
+        ]
+      }
+    },
+    {
+      "id": "14_emergency_14",
+      "path": "vehicles/emergency/14_emergency_14",
+      "name": "Emergency Vehicle #14",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 222,
+        "dimensions_m": [
+          2.732,
+          6.56,
+          2.538
+        ]
+      }
+    },
+    {
+      "id": "15_emergency_15",
+      "path": "vehicles/emergency/15_emergency_15",
+      "name": "Emergency Vehicle #15",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "16_emergency_16",
+      "path": "vehicles/emergency/16_emergency_16",
+      "name": "Emergency Vehicle #16",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.281,
+          5.36,
+          2.72
+        ]
+      }
+    },
+    {
+      "id": "17_emergency_17",
+      "path": "vehicles/emergency/17_emergency_17",
+      "name": "Emergency Vehicle #17",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 222,
+        "dimensions_m": [
+          2.732,
+          6.56,
+          2.538
+        ]
+      }
+    },
+    {
+      "id": "18_emergency_18",
+      "path": "vehicles/emergency/18_emergency_18",
+      "name": "Emergency Vehicle #18",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "19_emergency_19",
+      "path": "vehicles/emergency/19_emergency_19",
+      "name": "Emergency Vehicle #19",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 352,
+        "faces": 228,
+        "dimensions_m": [
+          2.281,
+          5.36,
+          2.72
+        ]
+      }
+    },
+    {
+      "id": "20_emergency_20",
+      "path": "vehicles/emergency/20_emergency_20",
+      "name": "Emergency Vehicle #20",
+      "group": "vehicles",
+      "subgroup": "emergency",
+      "category": "Emergency",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 222,
+        "dimensions_m": [
+          2.732,
+          6.56,
+          2.538
+        ]
+      }
+    },
+    {
+      "id": "01_security_commando_01",
+      "path": "vehicles/security_commando/01_security_commando_01",
+      "name": "Commando / BSF #01",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "02_security_commando_02",
+      "path": "vehicles/security_commando/02_security_commando_02",
+      "name": "Commando / BSF #02",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "03_security_commando_03",
+      "path": "vehicles/security_commando/03_security_commando_03",
+      "name": "Commando / BSF #03",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "04_security_commando_04",
+      "path": "vehicles/security_commando/04_security_commando_04",
+      "name": "Commando / BSF #04",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "05_security_commando_05",
+      "path": "vehicles/security_commando/05_security_commando_05",
+      "name": "Commando / BSF #05",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "06_security_commando_06",
+      "path": "vehicles/security_commando/06_security_commando_06",
+      "name": "Commando / BSF #06",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "07_security_commando_07",
+      "path": "vehicles/security_commando/07_security_commando_07",
+      "name": "Commando / BSF #07",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "08_security_commando_08",
+      "path": "vehicles/security_commando/08_security_commando_08",
+      "name": "Commando / BSF #08",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "09_security_commando_09",
+      "path": "vehicles/security_commando/09_security_commando_09",
+      "name": "Commando / BSF #09",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "10_security_commando_10",
+      "path": "vehicles/security_commando/10_security_commando_10",
+      "name": "Commando / BSF #10",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "11_security_commando_11",
+      "path": "vehicles/security_commando/11_security_commando_11",
+      "name": "Commando / BSF #11",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "12_security_commando_12",
+      "path": "vehicles/security_commando/12_security_commando_12",
+      "name": "Commando / BSF #12",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "13_security_commando_13",
+      "path": "vehicles/security_commando/13_security_commando_13",
+      "name": "Commando / BSF #13",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "14_security_commando_14",
+      "path": "vehicles/security_commando/14_security_commando_14",
+      "name": "Commando / BSF #14",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "15_security_commando_15",
+      "path": "vehicles/security_commando/15_security_commando_15",
+      "name": "Commando / BSF #15",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "16_security_commando_16",
+      "path": "vehicles/security_commando/16_security_commando_16",
+      "name": "Commando / BSF #16",
+      "group": "vehicles",
+      "subgroup": "security_commando",
+      "category": "Security Commando",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 336,
+        "faces": 216,
+        "dimensions_m": [
+          2.281,
+          4.76,
+          1.67
+        ]
+      }
+    },
+    {
+      "id": "01_trucks_tractors_tow_01",
+      "path": "vehicles/trucks_tractors_tow/01_trucks_tractors_tow_01",
+      "name": "Truck / Tractor / Tow #01",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "02_trucks_tractors_tow_02",
+      "path": "vehicles/trucks_tractors_tow/02_trucks_tractors_tow_02",
+      "name": "Truck / Tractor / Tow #02",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "03_trucks_tractors_tow_03",
+      "path": "vehicles/trucks_tractors_tow/03_trucks_tractors_tow_03",
+      "name": "Truck / Tractor / Tow #03",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "04_trucks_tractors_tow_04",
+      "path": "vehicles/trucks_tractors_tow/04_trucks_tractors_tow_04",
+      "name": "Truck / Tractor / Tow #04",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "05_trucks_tractors_tow_05",
+      "path": "vehicles/trucks_tractors_tow/05_trucks_tractors_tow_05",
+      "name": "Truck / Tractor / Tow #05",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "06_trucks_tractors_tow_06",
+      "path": "vehicles/trucks_tractors_tow/06_trucks_tractors_tow_06",
+      "name": "Truck / Tractor / Tow #06",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "07_trucks_tractors_tow_07",
+      "path": "vehicles/trucks_tractors_tow/07_trucks_tractors_tow_07",
+      "name": "Truck / Tractor / Tow #07",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "08_trucks_tractors_tow_08",
+      "path": "vehicles/trucks_tractors_tow/08_trucks_tractors_tow_08",
+      "name": "Truck / Tractor / Tow #08",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "09_trucks_tractors_tow_09",
+      "path": "vehicles/trucks_tractors_tow/09_trucks_tractors_tow_09",
+      "name": "Truck / Tractor / Tow #09",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "10_trucks_tractors_tow_10",
+      "path": "vehicles/trucks_tractors_tow/10_trucks_tractors_tow_10",
+      "name": "Truck / Tractor / Tow #10",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "11_trucks_tractors_tow_11",
+      "path": "vehicles/trucks_tractors_tow/11_trucks_tractors_tow_11",
+      "name": "Truck / Tractor / Tow #11",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "12_trucks_tractors_tow_12",
+      "path": "vehicles/trucks_tractors_tow/12_trucks_tractors_tow_12",
+      "name": "Truck / Tractor / Tow #12",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "13_trucks_tractors_tow_13",
+      "path": "vehicles/trucks_tractors_tow/13_trucks_tractors_tow_13",
+      "name": "Truck / Tractor / Tow #13",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "14_trucks_tractors_tow_14",
+      "path": "vehicles/trucks_tractors_tow/14_trucks_tractors_tow_14",
+      "name": "Truck / Tractor / Tow #14",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "15_trucks_tractors_tow_15",
+      "path": "vehicles/trucks_tractors_tow/15_trucks_tractors_tow_15",
+      "name": "Truck / Tractor / Tow #15",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "16_trucks_tractors_tow_16",
+      "path": "vehicles/trucks_tractors_tow/16_trucks_tractors_tow_16",
+      "name": "Truck / Tractor / Tow #16",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "17_trucks_tractors_tow_17",
+      "path": "vehicles/trucks_tractors_tow/17_trucks_tractors_tow_17",
+      "name": "Truck / Tractor / Tow #17",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "18_trucks_tractors_tow_18",
+      "path": "vehicles/trucks_tractors_tow/18_trucks_tractors_tow_18",
+      "name": "Truck / Tractor / Tow #18",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "19_trucks_tractors_tow_19",
+      "path": "vehicles/trucks_tractors_tow/19_trucks_tractors_tow_19",
+      "name": "Truck / Tractor / Tow #19",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "20_trucks_tractors_tow_20",
+      "path": "vehicles/trucks_tractors_tow/20_trucks_tractors_tow_20",
+      "name": "Truck / Tractor / Tow #20",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "21_trucks_tractors_tow_21",
+      "path": "vehicles/trucks_tractors_tow/21_trucks_tractors_tow_21",
+      "name": "Truck / Tractor / Tow #21",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "22_trucks_tractors_tow_22",
+      "path": "vehicles/trucks_tractors_tow/22_trucks_tractors_tow_22",
+      "name": "Truck / Tractor / Tow #22",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "23_trucks_tractors_tow_23",
+      "path": "vehicles/trucks_tractors_tow/23_trucks_tractors_tow_23",
+      "name": "Truck / Tractor / Tow #23",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "24_trucks_tractors_tow_24",
+      "path": "vehicles/trucks_tractors_tow/24_trucks_tractors_tow_24",
+      "name": "Truck / Tractor / Tow #24",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 312,
+        "faces": 198,
+        "dimensions_m": [
+          2.772,
+          7.872,
+          3.387
+        ]
+      }
+    },
+    {
+      "id": "25_trucks_tractors_tow_25",
+      "path": "vehicles/trucks_tractors_tow/25_trucks_tractors_tow_25",
+      "name": "Truck / Tractor / Tow #25",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 220,
+        "dimensions_m": [
+          2.628,
+          6.296,
+          3.144
+        ]
+      }
+    },
+    {
+      "id": "26_trucks_tractors_tow_26",
+      "path": "vehicles/trucks_tractors_tow/26_trucks_tractors_tow_26",
+      "name": "Truck / Tractor / Tow #26",
+      "group": "vehicles",
+      "subgroup": "trucks_tractors_tow",
+      "category": "Trucks Tractors Tow",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 272,
+        "faces": 168,
+        "dimensions_m": [
+          2.52,
+          3.4,
+          2.389
+        ]
+      }
+    },
+    {
+      "id": "01_military_vehicles_01",
+      "path": "vehicles/military_vehicles/01_military_vehicles_01",
+      "name": "Tank / Missile Truck #01",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "02_military_vehicles_02",
+      "path": "vehicles/military_vehicles/02_military_vehicles_02",
+      "name": "Tank / Missile Truck #02",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 480,
+        "faces": 290,
+        "dimensions_m": [
+          2.84,
+          7.0,
+          4.013
+        ]
+      }
+    },
+    {
+      "id": "03_military_vehicles_03",
+      "path": "vehicles/military_vehicles/03_military_vehicles_03",
+      "name": "Tank / Missile Truck #03",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 60,
+        "dimensions_m": [
+          1.51,
+          1.51,
+          4.31
+        ]
+      }
+    },
+    {
+      "id": "04_military_vehicles_04",
+      "path": "vehicles/military_vehicles/04_military_vehicles_04",
+      "name": "Tank / Missile Truck #04",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "05_military_vehicles_05",
+      "path": "vehicles/military_vehicles/05_military_vehicles_05",
+      "name": "Tank / Missile Truck #05",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 480,
+        "faces": 290,
+        "dimensions_m": [
+          2.84,
+          7.0,
+          4.013
+        ]
+      }
+    },
+    {
+      "id": "06_military_vehicles_06",
+      "path": "vehicles/military_vehicles/06_military_vehicles_06",
+      "name": "Tank / Missile Truck #06",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 60,
+        "dimensions_m": [
+          1.51,
+          1.51,
+          4.31
+        ]
+      }
+    },
+    {
+      "id": "07_military_vehicles_07",
+      "path": "vehicles/military_vehicles/07_military_vehicles_07",
+      "name": "Tank / Missile Truck #07",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "08_military_vehicles_08",
+      "path": "vehicles/military_vehicles/08_military_vehicles_08",
+      "name": "Tank / Missile Truck #08",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 480,
+        "faces": 290,
+        "dimensions_m": [
+          2.84,
+          7.0,
+          4.013
+        ]
+      }
+    },
+    {
+      "id": "09_military_vehicles_09",
+      "path": "vehicles/military_vehicles/09_military_vehicles_09",
+      "name": "Tank / Missile Truck #09",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 60,
+        "dimensions_m": [
+          1.51,
+          1.51,
+          4.31
+        ]
+      }
+    },
+    {
+      "id": "10_military_vehicles_10",
+      "path": "vehicles/military_vehicles/10_military_vehicles_10",
+      "name": "Tank / Missile Truck #10",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "11_military_vehicles_11",
+      "path": "vehicles/military_vehicles/11_military_vehicles_11",
+      "name": "Tank / Missile Truck #11",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 480,
+        "faces": 290,
+        "dimensions_m": [
+          2.84,
+          7.0,
+          4.013
+        ]
+      }
+    },
+    {
+      "id": "12_military_vehicles_12",
+      "path": "vehicles/military_vehicles/12_military_vehicles_12",
+      "name": "Tank / Missile Truck #12",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 60,
+        "dimensions_m": [
+          1.51,
+          1.51,
+          4.31
+        ]
+      }
+    },
+    {
+      "id": "13_military_vehicles_13",
+      "path": "vehicles/military_vehicles/13_military_vehicles_13",
+      "name": "Tank / Missile Truck #13",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "14_military_vehicles_14",
+      "path": "vehicles/military_vehicles/14_military_vehicles_14",
+      "name": "Tank / Missile Truck #14",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 480,
+        "faces": 290,
+        "dimensions_m": [
+          2.84,
+          7.0,
+          4.013
+        ]
+      }
+    },
+    {
+      "id": "15_military_vehicles_15",
+      "path": "vehicles/military_vehicles/15_military_vehicles_15",
+      "name": "Tank / Missile Truck #15",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 60,
+        "dimensions_m": [
+          1.51,
+          1.51,
+          4.31
+        ]
+      }
+    },
+    {
+      "id": "16_military_vehicles_16",
+      "path": "vehicles/military_vehicles/16_military_vehicles_16",
+      "name": "Tank / Missile Truck #16",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "17_military_vehicles_17",
+      "path": "vehicles/military_vehicles/17_military_vehicles_17",
+      "name": "Tank / Missile Truck #17",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 480,
+        "faces": 290,
+        "dimensions_m": [
+          2.84,
+          7.0,
+          4.013
+        ]
+      }
+    },
+    {
+      "id": "18_military_vehicles_18",
+      "path": "vehicles/military_vehicles/18_military_vehicles_18",
+      "name": "Tank / Missile Truck #18",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 60,
+        "dimensions_m": [
+          1.51,
+          1.51,
+          4.31
+        ]
+      }
+    },
+    {
+      "id": "19_military_vehicles_19",
+      "path": "vehicles/military_vehicles/19_military_vehicles_19",
+      "name": "Tank / Missile Truck #19",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "20_military_vehicles_20",
+      "path": "vehicles/military_vehicles/20_military_vehicles_20",
+      "name": "Tank / Missile Truck #20",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 480,
+        "faces": 290,
+        "dimensions_m": [
+          2.84,
+          7.0,
+          4.013
+        ]
+      }
+    },
+    {
+      "id": "21_military_vehicles_21",
+      "path": "vehicles/military_vehicles/21_military_vehicles_21",
+      "name": "Tank / Missile Truck #21",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 60,
+        "dimensions_m": [
+          1.51,
+          1.51,
+          4.31
+        ]
+      }
+    },
+    {
+      "id": "22_military_vehicles_22",
+      "path": "vehicles/military_vehicles/22_military_vehicles_22",
+      "name": "Tank / Missile Truck #22",
+      "group": "vehicles",
+      "subgroup": "military_vehicles",
+      "category": "Military Vehicles",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 44,
+        "dimensions_m": [
+          3.92,
+          7.25,
+          2.23
+        ]
+      }
+    },
+    {
+      "id": "01_aircraft_helicopters_01",
+      "path": "vehicles/aircraft_helicopters/01_aircraft_helicopters_01",
+      "name": "Jet / Heli / Plane #01",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "02_aircraft_helicopters_02",
+      "path": "vehicles/aircraft_helicopters/02_aircraft_helicopters_02",
+      "name": "Jet / Heli / Plane #02",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "03_aircraft_helicopters_03",
+      "path": "vehicles/aircraft_helicopters/03_aircraft_helicopters_03",
+      "name": "Jet / Heli / Plane #03",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "04_aircraft_helicopters_04",
+      "path": "vehicles/aircraft_helicopters/04_aircraft_helicopters_04",
+      "name": "Jet / Heli / Plane #04",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "05_aircraft_helicopters_05",
+      "path": "vehicles/aircraft_helicopters/05_aircraft_helicopters_05",
+      "name": "Jet / Heli / Plane #05",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "06_aircraft_helicopters_06",
+      "path": "vehicles/aircraft_helicopters/06_aircraft_helicopters_06",
+      "name": "Jet / Heli / Plane #06",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "07_aircraft_helicopters_07",
+      "path": "vehicles/aircraft_helicopters/07_aircraft_helicopters_07",
+      "name": "Jet / Heli / Plane #07",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "08_aircraft_helicopters_08",
+      "path": "vehicles/aircraft_helicopters/08_aircraft_helicopters_08",
+      "name": "Jet / Heli / Plane #08",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "09_aircraft_helicopters_09",
+      "path": "vehicles/aircraft_helicopters/09_aircraft_helicopters_09",
+      "name": "Jet / Heli / Plane #09",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "10_aircraft_helicopters_10",
+      "path": "vehicles/aircraft_helicopters/10_aircraft_helicopters_10",
+      "name": "Jet / Heli / Plane #10",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "11_aircraft_helicopters_11",
+      "path": "vehicles/aircraft_helicopters/11_aircraft_helicopters_11",
+      "name": "Jet / Heli / Plane #11",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "12_aircraft_helicopters_12",
+      "path": "vehicles/aircraft_helicopters/12_aircraft_helicopters_12",
+      "name": "Jet / Heli / Plane #12",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "13_aircraft_helicopters_13",
+      "path": "vehicles/aircraft_helicopters/13_aircraft_helicopters_13",
+      "name": "Jet / Heli / Plane #13",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "14_aircraft_helicopters_14",
+      "path": "vehicles/aircraft_helicopters/14_aircraft_helicopters_14",
+      "name": "Jet / Heli / Plane #14",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "15_aircraft_helicopters_15",
+      "path": "vehicles/aircraft_helicopters/15_aircraft_helicopters_15",
+      "name": "Jet / Heli / Plane #15",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "16_aircraft_helicopters_16",
+      "path": "vehicles/aircraft_helicopters/16_aircraft_helicopters_16",
+      "name": "Jet / Heli / Plane #16",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#E63946",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "17_aircraft_helicopters_17",
+      "path": "vehicles/aircraft_helicopters/17_aircraft_helicopters_17",
+      "name": "Jet / Heli / Plane #17",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#1D3557",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "18_aircraft_helicopters_18",
+      "path": "vehicles/aircraft_helicopters/18_aircraft_helicopters_18",
+      "name": "Jet / Heli / Plane #18",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#2A9D8F",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "19_aircraft_helicopters_19",
+      "path": "vehicles/aircraft_helicopters/19_aircraft_helicopters_19",
+      "name": "Jet / Heli / Plane #19",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#F4A261",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "20_aircraft_helicopters_20",
+      "path": "vehicles/aircraft_helicopters/20_aircraft_helicopters_20",
+      "name": "Jet / Heli / Plane #20",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "21_aircraft_helicopters_21",
+      "path": "vehicles/aircraft_helicopters/21_aircraft_helicopters_21",
+      "name": "Jet / Heli / Plane #21",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#457B9D",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "22_aircraft_helicopters_22",
+      "path": "vehicles/aircraft_helicopters/22_aircraft_helicopters_22",
+      "name": "Jet / Heli / Plane #22",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#F8F9FA",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "23_aircraft_helicopters_23",
+      "path": "vehicles/aircraft_helicopters/23_aircraft_helicopters_23",
+      "name": "Jet / Heli / Plane #23",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#212529",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "24_aircraft_helicopters_24",
+      "path": "vehicles/aircraft_helicopters/24_aircraft_helicopters_24",
+      "name": "Jet / Heli / Plane #24",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#6D597A",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "25_aircraft_helicopters_25",
+      "path": "vehicles/aircraft_helicopters/25_aircraft_helicopters_25",
+      "name": "Jet / Heli / Plane #25",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#38B000",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "26_aircraft_helicopters_26",
+      "path": "vehicles/aircraft_helicopters/26_aircraft_helicopters_26",
+      "name": "Jet / Heli / Plane #26",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#FF6D00",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "27_aircraft_helicopters_27",
+      "path": "vehicles/aircraft_helicopters/27_aircraft_helicopters_27",
+      "name": "Jet / Heli / Plane #27",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#00B4D8",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    },
+    {
+      "id": "28_aircraft_helicopters_28",
+      "path": "vehicles/aircraft_helicopters/28_aircraft_helicopters_28",
+      "name": "Jet / Heli / Plane #28",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#9B2226",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 84,
+        "faces": 54,
+        "dimensions_m": [
+          7.6,
+          9.025,
+          2.272
+        ]
+      }
+    },
+    {
+      "id": "29_aircraft_helicopters_29",
+      "path": "vehicles/aircraft_helicopters/29_aircraft_helicopters_29",
+      "name": "Jet / Heli / Plane #29",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#588157",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 172,
+        "faces": 118,
+        "dimensions_m": [
+          8.2,
+          10.8,
+          3.04
+        ]
+      }
+    },
+    {
+      "id": "30_aircraft_helicopters_30",
+      "path": "vehicles/aircraft_helicopters/30_aircraft_helicopters_30",
+      "name": "Jet / Heli / Plane #30",
+      "group": "vehicles",
+      "subgroup": "aircraft_helicopters",
+      "category": "Aircraft Helicopters",
+      "palette": {
+        "primary": [
+          "#C0C0C0",
+          "#1C1F23",
+          "#8ECAE6"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 108,
+        "faces": 66,
+        "dimensions_m": [
+          13.2,
+          12.85,
+          4.6
+        ]
+      }
+    }
+  ]
+}

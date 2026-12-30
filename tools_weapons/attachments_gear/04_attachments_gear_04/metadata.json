@@ -1,0 +1,27 @@
+{
+  "id": "04_attachments_gear_04",
+  "path": "tools_weapons/attachments_gear/04_attachments_gear_04",
+  "name": "Attachment / Gear #04",
+  "group": "tools_weapons",
+  "subgroup": "attachments_gear",
+  "category": "Attachments Gear",
+  "palette": {
+    "primary": [
+      "#C9B38C",
+      "#3E2F1E",
+      "#D4A359"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 64,
+    "faces": 38,
+    "dimensions_m": [
+      0.066,
+      0.291,
+      0.105
+    ]
+  }
+}

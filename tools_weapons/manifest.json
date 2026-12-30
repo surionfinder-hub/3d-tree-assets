@@ -1,0 +1,2705 @@
+{
+  "count": 100,
+  "assets": [
+    {
+      "id": "01_pistols_01",
+      "path": "tools_weapons/pistols/01_pistols_01",
+      "name": "Tactical Pistol #01",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 92,
+        "faces": 62,
+        "dimensions_m": [
+          0.042,
+          0.552,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "02_pistols_02",
+      "path": "tools_weapons/pistols/02_pistols_02",
+      "name": "Tactical Pistol #02",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 88,
+        "faces": 60,
+        "dimensions_m": [
+          0.061,
+          0.44,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "03_pistols_03",
+      "path": "tools_weapons/pistols/03_pistols_03",
+      "name": "Tactical Pistol #03",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 68,
+        "faces": 48,
+        "dimensions_m": [
+          0.042,
+          0.466,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "04_pistols_04",
+      "path": "tools_weapons/pistols/04_pistols_04",
+      "name": "Tactical Pistol #04",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 92,
+        "faces": 62,
+        "dimensions_m": [
+          0.042,
+          0.48,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "05_pistols_05",
+      "path": "tools_weapons/pistols/05_pistols_05",
+      "name": "Tactical Pistol #05",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 88,
+        "faces": 60,
+        "dimensions_m": [
+          0.061,
+          0.344,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "06_pistols_06",
+      "path": "tools_weapons/pistols/06_pistols_06",
+      "name": "Tactical Pistol #06",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 68,
+        "faces": 48,
+        "dimensions_m": [
+          0.042,
+          0.318,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "07_pistols_07",
+      "path": "tools_weapons/pistols/07_pistols_07",
+      "name": "Tactical Pistol #07",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 92,
+        "faces": 62,
+        "dimensions_m": [
+          0.042,
+          0.455,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "08_pistols_08",
+      "path": "tools_weapons/pistols/08_pistols_08",
+      "name": "Tactical Pistol #08",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 88,
+        "faces": 60,
+        "dimensions_m": [
+          0.061,
+          0.467,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "09_pistols_09",
+      "path": "tools_weapons/pistols/09_pistols_09",
+      "name": "Tactical Pistol #09",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 68,
+        "faces": 48,
+        "dimensions_m": [
+          0.042,
+          0.407,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "10_pistols_10",
+      "path": "tools_weapons/pistols/10_pistols_10",
+      "name": "Tactical Pistol #10",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 92,
+        "faces": 62,
+        "dimensions_m": [
+          0.042,
+          0.449,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "11_pistols_11",
+      "path": "tools_weapons/pistols/11_pistols_11",
+      "name": "Tactical Pistol #11",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 88,
+        "faces": 60,
+        "dimensions_m": [
+          0.061,
+          0.356,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "12_pistols_12",
+      "path": "tools_weapons/pistols/12_pistols_12",
+      "name": "Tactical Pistol #12",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 68,
+        "faces": 48,
+        "dimensions_m": [
+          0.042,
+          0.449,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "13_pistols_13",
+      "path": "tools_weapons/pistols/13_pistols_13",
+      "name": "Tactical Pistol #13",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 92,
+        "faces": 62,
+        "dimensions_m": [
+          0.042,
+          0.509,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "14_pistols_14",
+      "path": "tools_weapons/pistols/14_pistols_14",
+      "name": "Tactical Pistol #14",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 88,
+        "faces": 60,
+        "dimensions_m": [
+          0.061,
+          0.405,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "15_pistols_15",
+      "path": "tools_weapons/pistols/15_pistols_15",
+      "name": "Tactical Pistol #15",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 68,
+        "faces": 48,
+        "dimensions_m": [
+          0.042,
+          0.446,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "16_pistols_16",
+      "path": "tools_weapons/pistols/16_pistols_16",
+      "name": "Tactical Pistol #16",
+      "group": "tools_weapons",
+      "subgroup": "pistols",
+      "category": "Pistols",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 92,
+        "faces": 62,
+        "dimensions_m": [
+          0.042,
+          0.493,
+          0.204
+        ]
+      }
+    },
+    {
+      "id": "01_rifles_smgs_01",
+      "path": "tools_weapons/rifles_smgs/01_rifles_smgs_01",
+      "name": "Game Rifle / SMG #01",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.976,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "02_rifles_smgs_02",
+      "path": "tools_weapons/rifles_smgs/02_rifles_smgs_02",
+      "name": "Game Rifle / SMG #02",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.911,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "03_rifles_smgs_03",
+      "path": "tools_weapons/rifles_smgs/03_rifles_smgs_03",
+      "name": "Game Rifle / SMG #03",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.592,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "04_rifles_smgs_04",
+      "path": "tools_weapons/rifles_smgs/04_rifles_smgs_04",
+      "name": "Game Rifle / SMG #04",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.87,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "05_rifles_smgs_05",
+      "path": "tools_weapons/rifles_smgs/05_rifles_smgs_05",
+      "name": "Game Rifle / SMG #05",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          1.121,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "06_rifles_smgs_06",
+      "path": "tools_weapons/rifles_smgs/06_rifles_smgs_06",
+      "name": "Game Rifle / SMG #06",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.84,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "07_rifles_smgs_07",
+      "path": "tools_weapons/rifles_smgs/07_rifles_smgs_07",
+      "name": "Game Rifle / SMG #07",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.946,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "08_rifles_smgs_08",
+      "path": "tools_weapons/rifles_smgs/08_rifles_smgs_08",
+      "name": "Game Rifle / SMG #08",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.879,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "09_rifles_smgs_09",
+      "path": "tools_weapons/rifles_smgs/09_rifles_smgs_09",
+      "name": "Game Rifle / SMG #09",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.704,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "10_rifles_smgs_10",
+      "path": "tools_weapons/rifles_smgs/10_rifles_smgs_10",
+      "name": "Game Rifle / SMG #10",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.932,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "11_rifles_smgs_11",
+      "path": "tools_weapons/rifles_smgs/11_rifles_smgs_11",
+      "name": "Game Rifle / SMG #11",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.999,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "12_rifles_smgs_12",
+      "path": "tools_weapons/rifles_smgs/12_rifles_smgs_12",
+      "name": "Game Rifle / SMG #12",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.832,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "13_rifles_smgs_13",
+      "path": "tools_weapons/rifles_smgs/13_rifles_smgs_13",
+      "name": "Game Rifle / SMG #13",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          1.165,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "14_rifles_smgs_14",
+      "path": "tools_weapons/rifles_smgs/14_rifles_smgs_14",
+      "name": "Game Rifle / SMG #14",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.834,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "15_rifles_smgs_15",
+      "path": "tools_weapons/rifles_smgs/15_rifles_smgs_15",
+      "name": "Game Rifle / SMG #15",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.768,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "16_rifles_smgs_16",
+      "path": "tools_weapons/rifles_smgs/16_rifles_smgs_16",
+      "name": "Game Rifle / SMG #16",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          1.163,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "17_rifles_smgs_17",
+      "path": "tools_weapons/rifles_smgs/17_rifles_smgs_17",
+      "name": "Game Rifle / SMG #17",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.941,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "18_rifles_smgs_18",
+      "path": "tools_weapons/rifles_smgs/18_rifles_smgs_18",
+      "name": "Game Rifle / SMG #18",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.609,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "19_rifles_smgs_19",
+      "path": "tools_weapons/rifles_smgs/19_rifles_smgs_19",
+      "name": "Game Rifle / SMG #19",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.817,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "20_rifles_smgs_20",
+      "path": "tools_weapons/rifles_smgs/20_rifles_smgs_20",
+      "name": "Game Rifle / SMG #20",
+      "group": "tools_weapons",
+      "subgroup": "rifles_smgs",
+      "category": "Rifles Smgs",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 112,
+        "faces": 78,
+        "dimensions_m": [
+          0.055,
+          0.97,
+          0.306
+        ]
+      }
+    },
+    {
+      "id": "01_snipers_shotguns_01",
+      "path": "tools_weapons/snipers_shotguns/01_snipers_shotguns_01",
+      "name": "Sniper / Shotgun #01",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 128,
+        "faces": 80,
+        "dimensions_m": [
+          0.144,
+          1.484,
+          0.329
+        ]
+      }
+    },
+    {
+      "id": "02_snipers_shotguns_02",
+      "path": "tools_weapons/snipers_shotguns/02_snipers_shotguns_02",
+      "name": "Sniper / Shotgun #02",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 38,
+        "dimensions_m": [
+          0.056,
+          1.006,
+          0.19
+        ]
+      }
+    },
+    {
+      "id": "03_snipers_shotguns_03",
+      "path": "tools_weapons/snipers_shotguns/03_snipers_shotguns_03",
+      "name": "Sniper / Shotgun #03",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 128,
+        "faces": 80,
+        "dimensions_m": [
+          0.144,
+          1.484,
+          0.329
+        ]
+      }
+    },
+    {
+      "id": "04_snipers_shotguns_04",
+      "path": "tools_weapons/snipers_shotguns/04_snipers_shotguns_04",
+      "name": "Sniper / Shotgun #04",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 38,
+        "dimensions_m": [
+          0.056,
+          1.006,
+          0.19
+        ]
+      }
+    },
+    {
+      "id": "05_snipers_shotguns_05",
+      "path": "tools_weapons/snipers_shotguns/05_snipers_shotguns_05",
+      "name": "Sniper / Shotgun #05",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 128,
+        "faces": 80,
+        "dimensions_m": [
+          0.144,
+          1.484,
+          0.329
+        ]
+      }
+    },
+    {
+      "id": "06_snipers_shotguns_06",
+      "path": "tools_weapons/snipers_shotguns/06_snipers_shotguns_06",
+      "name": "Sniper / Shotgun #06",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 38,
+        "dimensions_m": [
+          0.056,
+          1.006,
+          0.19
+        ]
+      }
+    },
+    {
+      "id": "07_snipers_shotguns_07",
+      "path": "tools_weapons/snipers_shotguns/07_snipers_shotguns_07",
+      "name": "Sniper / Shotgun #07",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 128,
+        "faces": 80,
+        "dimensions_m": [
+          0.144,
+          1.484,
+          0.329
+        ]
+      }
+    },
+    {
+      "id": "08_snipers_shotguns_08",
+      "path": "tools_weapons/snipers_shotguns/08_snipers_shotguns_08",
+      "name": "Sniper / Shotgun #08",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 38,
+        "dimensions_m": [
+          0.056,
+          1.006,
+          0.19
+        ]
+      }
+    },
+    {
+      "id": "09_snipers_shotguns_09",
+      "path": "tools_weapons/snipers_shotguns/09_snipers_shotguns_09",
+      "name": "Sniper / Shotgun #09",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 128,
+        "faces": 80,
+        "dimensions_m": [
+          0.144,
+          1.484,
+          0.329
+        ]
+      }
+    },
+    {
+      "id": "10_snipers_shotguns_10",
+      "path": "tools_weapons/snipers_shotguns/10_snipers_shotguns_10",
+      "name": "Sniper / Shotgun #10",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 38,
+        "dimensions_m": [
+          0.056,
+          1.006,
+          0.19
+        ]
+      }
+    },
+    {
+      "id": "11_snipers_shotguns_11",
+      "path": "tools_weapons/snipers_shotguns/11_snipers_shotguns_11",
+      "name": "Sniper / Shotgun #11",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 128,
+        "faces": 80,
+        "dimensions_m": [
+          0.144,
+          1.484,
+          0.329
+        ]
+      }
+    },
+    {
+      "id": "12_snipers_shotguns_12",
+      "path": "tools_weapons/snipers_shotguns/12_snipers_shotguns_12",
+      "name": "Sniper / Shotgun #12",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 38,
+        "dimensions_m": [
+          0.056,
+          1.006,
+          0.19
+        ]
+      }
+    },
+    {
+      "id": "13_snipers_shotguns_13",
+      "path": "tools_weapons/snipers_shotguns/13_snipers_shotguns_13",
+      "name": "Sniper / Shotgun #13",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 128,
+        "faces": 80,
+        "dimensions_m": [
+          0.144,
+          1.484,
+          0.329
+        ]
+      }
+    },
+    {
+      "id": "14_snipers_shotguns_14",
+      "path": "tools_weapons/snipers_shotguns/14_snipers_shotguns_14",
+      "name": "Sniper / Shotgun #14",
+      "group": "tools_weapons",
+      "subgroup": "snipers_shotguns",
+      "category": "Snipers Shotguns",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 38,
+        "dimensions_m": [
+          0.056,
+          1.006,
+          0.19
+        ]
+      }
+    },
+    {
+      "id": "01_heavy_launchers_01",
+      "path": "tools_weapons/heavy_launchers/01_heavy_launchers_01",
+      "name": "Heavy Launcher #01",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "02_heavy_launchers_02",
+      "path": "tools_weapons/heavy_launchers/02_heavy_launchers_02",
+      "name": "Heavy Launcher #02",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "03_heavy_launchers_03",
+      "path": "tools_weapons/heavy_launchers/03_heavy_launchers_03",
+      "name": "Heavy Launcher #03",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "04_heavy_launchers_04",
+      "path": "tools_weapons/heavy_launchers/04_heavy_launchers_04",
+      "name": "Heavy Launcher #04",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "05_heavy_launchers_05",
+      "path": "tools_weapons/heavy_launchers/05_heavy_launchers_05",
+      "name": "Heavy Launcher #05",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "06_heavy_launchers_06",
+      "path": "tools_weapons/heavy_launchers/06_heavy_launchers_06",
+      "name": "Heavy Launcher #06",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "07_heavy_launchers_07",
+      "path": "tools_weapons/heavy_launchers/07_heavy_launchers_07",
+      "name": "Heavy Launcher #07",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "08_heavy_launchers_08",
+      "path": "tools_weapons/heavy_launchers/08_heavy_launchers_08",
+      "name": "Heavy Launcher #08",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "09_heavy_launchers_09",
+      "path": "tools_weapons/heavy_launchers/09_heavy_launchers_09",
+      "name": "Heavy Launcher #09",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "10_heavy_launchers_10",
+      "path": "tools_weapons/heavy_launchers/10_heavy_launchers_10",
+      "name": "Heavy Launcher #10",
+      "group": "tools_weapons",
+      "subgroup": "heavy_launchers",
+      "category": "Heavy Launchers",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 140,
+        "faces": 86,
+        "dimensions_m": [
+          0.213,
+          1.49,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "01_ammo_magazines_01",
+      "path": "tools_weapons/ammo_magazines/01_ammo_magazines_01",
+      "name": "Ammo / Magazine #01",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 144,
+        "faces": 84,
+        "dimensions_m": [
+          0.088,
+          0.028,
+          0.163
+        ]
+      }
+    },
+    {
+      "id": "02_ammo_magazines_02",
+      "path": "tools_weapons/ammo_magazines/02_ammo_magazines_02",
+      "name": "Ammo / Magazine #02",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.042,
+          0.111,
+          0.238
+        ]
+      }
+    },
+    {
+      "id": "03_ammo_magazines_03",
+      "path": "tools_weapons/ammo_magazines/03_ammo_magazines_03",
+      "name": "Ammo / Magazine #03",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 76,
+        "faces": 44,
+        "dimensions_m": [
+          0.217,
+          0.084,
+          0.275
+        ]
+      }
+    },
+    {
+      "id": "04_ammo_magazines_04",
+      "path": "tools_weapons/ammo_magazines/04_ammo_magazines_04",
+      "name": "Ammo / Magazine #04",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.5,
+          0.308,
+          0.312
+        ]
+      }
+    },
+    {
+      "id": "05_ammo_magazines_05",
+      "path": "tools_weapons/ammo_magazines/05_ammo_magazines_05",
+      "name": "Ammo / Magazine #05",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 144,
+        "faces": 84,
+        "dimensions_m": [
+          0.088,
+          0.028,
+          0.163
+        ]
+      }
+    },
+    {
+      "id": "06_ammo_magazines_06",
+      "path": "tools_weapons/ammo_magazines/06_ammo_magazines_06",
+      "name": "Ammo / Magazine #06",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.042,
+          0.111,
+          0.238
+        ]
+      }
+    },
+    {
+      "id": "07_ammo_magazines_07",
+      "path": "tools_weapons/ammo_magazines/07_ammo_magazines_07",
+      "name": "Ammo / Magazine #07",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 76,
+        "faces": 44,
+        "dimensions_m": [
+          0.217,
+          0.084,
+          0.275
+        ]
+      }
+    },
+    {
+      "id": "08_ammo_magazines_08",
+      "path": "tools_weapons/ammo_magazines/08_ammo_magazines_08",
+      "name": "Ammo / Magazine #08",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.5,
+          0.308,
+          0.312
+        ]
+      }
+    },
+    {
+      "id": "09_ammo_magazines_09",
+      "path": "tools_weapons/ammo_magazines/09_ammo_magazines_09",
+      "name": "Ammo / Magazine #09",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 144,
+        "faces": 84,
+        "dimensions_m": [
+          0.088,
+          0.028,
+          0.163
+        ]
+      }
+    },
+    {
+      "id": "10_ammo_magazines_10",
+      "path": "tools_weapons/ammo_magazines/10_ammo_magazines_10",
+      "name": "Ammo / Magazine #10",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.042,
+          0.111,
+          0.238
+        ]
+      }
+    },
+    {
+      "id": "11_ammo_magazines_11",
+      "path": "tools_weapons/ammo_magazines/11_ammo_magazines_11",
+      "name": "Ammo / Magazine #11",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 76,
+        "faces": 44,
+        "dimensions_m": [
+          0.217,
+          0.084,
+          0.275
+        ]
+      }
+    },
+    {
+      "id": "12_ammo_magazines_12",
+      "path": "tools_weapons/ammo_magazines/12_ammo_magazines_12",
+      "name": "Ammo / Magazine #12",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.5,
+          0.308,
+          0.312
+        ]
+      }
+    },
+    {
+      "id": "13_ammo_magazines_13",
+      "path": "tools_weapons/ammo_magazines/13_ammo_magazines_13",
+      "name": "Ammo / Magazine #13",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 144,
+        "faces": 84,
+        "dimensions_m": [
+          0.088,
+          0.028,
+          0.163
+        ]
+      }
+    },
+    {
+      "id": "14_ammo_magazines_14",
+      "path": "tools_weapons/ammo_magazines/14_ammo_magazines_14",
+      "name": "Ammo / Magazine #14",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.042,
+          0.111,
+          0.238
+        ]
+      }
+    },
+    {
+      "id": "15_ammo_magazines_15",
+      "path": "tools_weapons/ammo_magazines/15_ammo_magazines_15",
+      "name": "Ammo / Magazine #15",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 76,
+        "faces": 44,
+        "dimensions_m": [
+          0.217,
+          0.084,
+          0.275
+        ]
+      }
+    },
+    {
+      "id": "16_ammo_magazines_16",
+      "path": "tools_weapons/ammo_magazines/16_ammo_magazines_16",
+      "name": "Ammo / Magazine #16",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.5,
+          0.308,
+          0.312
+        ]
+      }
+    },
+    {
+      "id": "17_ammo_magazines_17",
+      "path": "tools_weapons/ammo_magazines/17_ammo_magazines_17",
+      "name": "Ammo / Magazine #17",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 144,
+        "faces": 84,
+        "dimensions_m": [
+          0.088,
+          0.028,
+          0.163
+        ]
+      }
+    },
+    {
+      "id": "18_ammo_magazines_18",
+      "path": "tools_weapons/ammo_magazines/18_ammo_magazines_18",
+      "name": "Ammo / Magazine #18",
+      "group": "tools_weapons",
+      "subgroup": "ammo_magazines",
+      "category": "Ammo Magazines",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.042,
+          0.111,
+          0.238
+        ]
+      }
+    },
+    {
+      "id": "01_melee_tools_01",
+      "path": "tools_weapons/melee_tools/01_melee_tools_01",
+      "name": "Melee / Tool #01",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.048,
+          0.39,
+          0.065
+        ]
+      }
+    },
+    {
+      "id": "02_melee_tools_02",
+      "path": "tools_weapons/melee_tools/02_melee_tools_02",
+      "name": "Melee / Tool #02",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.042,
+          0.243,
+          0.74
+        ]
+      }
+    },
+    {
+      "id": "03_melee_tools_03",
+      "path": "tools_weapons/melee_tools/03_melee_tools_03",
+      "name": "Melee / Tool #03",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.085,
+          0.22,
+          0.543
+        ]
+      }
+    },
+    {
+      "id": "04_melee_tools_04",
+      "path": "tools_weapons/melee_tools/04_melee_tools_04",
+      "name": "Melee / Tool #04",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.032,
+          0.146,
+          0.856
+        ]
+      }
+    },
+    {
+      "id": "05_melee_tools_05",
+      "path": "tools_weapons/melee_tools/05_melee_tools_05",
+      "name": "Melee / Tool #05",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.048,
+          0.39,
+          0.065
+        ]
+      }
+    },
+    {
+      "id": "06_melee_tools_06",
+      "path": "tools_weapons/melee_tools/06_melee_tools_06",
+      "name": "Melee / Tool #06",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.042,
+          0.243,
+          0.74
+        ]
+      }
+    },
+    {
+      "id": "07_melee_tools_07",
+      "path": "tools_weapons/melee_tools/07_melee_tools_07",
+      "name": "Melee / Tool #07",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.085,
+          0.22,
+          0.543
+        ]
+      }
+    },
+    {
+      "id": "08_melee_tools_08",
+      "path": "tools_weapons/melee_tools/08_melee_tools_08",
+      "name": "Melee / Tool #08",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.032,
+          0.146,
+          0.856
+        ]
+      }
+    },
+    {
+      "id": "09_melee_tools_09",
+      "path": "tools_weapons/melee_tools/09_melee_tools_09",
+      "name": "Melee / Tool #09",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.048,
+          0.39,
+          0.065
+        ]
+      }
+    },
+    {
+      "id": "10_melee_tools_10",
+      "path": "tools_weapons/melee_tools/10_melee_tools_10",
+      "name": "Melee / Tool #10",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.042,
+          0.243,
+          0.74
+        ]
+      }
+    },
+    {
+      "id": "11_melee_tools_11",
+      "path": "tools_weapons/melee_tools/11_melee_tools_11",
+      "name": "Melee / Tool #11",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.085,
+          0.22,
+          0.543
+        ]
+      }
+    },
+    {
+      "id": "12_melee_tools_12",
+      "path": "tools_weapons/melee_tools/12_melee_tools_12",
+      "name": "Melee / Tool #12",
+      "group": "tools_weapons",
+      "subgroup": "melee_tools",
+      "category": "Melee Tools",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 16,
+        "faces": 12,
+        "dimensions_m": [
+          0.032,
+          0.146,
+          0.856
+        ]
+      }
+    },
+    {
+      "id": "01_attachments_gear_01",
+      "path": "tools_weapons/attachments_gear/01_attachments_gear_01",
+      "name": "Attachment / Gear #01",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 38,
+        "dimensions_m": [
+          0.066,
+          0.291,
+          0.105
+        ]
+      }
+    },
+    {
+      "id": "02_attachments_gear_02",
+      "path": "tools_weapons/attachments_gear/02_attachments_gear_02",
+      "name": "Attachment / Gear #02",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.36,
+          0.26,
+          0.174
+        ]
+      }
+    },
+    {
+      "id": "03_attachments_gear_03",
+      "path": "tools_weapons/attachments_gear/03_attachments_gear_03",
+      "name": "Attachment / Gear #03",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#5C6352",
+          "#2D3129",
+          "#A8B09A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 32,
+        "dimensions_m": [
+          0.07,
+          0.273,
+          0.072
+        ]
+      }
+    },
+    {
+      "id": "04_attachments_gear_04",
+      "path": "tools_weapons/attachments_gear/04_attachments_gear_04",
+      "name": "Attachment / Gear #04",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#C9B38C",
+          "#3E2F1E",
+          "#D4A359"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 38,
+        "dimensions_m": [
+          0.066,
+          0.291,
+          0.105
+        ]
+      }
+    },
+    {
+      "id": "05_attachments_gear_05",
+      "path": "tools_weapons/attachments_gear/05_attachments_gear_05",
+      "name": "Attachment / Gear #05",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#1F2937",
+          "#0F172A",
+          "#38BDF8"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.36,
+          0.26,
+          0.174
+        ]
+      }
+    },
+    {
+      "id": "06_attachments_gear_06",
+      "path": "tools_weapons/attachments_gear/06_attachments_gear_06",
+      "name": "Attachment / Gear #06",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#7F1D1D",
+          "#1C1917",
+          "#F59E0B"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 32,
+        "dimensions_m": [
+          0.07,
+          0.273,
+          0.072
+        ]
+      }
+    },
+    {
+      "id": "07_attachments_gear_07",
+      "path": "tools_weapons/attachments_gear/07_attachments_gear_07",
+      "name": "Attachment / Gear #07",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#475569",
+          "#1E293B",
+          "#E2E8F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 38,
+        "dimensions_m": [
+          0.066,
+          0.291,
+          0.105
+        ]
+      }
+    },
+    {
+      "id": "08_attachments_gear_08",
+      "path": "tools_weapons/attachments_gear/08_attachments_gear_08",
+      "name": "Attachment / Gear #08",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#B8860B",
+          "#262626",
+          "#FFD700"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 24,
+        "faces": 18,
+        "dimensions_m": [
+          0.36,
+          0.26,
+          0.174
+        ]
+      }
+    },
+    {
+      "id": "09_attachments_gear_09",
+      "path": "tools_weapons/attachments_gear/09_attachments_gear_09",
+      "name": "Attachment / Gear #09",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#2B3036",
+          "#1C1F23",
+          "#6C757D"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 56,
+        "faces": 32,
+        "dimensions_m": [
+          0.07,
+          0.273,
+          0.072
+        ]
+      }
+    },
+    {
+      "id": "10_attachments_gear_10",
+      "path": "tools_weapons/attachments_gear/10_attachments_gear_10",
+      "name": "Attachment / Gear #10",
+      "group": "tools_weapons",
+      "subgroup": "attachments_gear",
+      "category": "Attachments Gear",
+      "palette": {
+        "primary": [
+          "#3E4348",
+          "#4E342E",
+          "#B0BEC5"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 38,
+        "dimensions_m": [
+          0.066,
+          0.291,
+          0.105
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "01_security_commando_01",
+  "path": "vehicles/security_commando/01_security_commando_01",
+  "name": "Commando / BSF #01",
+  "group": "vehicles",
+  "subgroup": "security_commando",
+  "category": "Security Commando",
+  "palette": {
+    "primary": [
+      "#E63946",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 336,
+    "faces": 216,
+    "dimensions_m": [
+      2.281,
+      4.76,
+      1.67
+    ]
+  }
+}

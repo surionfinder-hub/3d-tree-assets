@@ -1,0 +1,27 @@
+{
+  "id": "13_emergency_13",
+  "path": "vehicles/emergency/13_emergency_13",
+  "name": "Emergency Vehicle #13",
+  "group": "vehicles",
+  "subgroup": "emergency",
+  "category": "Emergency",
+  "palette": {
+    "primary": [
+      "#9B2226",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 352,
+    "faces": 228,
+    "dimensions_m": [
+      2.281,
+      5.36,
+      2.72
+    ]
+  }
+}

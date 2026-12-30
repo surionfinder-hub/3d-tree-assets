@@ -1,0 +1,27 @@
+{
+  "id": "24_cars_24",
+  "path": "vehicles/cars/24_cars_24",
+  "name": "City Car / SUV #24",
+  "group": "vehicles",
+  "subgroup": "cars",
+  "category": "Cars",
+  "palette": {
+    "primary": [
+      "#6D597A",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 328,
+    "faces": 210,
+    "dimensions_m": [
+      2.175,
+      4.405,
+      1.641
+    ]
+  }
+}

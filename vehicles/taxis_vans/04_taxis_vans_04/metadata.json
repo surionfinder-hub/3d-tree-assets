@@ -1,0 +1,27 @@
+{
+  "id": "04_taxis_vans_04",
+  "path": "vehicles/taxis_vans/04_taxis_vans_04",
+  "name": "Taxi / Van / Bus #04",
+  "group": "vehicles",
+  "subgroup": "taxis_vans",
+  "category": "Taxis Vans",
+  "palette": {
+    "primary": [
+      "#F4A261",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 328,
+    "faces": 210,
+    "dimensions_m": [
+      2.281,
+      4.76,
+      1.69
+    ]
+  }
+}

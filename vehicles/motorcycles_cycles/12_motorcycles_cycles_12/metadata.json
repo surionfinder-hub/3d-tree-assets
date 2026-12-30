@@ -1,0 +1,27 @@
+{
+  "id": "12_motorcycles_cycles_12",
+  "path": "vehicles/motorcycles_cycles/12_motorcycles_cycles_12",
+  "name": "Bike / Cycle #12",
+  "group": "vehicles",
+  "subgroup": "motorcycles_cycles",
+  "category": "Motorcycles Cycles",
+  "palette": {
+    "primary": [
+      "#00B4D8",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 152,
+    "faces": 96,
+    "dimensions_m": [
+      0.68,
+      1.92,
+      0.948
+    ]
+  }
+}

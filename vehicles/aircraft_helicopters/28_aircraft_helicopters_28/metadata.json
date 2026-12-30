@@ -1,0 +1,27 @@
+{
+  "id": "28_aircraft_helicopters_28",
+  "path": "vehicles/aircraft_helicopters/28_aircraft_helicopters_28",
+  "name": "Jet / Heli / Plane #28",
+  "group": "vehicles",
+  "subgroup": "aircraft_helicopters",
+  "category": "Aircraft Helicopters",
+  "palette": {
+    "primary": [
+      "#9B2226",
+      "#1C1F23",
+      "#8ECAE6"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 84,
+    "faces": 54,
+    "dimensions_m": [
+      7.6,
+      9.025,
+      2.272
+    ]
+  }
+}

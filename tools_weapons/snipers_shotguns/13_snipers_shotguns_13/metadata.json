@@ -1,0 +1,27 @@
+{
+  "id": "13_snipers_shotguns_13",
+  "path": "tools_weapons/snipers_shotguns/13_snipers_shotguns_13",
+  "name": "Sniper / Shotgun #13",
+  "group": "tools_weapons",
+  "subgroup": "snipers_shotguns",
+  "category": "Snipers Shotguns",
+  "palette": {
+    "primary": [
+      "#1F2937",
+      "#0F172A",
+      "#38BDF8"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb"
+  },
+  "stats": {
+    "vertices": 128,
+    "faces": 80,
+    "dimensions_m": [
+      0.144,
+      1.484,
+      0.329
+    ]
+  }
+}
