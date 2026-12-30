@@ -213,30 +213,31 @@ def build_humanoid(spec):
 
     hip_z = 0.88 * s
     torso_h = (0.48 if is_child else 0.56) * s
-    shoulder_w = (0.195 if is_female else 0.228) * s * (0.9 if is_child else 1.0)
-    hip_w = (0.102 if is_female else 0.095) * s
+    # Tuck shoulder & hip pivots snugly into torso/pelvis so limbs stay 100% connected
+    shoulder_w = (0.148 if is_female else 0.172) * s * (0.94 if is_child else 1.0)
+    hip_w = (0.090 if is_female else 0.086) * s
     hr = 0.128 * s * head_s
     ua_l = 0.275 * s
     fa_l = 0.255 * s
     th_l = 0.42 * s
     sh_l = 0.40 * s
-    arm_r = (0.046 if is_female else 0.055) * s
-    leg_r = (0.062 if is_female else 0.068) * s
+    arm_r = (0.048 if is_female else 0.056) * s
+    leg_r = (0.064 if is_female else 0.070) * s
 
     # Joint Pivot Hierarchy
     root = make_pivot("Root", (0, 0, 0))
     hips = make_pivot("Hips", (0, 0, hip_z), root)
-    torso = make_pivot("Torso", (0, 0, 0.08 * s), hips)
-    head_piv = make_pivot("Head", (0, 0, torso_h + 0.075 * s), torso)
+    torso = make_pivot("Torso", (0, 0, 0.06 * s), hips)
+    head_piv = make_pivot("Head", (0, 0, torso_h + 0.055 * s), torso)
 
-    sh_l_piv = make_pivot("Shoulder_L", (-shoulder_w, 0, torso_h - 0.04 * s), torso)
+    sh_l_piv = make_pivot("Shoulder_L", (-shoulder_w, 0, torso_h - 0.07 * s), torso)
     fa_l_piv = make_pivot("Forearm_L", (0, 0, -ua_l), sh_l_piv)
-    sh_r_piv = make_pivot("Shoulder_R", (shoulder_w, 0, torso_h - 0.04 * s), torso)
+    sh_r_piv = make_pivot("Shoulder_R", (shoulder_w, 0, torso_h - 0.07 * s), torso)
     fa_r_piv = make_pivot("Forearm_R", (0, 0, -ua_l), sh_r_piv)
 
-    th_l_piv = make_pivot("Thigh_L", (-hip_w, 0, -0.02 * s), hips)
+    th_l_piv = make_pivot("Thigh_L", (-hip_w, 0, -0.01 * s), hips)
     sn_l_piv = make_pivot("Shin_L", (0, 0, -th_l), th_l_piv)
-    th_r_piv = make_pivot("Thigh_R", (hip_w, 0, -0.02 * s), hips)
+    th_r_piv = make_pivot("Thigh_R", (hip_w, 0, -0.01 * s), hips)
     sn_r_piv = make_pivot("Shin_R", (0, 0, -th_l), th_r_piv)
 
     # --- Hips / Pelvis / Skirt ---
@@ -283,11 +284,11 @@ def build_humanoid(spec):
                      [0.022 * s] * 13, seg=8)
     make_mesh("OutfitAccent", bm_acc, m_acc, parent=torso)
 
-    # Smooth Neck
+    # Smooth Neck (extended deeply into both torso and head so zero chin gap)
     bm_neck = bmesh.new()
     add_loft(bm_neck,
-             [Vector((0, 0, torso_h * 0.90)), Vector((0, 0, torso_h + 0.055 * s))],
-             [(0.052 * s, 0.052 * s), (0.048 * s, 0.048 * s)], seg=14)
+             [Vector((0, 0, torso_h * 0.78)), Vector((0, 0, torso_h + 0.145 * s))],
+             [(0.062 * s, 0.062 * s), (0.056 * s, 0.056 * s)], seg=14)
     make_mesh("Neck", bm_neck, m_skin, parent=torso, subsurf=1)
 
     # --- Sculpted Human Head & Face ---
@@ -472,34 +473,44 @@ def build_humanoid(spec):
                          [0.24 * hr, 0.21 * hr, 0.11 * hr], seg=9)
     make_mesh("Hair", bm_hair, m_hair, parent=head_piv)
 
-    # --- Smooth Tapered Arms & Sculpted Hands ---
+    # --- Smooth Tapered Arms & Sculpted Hands (with connected ball joints!) ---
     for side, sh_p, fa_p in (("L", sh_l_piv, fa_l_piv), ("R", sh_r_piv, fa_r_piv)):
+        sx = -1.0 if side == "L" else 1.0
         bm_ua = bmesh.new()
-        add_loft(bm_ua, [Vector((0, 0, 0.02 * s)), Vector((0, 0, -ua_l * 0.5)), Vector((0, 0, -ua_l))],
-                 [(arm_r * 1.08, arm_r * 1.08), (arm_r, arm_r), (arm_r * 0.88, arm_r * 0.88)], seg=14)
+        # Rounded shoulder deltoid cap overlapping right into torso ribcage
+        add_ellipsoid(bm_ua, (-sx * arm_r * 0.42, 0, 0.0), (arm_r * 1.45, arm_r * 1.25, arm_r * 1.32), 14, 10)
+        add_loft(bm_ua, [Vector((0, 0, 0.03 * s)), Vector((0, 0, -ua_l * 0.5)), Vector((0, 0, -ua_l - 0.02 * s))],
+                 [(arm_r * 1.15, arm_r * 1.15), (arm_r * 1.02, arm_r * 1.02), (arm_r * 0.92, arm_r * 0.92)], seg=14)
         make_mesh(f"UpperArm_{side}", bm_ua, m_top, parent=sh_p, subsurf=1)
 
         bm_fa = bmesh.new()
-        add_loft(bm_fa, [Vector((0, 0, 0.01 * s)), Vector((0, 0, -fa_l * 0.55)), Vector((0, 0, -fa_l))],
-                 [(arm_r * 0.88, arm_r * 0.88), (arm_r * 0.80, arm_r * 0.80), (arm_r * 0.68, arm_r * 0.64)], seg=14)
-        add_ellipsoid(bm_fa, (0, -0.008 * s, -fa_l - 0.032 * s), (arm_r * 0.78, arm_r * 0.56, arm_r * 1.08), 12, 10)
+        # Rounded elbow ball joint overlapping both upper arm & forearm
+        add_ellipsoid(bm_fa, (0, 0, 0.0), (arm_r * 0.96, arm_r * 0.96, arm_r * 0.96), 12, 10)
+        add_loft(bm_fa, [Vector((0, 0, 0.025 * s)), Vector((0, 0, -fa_l * 0.55)), Vector((0, 0, -fa_l - 0.01 * s))],
+                 [(arm_r * 0.92, arm_r * 0.92), (arm_r * 0.82, arm_r * 0.82), (arm_r * 0.72, arm_r * 0.68)], seg=14)
+        # Connected wrist + sculpted hand
+        add_ellipsoid(bm_fa, (0, -0.006 * s, -fa_l - 0.022 * s), (arm_r * 0.82, arm_r * 0.58, arm_r * 1.12), 12, 10)
         make_mesh(f"ForearmMesh_{side}", bm_fa, m_skin, parent=fa_p, subsurf=1)
 
-    # --- Smooth Tapered Legs & Rounded Shoes ---
+    # --- Smooth Tapered Legs & Rounded Shoes (with connected ball joints!) ---
     for side, th_p, sn_p in (("L", th_l_piv, sn_l_piv), ("R", th_r_piv, sn_r_piv)):
         bm_th = bmesh.new()
-        add_loft(bm_th, [Vector((0, 0, 0.02 * s)), Vector((0, 0, -th_l * 0.5)), Vector((0, 0, -th_l))],
-                 [(leg_r * 1.16, leg_r * 1.16), (leg_r * 1.02, leg_r * 1.02), (leg_r * 0.84, leg_r * 0.84)], seg=14)
+        # Rounded hip ball cap tucked deeply inside pelvis/skirt
+        add_ellipsoid(bm_th, (0, 0, 0.02 * s), (leg_r * 1.24, leg_r * 1.24, leg_r * 1.24), 14, 10)
+        add_loft(bm_th, [Vector((0, 0, 0.08 * s)), Vector((0, 0, -th_l * 0.5)), Vector((0, 0, -th_l - 0.025 * s))],
+                 [(leg_r * 1.18, leg_r * 1.18), (leg_r * 1.04, leg_r * 1.04), (leg_r * 0.90, leg_r * 0.90)], seg=14)
         make_mesh(f"ThighMesh_{side}", bm_th, m_bot, parent=th_p, subsurf=1)
 
         bm_sn = bmesh.new()
-        add_loft(bm_sn, [Vector((0, 0, 0.01 * s)), Vector((0, 0, -sh_l * 0.45)), Vector((0, 0, -sh_l))],
-                 [(leg_r * 0.84, leg_r * 0.84), (leg_r * 0.80, leg_r * 0.84), (leg_r * 0.62, leg_r * 0.64)], seg=14)
+        # Rounded knee ball joint so walking bends never split open
+        add_ellipsoid(bm_sn, (0, 0, 0.0), (leg_r * 0.98, leg_r * 0.98, leg_r * 0.98), 12, 10)
+        add_loft(bm_sn, [Vector((0, 0, 0.04 * s)), Vector((0, 0, -sh_l * 0.45)), Vector((0, 0, -sh_l - 0.02 * s))],
+                 [(leg_r * 0.90, leg_r * 0.90), (leg_r * 0.84, leg_r * 0.86), (leg_r * 0.68, leg_r * 0.70)], seg=14)
         make_mesh(f"ShinMesh_{side}", bm_sn, m_bot if not spec.get("skirt") else m_skin, parent=sn_p, subsurf=1)
 
         bm_shoe = bmesh.new()
-        add_loft(bm_shoe, [Vector((0, 0.02 * s, -sh_l - 0.01 * s)), Vector((0, -0.055 * s, -sh_l - 0.015 * s)), Vector((0, -0.115 * s, -sh_l - 0.022 * s))],
-                 [(leg_r * 0.86, leg_r * 0.72), (leg_r * 0.92, leg_r * 0.68), (leg_r * 0.72, leg_r * 0.45)], seg=12)
+        add_loft(bm_shoe, [Vector((0, 0.02 * s, -sh_l + 0.01 * s)), Vector((0, -0.055 * s, -sh_l - 0.005 * s)), Vector((0, -0.115 * s, -sh_l - 0.015 * s))],
+                 [(leg_r * 0.90, leg_r * 0.78), (leg_r * 0.94, leg_r * 0.72), (leg_r * 0.74, leg_r * 0.48)], seg=12)
         make_mesh(f"Shoe_{side}", bm_shoe, m_shoe, parent=sn_p, subsurf=1)
 
     # --- Embedded NLA Animations ---
@@ -711,17 +722,18 @@ def build_animal(spec):
                      [0.072, 0.088, 0.045], seg=10)
     make_mesh("TailMesh", bm_t, m_sec if aid in ("03_horse", "05_cow") else m_main, parent=tail, subsurf=1)
 
-    # --- Smooth Curved Tapered Legs + Sculpted Hooves/Paws ---
+    # --- Smooth Curved Tapered Legs + Sculpted Hooves/Paws (deeply socketed!) ---
     for name, lp, is_back in (("FL", fl, False), ("FR", fr, False), ("BL", bl, True), ("BR", br, True)):
         bm_l = bmesh.new()
         bend = 0.05 * leg_l if is_back else -0.02 * leg_l
+        add_ellipsoid(bm_l, (0, 0, 0.06 * leg_l), (leg_r * 1.65, leg_r * 1.75, leg_r * 1.65), 14, 10)
         add_loft(bm_l,
-                 [Vector((0, 0, 0.06 * leg_l)),
+                 [Vector((0, 0, 0.14 * leg_l)),
                   Vector((0, bend * 0.8, -leg_l * 0.34)),
                   Vector((0, -bend * 0.5, -leg_l * 0.68)),
                   Vector((0, 0, -leg_l * 0.94))],
-                 [(leg_r * 1.48, leg_r * 1.62), (leg_r * 1.06, leg_r * 1.15),
-                  (leg_r * 0.82, leg_r * 0.88), (leg_r * 0.72, leg_r * 0.78)], seg=14)
+                 [(leg_r * 1.56, leg_r * 1.68), (leg_r * 1.08, leg_r * 1.18),
+                  (leg_r * 0.84, leg_r * 0.90), (leg_r * 0.74, leg_r * 0.80)], seg=14)
         make_mesh(f"LegMesh_{name}", bm_l, m_main, parent=lp, subsurf=1)
 
         bm_p = bmesh.new()
