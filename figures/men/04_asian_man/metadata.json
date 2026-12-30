@@ -1,0 +1,50 @@
+{
+  "id": "04_asian_man",
+  "path": "figures/men/04_asian_man",
+  "name": "Asian Man",
+  "group": "figures",
+  "subgroup": "men",
+  "category": "Men",
+  "palette": {
+    "primary": [
+      "#E6BC98",
+      "#3949AB",
+      "#455A64"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2524,
+    "faces": 2714,
+    "dimensions_m": [
+      0.562,
+      1.029,
+      1.814
+    ]
+  }
+}

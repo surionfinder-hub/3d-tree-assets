@@ -1,0 +1,50 @@
+{
+  "id": "01_white_man",
+  "path": "figures/men/01_white_man",
+  "name": "White Man",
+  "group": "figures",
+  "subgroup": "men",
+  "category": "Men",
+  "palette": {
+    "primary": [
+      "#F2C9A5",
+      "#1E88E5",
+      "#37474F"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2476,
+    "faces": 2684,
+    "dimensions_m": [
+      0.568,
+      1.039,
+      1.803
+    ]
+  }
+}

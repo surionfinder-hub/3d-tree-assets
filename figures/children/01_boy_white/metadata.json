@@ -1,0 +1,50 @@
+{
+  "id": "01_boy_white",
+  "path": "figures/children/01_boy_white",
+  "name": "White Boy",
+  "group": "figures",
+  "subgroup": "children",
+  "category": "Children",
+  "palette": {
+    "primary": [
+      "#F4CCB0",
+      "#29B6F6",
+      "#3949AB"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2524,
+    "faces": 2714,
+    "dimensions_m": [
+      0.344,
+      0.686,
+      1.201
+    ]
+  }
+}

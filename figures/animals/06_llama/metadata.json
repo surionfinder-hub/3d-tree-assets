@@ -1,0 +1,47 @@
+{
+  "id": "06_llama",
+  "path": "figures/animals/06_llama",
+  "name": "Cream Llama",
+  "group": "figures",
+  "subgroup": "animals",
+  "category": "Animals",
+  "palette": {
+    "primary": [
+      "#F0E6D2",
+      "#DCCBB0",
+      "#5D4037"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Body",
+      "Neck",
+      "Head",
+      "Tail",
+      "Leg_FL",
+      "Leg_FR",
+      "Leg_BL",
+      "Leg_BR"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "HeadTurn"
+    ]
+  },
+  "stats": {
+    "vertices": 1494,
+    "faces": 1634,
+    "dimensions_m": [
+      0.672,
+      1.869,
+      2.12
+    ]
+  }
+}

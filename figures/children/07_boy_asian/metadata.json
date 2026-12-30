@@ -1,0 +1,50 @@
+{
+  "id": "07_boy_asian",
+  "path": "figures/children/07_boy_asian",
+  "name": "Asian Boy",
+  "group": "figures",
+  "subgroup": "children",
+  "category": "Children",
+  "palette": {
+    "primary": [
+      "#E6BC98",
+      "#26A69A",
+      "#4E342E"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2476,
+    "faces": 2684,
+    "dimensions_m": [
+      0.339,
+      0.676,
+      1.159
+    ]
+  }
+}

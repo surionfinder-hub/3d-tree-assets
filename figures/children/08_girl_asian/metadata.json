@@ -1,0 +1,50 @@
+{
+  "id": "08_girl_asian",
+  "path": "figures/children/08_girl_asian",
+  "name": "Asian Girl",
+  "group": "figures",
+  "subgroup": "children",
+  "category": "Children",
+  "palette": {
+    "primary": [
+      "#E9C3A3",
+      "#FDD835",
+      "#5C6BC0"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2576,
+    "faces": 2780,
+    "dimensions_m": [
+      0.31,
+      0.654,
+      1.124
+    ]
+  }
+}

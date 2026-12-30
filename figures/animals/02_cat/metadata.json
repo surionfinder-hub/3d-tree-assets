@@ -1,0 +1,47 @@
+{
+  "id": "02_cat",
+  "path": "figures/animals/02_cat",
+  "name": "Ginger Cat",
+  "group": "figures",
+  "subgroup": "animals",
+  "category": "Animals",
+  "palette": {
+    "primary": [
+      "#E67E22",
+      "#FDEBD0",
+      "#3E2723"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Body",
+      "Neck",
+      "Head",
+      "Tail",
+      "Leg_FL",
+      "Leg_FR",
+      "Leg_BL",
+      "Leg_BR"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "HeadTurn"
+    ]
+  },
+  "stats": {
+    "vertices": 1408,
+    "faces": 1538,
+    "dimensions_m": [
+      0.306,
+      1.029,
+      0.77
+    ]
+  }
+}

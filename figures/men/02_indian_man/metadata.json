@@ -1,0 +1,50 @@
+{
+  "id": "02_indian_man",
+  "path": "figures/men/02_indian_man",
+  "name": "Indian Man",
+  "group": "figures",
+  "subgroup": "men",
+  "category": "Men",
+  "palette": {
+    "primary": [
+      "#B97A56",
+      "#FF8F00",
+      "#F5F5F0"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2504,
+    "faces": 2700,
+    "dimensions_m": [
+      0.568,
+      1.039,
+      1.803
+    ]
+  }
+}

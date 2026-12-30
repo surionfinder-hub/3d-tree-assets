@@ -1,0 +1,47 @@
+{
+  "id": "03_horse",
+  "path": "figures/animals/03_horse",
+  "name": "Bay Horse",
+  "group": "figures",
+  "subgroup": "animals",
+  "category": "Animals",
+  "palette": {
+    "primary": [
+      "#7B4B2A",
+      "#2C1B12",
+      "#1E140E"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Body",
+      "Neck",
+      "Head",
+      "Tail",
+      "Leg_FL",
+      "Leg_FR",
+      "Leg_BL",
+      "Leg_BR"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "HeadTurn"
+    ]
+  },
+  "stats": {
+    "vertices": 1466,
+    "faces": 1602,
+    "dimensions_m": [
+      0.743,
+      2.39,
+      2.178
+    ]
+  }
+}

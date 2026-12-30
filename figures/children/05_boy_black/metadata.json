@@ -1,0 +1,50 @@
+{
+  "id": "05_boy_black",
+  "path": "figures/children/05_boy_black",
+  "name": "Black Boy",
+  "group": "figures",
+  "subgroup": "children",
+  "category": "Children",
+  "palette": {
+    "primary": [
+      "#5C3A21",
+      "#FFB300",
+      "#37474F"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2476,
+    "faces": 2684,
+    "dimensions_m": [
+      0.349,
+      0.696,
+      1.195
+    ]
+  }
+}

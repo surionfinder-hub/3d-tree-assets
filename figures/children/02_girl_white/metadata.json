@@ -1,0 +1,50 @@
+{
+  "id": "02_girl_white",
+  "path": "figures/children/02_girl_white",
+  "name": "White Girl",
+  "group": "figures",
+  "subgroup": "children",
+  "category": "Children",
+  "palette": {
+    "primary": [
+      "#F5D0B5",
+      "#FF7043",
+      "#FFF3E0"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2648,
+    "faces": 2860,
+    "dimensions_m": [
+      0.315,
+      0.665,
+      1.141
+    ]
+  }
+}

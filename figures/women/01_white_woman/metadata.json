@@ -1,0 +1,50 @@
+{
+  "id": "01_white_woman",
+  "path": "figures/women/01_white_woman",
+  "name": "White Woman",
+  "group": "figures",
+  "subgroup": "women",
+  "category": "Women",
+  "palette": {
+    "primary": [
+      "#F5D0B5",
+      "#E53935",
+      "#37474F"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2590,
+    "faces": 2796,
+    "dimensions_m": [
+      0.463,
+      0.976,
+      1.695
+    ]
+  }
+}

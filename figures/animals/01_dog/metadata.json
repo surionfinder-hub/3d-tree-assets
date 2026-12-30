@@ -1,0 +1,47 @@
+{
+  "id": "01_dog",
+  "path": "figures/animals/01_dog",
+  "name": "Golden Dog",
+  "group": "figures",
+  "subgroup": "animals",
+  "category": "Animals",
+  "palette": {
+    "primary": [
+      "#D4A359",
+      "#F5DEB3",
+      "#2B2118"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Body",
+      "Neck",
+      "Head",
+      "Tail",
+      "Leg_FL",
+      "Leg_FR",
+      "Leg_BL",
+      "Leg_BR"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "HeadTurn"
+    ]
+  },
+  "stats": {
+    "vertices": 1480,
+    "faces": 1618,
+    "dimensions_m": [
+      0.459,
+      1.357,
+      1.064
+    ]
+  }
+}

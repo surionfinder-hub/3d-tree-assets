@@ -1,0 +1,50 @@
+{
+  "id": "03_black_man",
+  "path": "figures/men/03_black_man",
+  "name": "Black Man",
+  "group": "figures",
+  "subgroup": "men",
+  "category": "Men",
+  "palette": {
+    "primary": [
+      "#5C3A21",
+      "#2E7D32",
+      "#263238"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2476,
+    "faces": 2684,
+    "dimensions_m": [
+      0.579,
+      1.06,
+      1.839
+    ]
+  }
+}

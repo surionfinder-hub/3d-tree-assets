@@ -1,0 +1,47 @@
+{
+  "id": "05_cow",
+  "path": "figures/animals/05_cow",
+  "name": "Dairy Cow",
+  "group": "figures",
+  "subgroup": "animals",
+  "category": "Animals",
+  "palette": {
+    "primary": [
+      "#F2F2F2",
+      "#F8BBD0",
+      "#212121"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Body",
+      "Neck",
+      "Head",
+      "Tail",
+      "Leg_FL",
+      "Leg_FR",
+      "Leg_BL",
+      "Leg_BR"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "HeadTurn"
+    ]
+  },
+  "stats": {
+    "vertices": 1656,
+    "faces": 1798,
+    "dimensions_m": [
+      0.855,
+      2.125,
+      1.912
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "04_girl_indian",
+  "path": "figures/children/04_girl_indian",
+  "name": "Indian Girl",
+  "group": "figures",
+  "subgroup": "children",
+  "category": "Children",
+  "palette": {
+    "primary": [
+      "#C07F59",
+      "#AB47BC",
+      "#FFD54F"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2700,
+    "faces": 2912,
+    "dimensions_m": [
+      0.315,
+      0.665,
+      1.141
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "03_black_woman",
+  "path": "figures/women/03_black_woman",
+  "name": "Black Woman",
+  "group": "figures",
+  "subgroup": "women",
+  "category": "Women",
+  "palette": {
+    "primary": [
+      "#5E3B23",
+      "#00897B",
+      "#263238"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2604,
+    "faces": 2824,
+    "dimensions_m": [
+      0.467,
+      0.987,
+      1.765
+    ]
+  }
+}

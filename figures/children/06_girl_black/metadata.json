@@ -1,0 +1,50 @@
+{
+  "id": "06_girl_black",
+  "path": "figures/children/06_girl_black",
+  "name": "Black Girl",
+  "group": "figures",
+  "subgroup": "children",
+  "category": "Children",
+  "palette": {
+    "primary": [
+      "#5E3B23",
+      "#EC407A",
+      "#455A64"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2632,
+    "faces": 2840,
+    "dimensions_m": [
+      0.319,
+      0.675,
+      1.204
+    ]
+  }
+}

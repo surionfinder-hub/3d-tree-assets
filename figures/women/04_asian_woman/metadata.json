@@ -1,0 +1,50 @@
+{
+  "id": "04_asian_woman",
+  "path": "figures/women/04_asian_woman",
+  "name": "Asian Woman",
+  "group": "figures",
+  "subgroup": "women",
+  "category": "Women",
+  "palette": {
+    "primary": [
+      "#E9C3A3",
+      "#8E24AA",
+      "#ECEFF1"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2590,
+    "faces": 2796,
+    "dimensions_m": [
+      0.453,
+      0.956,
+      1.659
+    ]
+  }
+}

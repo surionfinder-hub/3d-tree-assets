@@ -1,0 +1,50 @@
+{
+  "id": "02_indian_woman",
+  "path": "figures/women/02_indian_woman",
+  "name": "Indian Woman",
+  "group": "figures",
+  "subgroup": "women",
+  "category": "Women",
+  "palette": {
+    "primary": [
+      "#C07F59",
+      "#D81B60",
+      "#AD1457"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "rig": {
+    "joints": [
+      "Root",
+      "Hips",
+      "Torso",
+      "Head",
+      "Shoulder_L",
+      "Forearm_L",
+      "Shoulder_R",
+      "Forearm_R",
+      "Thigh_L",
+      "Shin_L",
+      "Thigh_R",
+      "Shin_R"
+    ],
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave"
+    ]
+  },
+  "stats": {
+    "vertices": 2580,
+    "faces": 2778,
+    "dimensions_m": [
+      0.458,
+      0.966,
+      1.677
+    ]
+  }
+}
