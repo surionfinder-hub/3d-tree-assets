@@ -1,0 +1,39 @@
+{
+  "id": "16_blue_spruce",
+  "name": "Blue Spruce",
+  "category": "Conifer",
+  "style": "conifer",
+  "palette": {
+    "bark": "#4E342E",
+    "foliage": [
+      "#006064",
+      "#00838F",
+      "#4DD0E1"
+    ],
+    "ground": "#546E7A"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 475,
+    "faces": 541,
+    "dimensions_m": [
+      3.973,
+      3.76,
+      8.028
+    ],
+    "bbox_min": [
+      -1.901,
+      -1.966,
+      -0.04
+    ],
+    "bbox_max": [
+      2.071,
+      1.794,
+      7.989
+    ]
+  }
+}

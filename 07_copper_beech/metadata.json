@@ -1,0 +1,39 @@
+{
+  "id": "07_copper_beech",
+  "name": "Copper Beech",
+  "category": "Deciduous",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#616161",
+    "foliage": [
+      "#4A148C",
+      "#6A1B9A",
+      "#8E24AA"
+    ],
+    "ground": "#558B2F"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      5.2,
+      4.671,
+      6.56
+    ],
+    "bbox_min": [
+      -2.471,
+      -2.151,
+      -0.048
+    ],
+    "bbox_max": [
+      2.729,
+      2.52,
+      6.511
+    ]
+  }
+}

@@ -1,0 +1,1178 @@
+{
+  "count": 30,
+  "trees": [
+    {
+      "id": "01_royal_oak",
+      "name": "Royal Oak",
+      "category": "Deciduous",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#4E342E",
+        "foliage": [
+          "#2E7D32",
+          "#388E3C",
+          "#66BB6A"
+        ],
+        "ground": "#558B2F"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.703,
+          5.447,
+          6.445
+        ],
+        "bbox_min": [
+          -2.074,
+          -2.755,
+          -0.05
+        ],
+        "bbox_max": [
+          2.629,
+          2.692,
+          6.395
+        ]
+      }
+    },
+    {
+      "id": "02_japanese_maple",
+      "name": "Japanese Maple",
+      "category": "Deciduous",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#3E2723",
+        "foliage": [
+          "#B71C1C",
+          "#D32F2F",
+          "#FF5722"
+        ],
+        "ground": "#6D4C41"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.181,
+          4.391,
+          5.12
+        ],
+        "bbox_min": [
+          -2.668,
+          -2.656,
+          -0.038
+        ],
+        "bbox_max": [
+          1.513,
+          1.734,
+          5.082
+        ]
+      }
+    },
+    {
+      "id": "03_silver_birch",
+      "name": "Silver Birch",
+      "category": "Deciduous",
+      "style": "birch",
+      "palette": {
+        "bark": "#ECEFF1",
+        "foliage": [
+          "#F9A825",
+          "#FBC02D",
+          "#FFF176"
+        ],
+        "ground": "#8D6E63",
+        "accent": "#37474F"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1163,
+        "faces": 1596,
+        "dimensions_m": [
+          3.455,
+          4.055,
+          6.802
+        ],
+        "bbox_min": [
+          -1.447,
+          -2.177,
+          -0.034
+        ],
+        "bbox_max": [
+          2.008,
+          1.877,
+          6.768
+        ]
+      }
+    },
+    {
+      "id": "04_weeping_willow",
+      "name": "Weeping Willow",
+      "category": "Deciduous",
+      "style": "willow",
+      "palette": {
+        "bark": "#5D4037",
+        "foliage": [
+          "#558B2F",
+          "#7CB342",
+          "#AED581"
+        ],
+        "ground": "#43A047"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 3528,
+        "faces": 3792,
+        "dimensions_m": [
+          4.611,
+          5.558,
+          4.793
+        ],
+        "bbox_min": [
+          -2.016,
+          -2.118,
+          -0.047
+        ],
+        "bbox_max": [
+          2.595,
+          3.44,
+          4.746
+        ]
+      }
+    },
+    {
+      "id": "05_golden_aspen",
+      "name": "Golden Aspen",
+      "category": "Deciduous",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#D7CCC8",
+        "foliage": [
+          "#FFB300",
+          "#FFCA28",
+          "#FFE082"
+        ],
+        "ground": "#795548"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1096,
+        "faces": 1611,
+        "dimensions_m": [
+          4.566,
+          5.329,
+          7.226
+        ],
+        "bbox_min": [
+          -1.8,
+          -2.72,
+          -0.035
+        ],
+        "bbox_max": [
+          2.766,
+          2.609,
+          7.191
+        ]
+      }
+    },
+    {
+      "id": "06_autumn_elm",
+      "name": "Autumn Elm",
+      "category": "Deciduous",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#4A3728",
+        "foliage": [
+          "#BF360C",
+          "#E64A19",
+          "#FF8A65"
+        ],
+        "ground": "#6D4C41"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.933,
+          4.563,
+          6.368
+        ],
+        "bbox_min": [
+          -2.621,
+          -2.537,
+          -0.045
+        ],
+        "bbox_max": [
+          2.311,
+          2.027,
+          6.323
+        ]
+      }
+    },
+    {
+      "id": "07_copper_beech",
+      "name": "Copper Beech",
+      "category": "Deciduous",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#616161",
+        "foliage": [
+          "#4A148C",
+          "#6A1B9A",
+          "#8E24AA"
+        ],
+        "ground": "#558B2F"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          5.2,
+          4.671,
+          6.56
+        ],
+        "bbox_min": [
+          -2.471,
+          -2.151,
+          -0.048
+        ],
+        "bbox_max": [
+          2.729,
+          2.52,
+          6.511
+        ]
+      }
+    },
+    {
+      "id": "08_linden_heartwood",
+      "name": "Linden Heartwood",
+      "category": "Deciduous",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#54433A",
+        "foliage": [
+          "#689F38",
+          "#8BC34A",
+          "#C5E1A5"
+        ],
+        "ground": "#388E3C"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1096,
+        "faces": 1611,
+        "dimensions_m": [
+          5.011,
+          5.023,
+          5.811
+        ],
+        "bbox_min": [
+          -2.591,
+          -2.53,
+          -0.042
+        ],
+        "bbox_max": [
+          2.42,
+          2.493,
+          5.768
+        ]
+      }
+    },
+    {
+      "id": "09_sakura_cherry",
+      "name": "Sakura Cherry",
+      "category": "Flowering",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#3E2A26",
+        "foliage": [
+          "#F48FB1",
+          "#F8BBD0",
+          "#FCE4EC"
+        ],
+        "ground": "#66BB6A"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.761,
+          4.471,
+          5.875
+        ],
+        "bbox_min": [
+          -2.139,
+          -2.077,
+          -0.063
+        ],
+        "bbox_max": [
+          2.622,
+          2.394,
+          5.813
+        ]
+      }
+    },
+    {
+      "id": "10_jacaranda_purple",
+      "name": "Jacaranda Purple",
+      "category": "Flowering",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#5D4037",
+        "foliage": [
+          "#7E57C2",
+          "#9575CD",
+          "#D1C4E9"
+        ],
+        "ground": "#558B2F"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          5.083,
+          4.831,
+          6.303
+        ],
+        "bbox_min": [
+          -2.568,
+          -2.385,
+          -0.043
+        ],
+        "bbox_max": [
+          2.515,
+          2.446,
+          6.26
+        ]
+      }
+    },
+    {
+      "id": "11_royal_poinciana",
+      "name": "Royal Poinciana",
+      "category": "Flowering",
+      "style": "umbrella",
+      "palette": {
+        "bark": "#4E342E",
+        "foliage": [
+          "#D84315",
+          "#FF5722",
+          "#FFAB91"
+        ],
+        "ground": "#689F38"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1424,
+        "faces": 2147,
+        "dimensions_m": [
+          5.619,
+          6.117,
+          5.329
+        ],
+        "bbox_min": [
+          -2.485,
+          -3.247,
+          -0.045
+        ],
+        "bbox_max": [
+          3.134,
+          2.87,
+          5.284
+        ]
+      }
+    },
+    {
+      "id": "12_magnolia_blossom",
+      "name": "Magnolia Blossom",
+      "category": "Flowering",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#5D524C",
+        "foliage": [
+          "#2E7D32",
+          "#FFF8E1",
+          "#F8BBD0"
+        ],
+        "ground": "#4CAF50"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1096,
+        "faces": 1611,
+        "dimensions_m": [
+          4.01,
+          3.517,
+          5.244
+        ],
+        "bbox_min": [
+          -1.616,
+          -1.546,
+          -0.04
+        ],
+        "bbox_max": [
+          2.393,
+          1.971,
+          5.204
+        ]
+      }
+    },
+    {
+      "id": "13_wisteria_cascade",
+      "name": "Wisteria Cascade",
+      "category": "Flowering",
+      "style": "willow",
+      "palette": {
+        "bark": "#4A3B32",
+        "foliage": [
+          "#7B1FA2",
+          "#BA68C8",
+          "#E1BEE7"
+        ],
+        "ground": "#558B2F"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 3066,
+        "faces": 3291,
+        "dimensions_m": [
+          4.414,
+          4.351,
+          5.113
+        ],
+        "bbox_min": [
+          -2.237,
+          -2.241,
+          -0.094
+        ],
+        "bbox_max": [
+          2.177,
+          2.11,
+          5.019
+        ]
+      }
+    },
+    {
+      "id": "14_golden_laburnum",
+      "name": "Golden Laburnum",
+      "category": "Flowering",
+      "style": "willow",
+      "palette": {
+        "bark": "#5C4B3B",
+        "foliage": [
+          "#F57F17",
+          "#FDD835",
+          "#FFF59D"
+        ],
+        "ground": "#689F38"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 3066,
+        "faces": 3291,
+        "dimensions_m": [
+          4.142,
+          4.156,
+          4.519
+        ],
+        "bbox_min": [
+          -2.274,
+          -1.804,
+          -0.053
+        ],
+        "bbox_max": [
+          1.869,
+          2.351,
+          4.466
+        ]
+      }
+    },
+    {
+      "id": "15_alpine_pine",
+      "name": "Alpine Pine",
+      "category": "Conifer",
+      "style": "conifer",
+      "palette": {
+        "bark": "#5D3A1A",
+        "foliage": [
+          "#1B5E20",
+          "#2E7D32",
+          "#388E3C"
+        ],
+        "ground": "#5D4037"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 445,
+        "faces": 499,
+        "dimensions_m": [
+          4.218,
+          4.251,
+          7.855
+        ],
+        "bbox_min": [
+          -1.965,
+          -2.119,
+          -0.041
+        ],
+        "bbox_max": [
+          2.252,
+          2.132,
+          7.814
+        ]
+      }
+    },
+    {
+      "id": "16_blue_spruce",
+      "name": "Blue Spruce",
+      "category": "Conifer",
+      "style": "conifer",
+      "palette": {
+        "bark": "#4E342E",
+        "foliage": [
+          "#006064",
+          "#00838F",
+          "#4DD0E1"
+        ],
+        "ground": "#546E7A"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 475,
+        "faces": 541,
+        "dimensions_m": [
+          3.973,
+          3.76,
+          8.028
+        ],
+        "bbox_min": [
+          -1.901,
+          -1.966,
+          -0.04
+        ],
+        "bbox_max": [
+          2.071,
+          1.794,
+          7.989
+        ]
+      }
+    },
+    {
+      "id": "17_giant_sequoia",
+      "name": "Giant Sequoia",
+      "category": "Conifer",
+      "style": "sequoia",
+      "palette": {
+        "bark": "#8D3B28",
+        "foliage": [
+          "#1B5E20",
+          "#2E7D32",
+          "#558B2F"
+        ],
+        "ground": "#6D4C41"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 546,
+        "faces": 591,
+        "dimensions_m": [
+          4.76,
+          4.76,
+          10.062
+        ],
+        "bbox_min": [
+          -2.38,
+          -2.38,
+          -0.07
+        ],
+        "bbox_max": [
+          2.38,
+          2.38,
+          9.992
+        ]
+      }
+    },
+    {
+      "id": "18_italian_cypress",
+      "name": "Italian Cypress",
+      "category": "Conifer",
+      "style": "cypress",
+      "palette": {
+        "bark": "#4E3B31",
+        "foliage": [
+          "#33691E",
+          "#558B2F",
+          "#689F38"
+        ],
+        "ground": "#8D6E63"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 374,
+        "faces": 619,
+        "dimensions_m": [
+          2.624,
+          2.624,
+          8.073
+        ],
+        "bbox_min": [
+          -1.312,
+          -1.312,
+          0.0
+        ],
+        "bbox_max": [
+          1.312,
+          1.312,
+          8.073
+        ]
+      }
+    },
+    {
+      "id": "19_cedar_of_lebanon",
+      "name": "Cedar of Lebanon",
+      "category": "Conifer",
+      "style": "cedar",
+      "palette": {
+        "bark": "#4B3621",
+        "foliage": [
+          "#1E4620",
+          "#2E7D32",
+          "#4CAF50"
+        ],
+        "ground": "#795548"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1494,
+        "faces": 2229,
+        "dimensions_m": [
+          5.195,
+          5.104,
+          7.27
+        ],
+        "bbox_min": [
+          -2.527,
+          -2.474,
+          -0.056
+        ],
+        "bbox_max": [
+          2.667,
+          2.63,
+          7.214
+        ]
+      }
+    },
+    {
+      "id": "20_frost_fir",
+      "name": "Frost Fir",
+      "category": "Conifer",
+      "style": "snow_conifer",
+      "palette": {
+        "bark": "#3E2723",
+        "foliage": [
+          "#004D40",
+          "#00695C"
+        ],
+        "ground": "#CFD8DC",
+        "snow": "#ECEFF1"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 673,
+        "faces": 823,
+        "dimensions_m": [
+          3.714,
+          4.029,
+          7.751
+        ],
+        "bbox_min": [
+          -1.847,
+          -1.986,
+          -0.04
+        ],
+        "bbox_max": [
+          1.867,
+          2.044,
+          7.712
+        ]
+      }
+    },
+    {
+      "id": "21_coconut_palm",
+      "name": "Coconut Palm",
+      "category": "Tropical",
+      "style": "palm",
+      "palette": {
+        "bark": "#8D6E63",
+        "foliage": [
+          "#2E7D32",
+          "#43A047",
+          "#66BB6A"
+        ],
+        "ground": "#E6C79C",
+        "fruit": "#5D4037"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 574,
+        "faces": 459,
+        "dimensions_m": [
+          4.462,
+          4.782,
+          7.652
+        ],
+        "bbox_min": [
+          -1.431,
+          -1.755,
+          -0.012
+        ],
+        "bbox_max": [
+          3.032,
+          3.027,
+          7.641
+        ]
+      }
+    },
+    {
+      "id": "22_date_palm",
+      "name": "Date Palm",
+      "category": "Tropical",
+      "style": "palm",
+      "palette": {
+        "bark": "#795548",
+        "foliage": [
+          "#00695C",
+          "#00897B",
+          "#4DB6AC"
+        ],
+        "ground": "#D7B484",
+        "fruit": "#E65100"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 634,
+        "faces": 495,
+        "dimensions_m": [
+          4.589,
+          4.449,
+          7.302
+        ],
+        "bbox_min": [
+          -2.861,
+          -2.231,
+          -0.008
+        ],
+        "bbox_max": [
+          1.728,
+          2.217,
+          7.294
+        ]
+      }
+    },
+    {
+      "id": "23_savanna_acacia",
+      "name": "Savanna Acacia",
+      "category": "Tropical",
+      "style": "umbrella",
+      "palette": {
+        "bark": "#3E2723",
+        "foliage": [
+          "#689F38",
+          "#9E9D24",
+          "#C0CA33"
+        ],
+        "ground": "#C2A166"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          6.68,
+          6.609,
+          5.222
+        ],
+        "bbox_min": [
+          -3.432,
+          -3.631,
+          -0.056
+        ],
+        "bbox_max": [
+          3.248,
+          2.978,
+          5.166
+        ]
+      }
+    },
+    {
+      "id": "24_baobab_giant",
+      "name": "Baobab Giant",
+      "category": "Tropical",
+      "style": "baobab",
+      "palette": {
+        "bark": "#8D7B68",
+        "foliage": [
+          "#33691E",
+          "#558B2F",
+          "#8BC34A"
+        ],
+        "ground": "#C2A166"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1446,
+        "faces": 2123,
+        "dimensions_m": [
+          5.9,
+          5.376,
+          6.732
+        ],
+        "bbox_min": [
+          -2.688,
+          -2.688,
+          -0.092
+        ],
+        "bbox_max": [
+          3.212,
+          2.688,
+          6.64
+        ]
+      }
+    },
+    {
+      "id": "25_bamboo_grove",
+      "name": "Bamboo Grove",
+      "category": "Tropical",
+      "style": "bamboo",
+      "palette": {
+        "bark": "#7CB342",
+        "foliage": [
+          "#388E3C",
+          "#66BB6A",
+          "#A5D6A7"
+        ],
+        "ground": "#558B2F"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1394,
+        "faces": 2135,
+        "dimensions_m": [
+          3.422,
+          4.158,
+          7.964
+        ],
+        "bbox_min": [
+          -1.872,
+          -1.891,
+          -0.002
+        ],
+        "bbox_max": [
+          1.55,
+          2.267,
+          7.963
+        ]
+      }
+    },
+    {
+      "id": "26_joshua_yucca",
+      "name": "Joshua Yucca",
+      "category": "Desert",
+      "style": "joshua",
+      "palette": {
+        "bark": "#6D5A47",
+        "foliage": [
+          "#827717",
+          "#AFB42B",
+          "#DCE775"
+        ],
+        "ground": "#D4A76A"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1474,
+        "faces": 1410,
+        "dimensions_m": [
+          3.233,
+          3.138,
+          4.861
+        ],
+        "bbox_min": [
+          -1.53,
+          -1.53,
+          -0.02
+        ],
+        "bbox_max": [
+          1.703,
+          1.608,
+          4.841
+        ]
+      }
+    },
+    {
+      "id": "27_dragon_blood_tree",
+      "name": "Dragon Blood Tree",
+      "category": "Unique",
+      "style": "dragon",
+      "palette": {
+        "bark": "#795548",
+        "foliage": [
+          "#1B5E20",
+          "#2E7D32",
+          "#43A047"
+        ],
+        "ground": "#B58D67"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 598,
+        "faces": 664,
+        "dimensions_m": [
+          4.884,
+          5.032,
+          4.746
+        ],
+        "bbox_min": [
+          -2.511,
+          -2.397,
+          -0.052
+        ],
+        "bbox_max": [
+          2.373,
+          2.635,
+          4.694
+        ]
+      }
+    },
+    {
+      "id": "28_bonsai_zen",
+      "name": "Bonsai Zen",
+      "category": "Stylized",
+      "style": "bonsai",
+      "palette": {
+        "bark": "#4E342E",
+        "foliage": [
+          "#2E7D32",
+          "#4CAF50",
+          "#81C784"
+        ],
+        "ground": "#6D4C41"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 366,
+        "faces": 425,
+        "dimensions_m": [
+          4.041,
+          3.192,
+          4.146
+        ],
+        "bbox_min": [
+          -2.076,
+          -1.596,
+          -0.178
+        ],
+        "bbox_max": [
+          1.965,
+          1.596,
+          3.967
+        ]
+      }
+    },
+    {
+      "id": "29_crystal_biolum",
+      "name": "Crystal Biolum",
+      "category": "Fantasy",
+      "style": "crystal",
+      "palette": {
+        "bark": "#263238",
+        "foliage": [
+          "#00BCD4",
+          "#26C6DA",
+          "#80DEEA"
+        ],
+        "ground": "#37474F"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1405,
+        "faces": 1323,
+        "dimensions_m": [
+          4.48,
+          4.793,
+          5.834
+        ],
+        "bbox_min": [
+          -1.803,
+          -2.585,
+          -0.043
+        ],
+        "bbox_max": [
+          2.677,
+          2.208,
+          5.791
+        ]
+      }
+    },
+    {
+      "id": "30_coral_ginkgo",
+      "name": "Coral Autumn Ginkgo",
+      "category": "Stylized",
+      "style": "broadleaf",
+      "palette": {
+        "bark": "#6D5F55",
+        "foliage": [
+          "#FF7043",
+          "#FFAB40",
+          "#FFD54F"
+        ],
+        "ground": "#7CB342"
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.217,
+          4.319,
+          6.134
+        ],
+        "bbox_min": [
+          -2.056,
+          -2.304,
+          -0.042
+        ],
+        "bbox_max": [
+          2.16,
+          2.015,
+          6.092
+        ]
+      }
+    }
+  ]
+}

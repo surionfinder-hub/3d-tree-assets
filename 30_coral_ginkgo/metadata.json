@@ -1,0 +1,39 @@
+{
+  "id": "30_coral_ginkgo",
+  "name": "Coral Autumn Ginkgo",
+  "category": "Stylized",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#6D5F55",
+    "foliage": [
+      "#FF7043",
+      "#FFAB40",
+      "#FFD54F"
+    ],
+    "ground": "#7CB342"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      4.217,
+      4.319,
+      6.134
+    ],
+    "bbox_min": [
+      -2.056,
+      -2.304,
+      -0.042
+    ],
+    "bbox_max": [
+      2.16,
+      2.015,
+      6.092
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "26_joshua_yucca",
+  "name": "Joshua Yucca",
+  "category": "Desert",
+  "style": "joshua",
+  "palette": {
+    "bark": "#6D5A47",
+    "foliage": [
+      "#827717",
+      "#AFB42B",
+      "#DCE775"
+    ],
+    "ground": "#D4A76A"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1474,
+    "faces": 1410,
+    "dimensions_m": [
+      3.233,
+      3.138,
+      4.861
+    ],
+    "bbox_min": [
+      -1.53,
+      -1.53,
+      -0.02
+    ],
+    "bbox_max": [
+      1.703,
+      1.608,
+      4.841
+    ]
+  }
+}

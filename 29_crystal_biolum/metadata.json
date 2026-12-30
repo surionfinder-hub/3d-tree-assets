@@ -1,0 +1,39 @@
+{
+  "id": "29_crystal_biolum",
+  "name": "Crystal Biolum",
+  "category": "Fantasy",
+  "style": "crystal",
+  "palette": {
+    "bark": "#263238",
+    "foliage": [
+      "#00BCD4",
+      "#26C6DA",
+      "#80DEEA"
+    ],
+    "ground": "#37474F"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1405,
+    "faces": 1323,
+    "dimensions_m": [
+      4.48,
+      4.793,
+      5.834
+    ],
+    "bbox_min": [
+      -1.803,
+      -2.585,
+      -0.043
+    ],
+    "bbox_max": [
+      2.677,
+      2.208,
+      5.791
+    ]
+  }
+}

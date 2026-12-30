@@ -1,0 +1,40 @@
+{
+  "id": "22_date_palm",
+  "name": "Date Palm",
+  "category": "Tropical",
+  "style": "palm",
+  "palette": {
+    "bark": "#795548",
+    "foliage": [
+      "#00695C",
+      "#00897B",
+      "#4DB6AC"
+    ],
+    "ground": "#D7B484",
+    "fruit": "#E65100"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 634,
+    "faces": 495,
+    "dimensions_m": [
+      4.589,
+      4.449,
+      7.302
+    ],
+    "bbox_min": [
+      -2.861,
+      -2.231,
+      -0.008
+    ],
+    "bbox_max": [
+      1.728,
+      2.217,
+      7.294
+    ]
+  }
+}

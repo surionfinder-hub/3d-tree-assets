@@ -1,0 +1,39 @@
+{
+  "id": "17_giant_sequoia",
+  "name": "Giant Sequoia",
+  "category": "Conifer",
+  "style": "sequoia",
+  "palette": {
+    "bark": "#8D3B28",
+    "foliage": [
+      "#1B5E20",
+      "#2E7D32",
+      "#558B2F"
+    ],
+    "ground": "#6D4C41"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 546,
+    "faces": 591,
+    "dimensions_m": [
+      4.76,
+      4.76,
+      10.062
+    ],
+    "bbox_min": [
+      -2.38,
+      -2.38,
+      -0.07
+    ],
+    "bbox_max": [
+      2.38,
+      2.38,
+      9.992
+    ]
+  }
+}

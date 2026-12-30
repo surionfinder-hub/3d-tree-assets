@@ -1,0 +1,39 @@
+{
+  "id": "06_autumn_elm",
+  "name": "Autumn Elm",
+  "category": "Deciduous",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#4A3728",
+    "foliage": [
+      "#BF360C",
+      "#E64A19",
+      "#FF8A65"
+    ],
+    "ground": "#6D4C41"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      4.933,
+      4.563,
+      6.368
+    ],
+    "bbox_min": [
+      -2.621,
+      -2.537,
+      -0.045
+    ],
+    "bbox_max": [
+      2.311,
+      2.027,
+      6.323
+    ]
+  }
+}

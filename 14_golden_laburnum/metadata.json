@@ -1,0 +1,39 @@
+{
+  "id": "14_golden_laburnum",
+  "name": "Golden Laburnum",
+  "category": "Flowering",
+  "style": "willow",
+  "palette": {
+    "bark": "#5C4B3B",
+    "foliage": [
+      "#F57F17",
+      "#FDD835",
+      "#FFF59D"
+    ],
+    "ground": "#689F38"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 3066,
+    "faces": 3291,
+    "dimensions_m": [
+      4.142,
+      4.156,
+      4.519
+    ],
+    "bbox_min": [
+      -2.274,
+      -1.804,
+      -0.053
+    ],
+    "bbox_max": [
+      1.869,
+      2.351,
+      4.466
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "02_japanese_maple",
+  "name": "Japanese Maple",
+  "category": "Deciduous",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#3E2723",
+    "foliage": [
+      "#B71C1C",
+      "#D32F2F",
+      "#FF5722"
+    ],
+    "ground": "#6D4C41"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      4.181,
+      4.391,
+      5.12
+    ],
+    "bbox_min": [
+      -2.668,
+      -2.656,
+      -0.038
+    ],
+    "bbox_max": [
+      1.513,
+      1.734,
+      5.082
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "23_savanna_acacia",
+  "name": "Savanna Acacia",
+  "category": "Tropical",
+  "style": "umbrella",
+  "palette": {
+    "bark": "#3E2723",
+    "foliage": [
+      "#689F38",
+      "#9E9D24",
+      "#C0CA33"
+    ],
+    "ground": "#C2A166"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      6.68,
+      6.609,
+      5.222
+    ],
+    "bbox_min": [
+      -3.432,
+      -3.631,
+      -0.056
+    ],
+    "bbox_max": [
+      3.248,
+      2.978,
+      5.166
+    ]
+  }
+}

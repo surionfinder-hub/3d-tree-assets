@@ -1,0 +1,39 @@
+{
+  "id": "01_royal_oak",
+  "name": "Royal Oak",
+  "category": "Deciduous",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#4E342E",
+    "foliage": [
+      "#2E7D32",
+      "#388E3C",
+      "#66BB6A"
+    ],
+    "ground": "#558B2F"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      4.703,
+      5.447,
+      6.445
+    ],
+    "bbox_min": [
+      -2.074,
+      -2.755,
+      -0.05
+    ],
+    "bbox_max": [
+      2.629,
+      2.692,
+      6.395
+    ]
+  }
+}

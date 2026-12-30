@@ -1,0 +1,39 @@
+{
+  "id": "19_cedar_of_lebanon",
+  "name": "Cedar of Lebanon",
+  "category": "Conifer",
+  "style": "cedar",
+  "palette": {
+    "bark": "#4B3621",
+    "foliage": [
+      "#1E4620",
+      "#2E7D32",
+      "#4CAF50"
+    ],
+    "ground": "#795548"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1494,
+    "faces": 2229,
+    "dimensions_m": [
+      5.195,
+      5.104,
+      7.27
+    ],
+    "bbox_min": [
+      -2.527,
+      -2.474,
+      -0.056
+    ],
+    "bbox_max": [
+      2.667,
+      2.63,
+      7.214
+    ]
+  }
+}

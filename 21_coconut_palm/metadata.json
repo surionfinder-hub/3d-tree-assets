@@ -1,0 +1,40 @@
+{
+  "id": "21_coconut_palm",
+  "name": "Coconut Palm",
+  "category": "Tropical",
+  "style": "palm",
+  "palette": {
+    "bark": "#8D6E63",
+    "foliage": [
+      "#2E7D32",
+      "#43A047",
+      "#66BB6A"
+    ],
+    "ground": "#E6C79C",
+    "fruit": "#5D4037"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 574,
+    "faces": 459,
+    "dimensions_m": [
+      4.462,
+      4.782,
+      7.652
+    ],
+    "bbox_min": [
+      -1.431,
+      -1.755,
+      -0.012
+    ],
+    "bbox_max": [
+      3.032,
+      3.027,
+      7.641
+    ]
+  }
+}

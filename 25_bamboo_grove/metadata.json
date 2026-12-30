@@ -1,0 +1,39 @@
+{
+  "id": "25_bamboo_grove",
+  "name": "Bamboo Grove",
+  "category": "Tropical",
+  "style": "bamboo",
+  "palette": {
+    "bark": "#7CB342",
+    "foliage": [
+      "#388E3C",
+      "#66BB6A",
+      "#A5D6A7"
+    ],
+    "ground": "#558B2F"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1394,
+    "faces": 2135,
+    "dimensions_m": [
+      3.422,
+      4.158,
+      7.964
+    ],
+    "bbox_min": [
+      -1.872,
+      -1.891,
+      -0.002
+    ],
+    "bbox_max": [
+      1.55,
+      2.267,
+      7.963
+    ]
+  }
+}

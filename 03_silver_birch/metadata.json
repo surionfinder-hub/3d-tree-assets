@@ -1,0 +1,40 @@
+{
+  "id": "03_silver_birch",
+  "name": "Silver Birch",
+  "category": "Deciduous",
+  "style": "birch",
+  "palette": {
+    "bark": "#ECEFF1",
+    "foliage": [
+      "#F9A825",
+      "#FBC02D",
+      "#FFF176"
+    ],
+    "ground": "#8D6E63",
+    "accent": "#37474F"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1163,
+    "faces": 1596,
+    "dimensions_m": [
+      3.455,
+      4.055,
+      6.802
+    ],
+    "bbox_min": [
+      -1.447,
+      -2.177,
+      -0.034
+    ],
+    "bbox_max": [
+      2.008,
+      1.877,
+      6.768
+    ]
+  }
+}

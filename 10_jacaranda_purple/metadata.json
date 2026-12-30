@@ -1,0 +1,39 @@
+{
+  "id": "10_jacaranda_purple",
+  "name": "Jacaranda Purple",
+  "category": "Flowering",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#5D4037",
+    "foliage": [
+      "#7E57C2",
+      "#9575CD",
+      "#D1C4E9"
+    ],
+    "ground": "#558B2F"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      5.083,
+      4.831,
+      6.303
+    ],
+    "bbox_min": [
+      -2.568,
+      -2.385,
+      -0.043
+    ],
+    "bbox_max": [
+      2.515,
+      2.446,
+      6.26
+    ]
+  }
+}

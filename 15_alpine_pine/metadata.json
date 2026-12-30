@@ -1,0 +1,39 @@
+{
+  "id": "15_alpine_pine",
+  "name": "Alpine Pine",
+  "category": "Conifer",
+  "style": "conifer",
+  "palette": {
+    "bark": "#5D3A1A",
+    "foliage": [
+      "#1B5E20",
+      "#2E7D32",
+      "#388E3C"
+    ],
+    "ground": "#5D4037"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 445,
+    "faces": 499,
+    "dimensions_m": [
+      4.218,
+      4.251,
+      7.855
+    ],
+    "bbox_min": [
+      -1.965,
+      -2.119,
+      -0.041
+    ],
+    "bbox_max": [
+      2.252,
+      2.132,
+      7.814
+    ]
+  }
+}

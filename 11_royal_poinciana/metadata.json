@@ -1,0 +1,39 @@
+{
+  "id": "11_royal_poinciana",
+  "name": "Royal Poinciana",
+  "category": "Flowering",
+  "style": "umbrella",
+  "palette": {
+    "bark": "#4E342E",
+    "foliage": [
+      "#D84315",
+      "#FF5722",
+      "#FFAB91"
+    ],
+    "ground": "#689F38"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1424,
+    "faces": 2147,
+    "dimensions_m": [
+      5.619,
+      6.117,
+      5.329
+    ],
+    "bbox_min": [
+      -2.485,
+      -3.247,
+      -0.045
+    ],
+    "bbox_max": [
+      3.134,
+      2.87,
+      5.284
+    ]
+  }
+}

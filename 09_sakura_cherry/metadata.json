@@ -1,0 +1,39 @@
+{
+  "id": "09_sakura_cherry",
+  "name": "Sakura Cherry",
+  "category": "Flowering",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#3E2A26",
+    "foliage": [
+      "#F48FB1",
+      "#F8BBD0",
+      "#FCE4EC"
+    ],
+    "ground": "#66BB6A"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1260,
+    "faces": 1879,
+    "dimensions_m": [
+      4.761,
+      4.471,
+      5.875
+    ],
+    "bbox_min": [
+      -2.139,
+      -2.077,
+      -0.063
+    ],
+    "bbox_max": [
+      2.622,
+      2.394,
+      5.813
+    ]
+  }
+}

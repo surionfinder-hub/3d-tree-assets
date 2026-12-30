@@ -1,0 +1,39 @@
+{
+  "id": "08_linden_heartwood",
+  "name": "Linden Heartwood",
+  "category": "Deciduous",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#54433A",
+    "foliage": [
+      "#689F38",
+      "#8BC34A",
+      "#C5E1A5"
+    ],
+    "ground": "#388E3C"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1096,
+    "faces": 1611,
+    "dimensions_m": [
+      5.011,
+      5.023,
+      5.811
+    ],
+    "bbox_min": [
+      -2.591,
+      -2.53,
+      -0.042
+    ],
+    "bbox_max": [
+      2.42,
+      2.493,
+      5.768
+    ]
+  }
+}

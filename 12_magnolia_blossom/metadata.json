@@ -1,0 +1,39 @@
+{
+  "id": "12_magnolia_blossom",
+  "name": "Magnolia Blossom",
+  "category": "Flowering",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#5D524C",
+    "foliage": [
+      "#2E7D32",
+      "#FFF8E1",
+      "#F8BBD0"
+    ],
+    "ground": "#4CAF50"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1096,
+    "faces": 1611,
+    "dimensions_m": [
+      4.01,
+      3.517,
+      5.244
+    ],
+    "bbox_min": [
+      -1.616,
+      -1.546,
+      -0.04
+    ],
+    "bbox_max": [
+      2.393,
+      1.971,
+      5.204
+    ]
+  }
+}

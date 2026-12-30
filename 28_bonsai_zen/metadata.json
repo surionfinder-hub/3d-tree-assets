@@ -1,0 +1,39 @@
+{
+  "id": "28_bonsai_zen",
+  "name": "Bonsai Zen",
+  "category": "Stylized",
+  "style": "bonsai",
+  "palette": {
+    "bark": "#4E342E",
+    "foliage": [
+      "#2E7D32",
+      "#4CAF50",
+      "#81C784"
+    ],
+    "ground": "#6D4C41"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 366,
+    "faces": 425,
+    "dimensions_m": [
+      4.041,
+      3.192,
+      4.146
+    ],
+    "bbox_min": [
+      -2.076,
+      -1.596,
+      -0.178
+    ],
+    "bbox_max": [
+      1.965,
+      1.596,
+      3.967
+    ]
+  }
+}

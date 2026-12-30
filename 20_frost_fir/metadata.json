@@ -1,0 +1,39 @@
+{
+  "id": "20_frost_fir",
+  "name": "Frost Fir",
+  "category": "Conifer",
+  "style": "snow_conifer",
+  "palette": {
+    "bark": "#3E2723",
+    "foliage": [
+      "#004D40",
+      "#00695C"
+    ],
+    "ground": "#CFD8DC",
+    "snow": "#ECEFF1"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 673,
+    "faces": 823,
+    "dimensions_m": [
+      3.714,
+      4.029,
+      7.751
+    ],
+    "bbox_min": [
+      -1.847,
+      -1.986,
+      -0.04
+    ],
+    "bbox_max": [
+      1.867,
+      2.044,
+      7.712
+    ]
+  }
+}

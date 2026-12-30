@@ -1,0 +1,39 @@
+{
+  "id": "05_golden_aspen",
+  "name": "Golden Aspen",
+  "category": "Deciduous",
+  "style": "broadleaf",
+  "palette": {
+    "bark": "#D7CCC8",
+    "foliage": [
+      "#FFB300",
+      "#FFCA28",
+      "#FFE082"
+    ],
+    "ground": "#795548"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1096,
+    "faces": 1611,
+    "dimensions_m": [
+      4.566,
+      5.329,
+      7.226
+    ],
+    "bbox_min": [
+      -1.8,
+      -2.72,
+      -0.035
+    ],
+    "bbox_max": [
+      2.766,
+      2.609,
+      7.191
+    ]
+  }
+}

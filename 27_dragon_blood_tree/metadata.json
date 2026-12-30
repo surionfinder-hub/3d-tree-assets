@@ -1,0 +1,39 @@
+{
+  "id": "27_dragon_blood_tree",
+  "name": "Dragon Blood Tree",
+  "category": "Unique",
+  "style": "dragon",
+  "palette": {
+    "bark": "#795548",
+    "foliage": [
+      "#1B5E20",
+      "#2E7D32",
+      "#43A047"
+    ],
+    "ground": "#B58D67"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 598,
+    "faces": 664,
+    "dimensions_m": [
+      4.884,
+      5.032,
+      4.746
+    ],
+    "bbox_min": [
+      -2.511,
+      -2.397,
+      -0.052
+    ],
+    "bbox_max": [
+      2.373,
+      2.635,
+      4.694
+    ]
+  }
+}

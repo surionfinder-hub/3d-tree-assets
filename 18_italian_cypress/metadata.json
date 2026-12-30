@@ -1,0 +1,39 @@
+{
+  "id": "18_italian_cypress",
+  "name": "Italian Cypress",
+  "category": "Conifer",
+  "style": "cypress",
+  "palette": {
+    "bark": "#4E3B31",
+    "foliage": [
+      "#33691E",
+      "#558B2F",
+      "#689F38"
+    ],
+    "ground": "#8D6E63"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 374,
+    "faces": 619,
+    "dimensions_m": [
+      2.624,
+      2.624,
+      8.073
+    ],
+    "bbox_min": [
+      -1.312,
+      -1.312,
+      0.0
+    ],
+    "bbox_max": [
+      1.312,
+      1.312,
+      8.073
+    ]
+  }
+}

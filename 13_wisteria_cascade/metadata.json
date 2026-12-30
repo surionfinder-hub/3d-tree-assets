@@ -1,0 +1,39 @@
+{
+  "id": "13_wisteria_cascade",
+  "name": "Wisteria Cascade",
+  "category": "Flowering",
+  "style": "willow",
+  "palette": {
+    "bark": "#4A3B32",
+    "foliage": [
+      "#7B1FA2",
+      "#BA68C8",
+      "#E1BEE7"
+    ],
+    "ground": "#558B2F"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 3066,
+    "faces": 3291,
+    "dimensions_m": [
+      4.414,
+      4.351,
+      5.113
+    ],
+    "bbox_min": [
+      -2.237,
+      -2.241,
+      -0.094
+    ],
+    "bbox_max": [
+      2.177,
+      2.11,
+      5.019
+    ]
+  }
+}

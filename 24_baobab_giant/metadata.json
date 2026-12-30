@@ -1,0 +1,39 @@
+{
+  "id": "24_baobab_giant",
+  "name": "Baobab Giant",
+  "category": "Tropical",
+  "style": "baobab",
+  "palette": {
+    "bark": "#8D7B68",
+    "foliage": [
+      "#33691E",
+      "#558B2F",
+      "#8BC34A"
+    ],
+    "ground": "#C2A166"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 1446,
+    "faces": 2123,
+    "dimensions_m": [
+      5.9,
+      5.376,
+      6.732
+    ],
+    "bbox_min": [
+      -2.688,
+      -2.688,
+      -0.092
+    ],
+    "bbox_max": [
+      3.212,
+      2.688,
+      6.64
+    ]
+  }
+}

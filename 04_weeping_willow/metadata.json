@@ -1,0 +1,39 @@
+{
+  "id": "04_weeping_willow",
+  "name": "Weeping Willow",
+  "category": "Deciduous",
+  "style": "willow",
+  "palette": {
+    "bark": "#5D4037",
+    "foliage": [
+      "#558B2F",
+      "#7CB342",
+      "#AED581"
+    ],
+    "ground": "#43A047"
+  },
+  "files": {
+    "glb": "tree.glb",
+    "obj": "tree.obj",
+    "mtl": "tree.mtl"
+  },
+  "stats": {
+    "vertices": 3528,
+    "faces": 3792,
+    "dimensions_m": [
+      4.611,
+      5.558,
+      4.793
+    ],
+    "bbox_min": [
+      -2.016,
+      -2.118,
+      -0.047
+    ],
+    "bbox_max": [
+      2.595,
+      3.44,
+      4.746
+    ]
+  }
+}
