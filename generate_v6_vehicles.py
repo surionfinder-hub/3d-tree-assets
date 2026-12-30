@@ -139,27 +139,37 @@ def add_side_mirrors_and_doors(bm_body, bm_trim, bm_glass, w, y_front_door, y_re
 
 
 def add_sculpted_front_rear(bm_trim, bm_hl, bm_tl, w, y_f, y_b, z_mid, wr, is_super=False):
-    """Adds sculpted bumpers, slatted front grille, license plates, LED DRL headlights & taillights."""
+    """Adds sculpted bumpers, slatted front grille, dark headlight housings, LED DRLs & taillights."""
     # Front & rear bumpers
-    add_box(bm_trim, (0, y_f - 0.06, wr + 0.08), (w + 0.06, 0.18, 0.24))
-    add_box(bm_trim, (0, y_b + 0.06, wr + 0.10), (w + 0.06, 0.18, 0.26))
-    # Front grille + slats
-    gw = w * (0.58 if is_super else 0.48)
-    gh = 0.20 if is_super else 0.28
-    add_box(bm_trim, (0, y_f - 0.04, z_mid - 0.08), (gw, 0.06, gh))
+    add_box(bm_trim, (0, y_f - 0.04, wr + 0.08), (w + 0.06, 0.16, 0.22))
+    add_box(bm_trim, (0, y_b + 0.04, wr + 0.10), (w + 0.06, 0.16, 0.24))
+    # Front grille + horizontal slats (proud of front bumper/nose!)
+    gw = w * (0.56 if is_super else 0.46)
+    gh = 0.18 if is_super else 0.24
+    add_box(bm_trim, (0, y_f - 0.048, z_mid - 0.06), (gw, 0.08, gh))
     for k in range(3):
-        gz = z_mid - 0.08 + (k - 1) * (gh * 0.28)
-        add_box(bm_trim, (0, y_f - 0.068, gz), (gw * 0.94, 0.02, 0.022))
-    # Sleek glowing LED headlights
+        gz = z_mid - 0.06 + (k - 1) * (gh * 0.28)
+        add_box(bm_trim, (0, y_f - 0.085, gz), (gw * 0.94, 0.025, 0.024))
+    # Recessed dark headlight bezels + crisp glowing LED bulbs + taillight blades
     hw_l = 0.42 if is_super else 0.36
-    hh_l = 0.10 if is_super else 0.15
+    hh_l = 0.10 if is_super else 0.14
     for sx in (-1.0, 1.0):
-        add_box(bm_hl, (sx * (w * 0.34), y_f - 0.04, z_mid + 0.03), (hw_l, 0.08, hh_l))
-        # Taillight blades
-        add_box(bm_tl, (sx * (w * 0.34), y_b + 0.04, z_mid + 0.06), (hw_l * 1.1, 0.08, hh_l * 0.85))
-    # Continuous rear LED light bar for modern luxury look
+        # Dark outer bezel housing
+        add_box(bm_trim, (sx * (w * 0.34), y_f - 0.028, z_mid + 0.04), (hw_l + 0.07, 0.07, hh_l + 0.05))
+        # Glowing LED inner lamp
+        add_box(bm_hl, (sx * (w * 0.34), y_f - 0.052, z_mid + 0.04), (hw_l, 0.04, hh_l * 0.78))
+        # Rear taillight housing + LED bar
+        add_box(bm_trim, (sx * (w * 0.34), y_b + 0.028, z_mid + 0.07), (hw_l * 1.12 + 0.06, 0.07, hh_l * 0.95 + 0.04))
+        add_box(bm_tl, (sx * (w * 0.34), y_b + 0.052, z_mid + 0.07), (hw_l * 1.08, 0.04, hh_l * 0.78))
     if is_super:
-        add_box(bm_tl, (0, y_b + 0.045, z_mid + 0.06), (w * 0.72, 0.05, 0.045))
+        add_box(bm_tl, (0, y_b + 0.054, z_mid + 0.07), (w * 0.72, 0.04, 0.04))
+
+
+def add_matched_glass(bm_g, y_front_bot, y_front_top, y_back_top, y_back_bot, z_bot, z_top, width):
+    """Extrudes a trapezoidal glass greenhouse slightly proud of front/rear/side pillars so windshield & rear glass NEVER hide inside the body!"""
+    prof = [(y_front_bot - 0.045, z_bot), (y_front_top - 0.045, z_top),
+            (y_back_top + 0.045, z_top), (y_back_bot + 0.045, z_bot)]
+    extrude_profile_x(bm_g, prof, width + 0.020)
 
 
 def add_interior(bm_int, bm_dark, w, y_front, y_back, z_floor):
@@ -182,18 +192,28 @@ CAR_COLORS = [
 LUX_COLORS = ["#FFD000", "#121316", "#D90429", "#0066FF", "#E5E7EB", "#FF4500", "#6D28D9", "#00B894"]
 
 
-def build_sculpted_passenger(sub, idx, rng):
-    """Builds distinctly shaped Sedan, SUV, Hatchback, Pickup, or Luxury Supercar."""
-    if sub == "supercars":
+def build_sculpted_passenger(sub, idx, rng, force_type=None):
+    """Builds distinctly shaped Sedan, SUV, Hatchback, Pickup, Luxury Supercar, City Taxi, or Police Car."""
+    if force_type:
+        archetype = force_type
+    elif sub == "supercars":
         archetype = "supercar"
     elif sub == "security_commando":
         archetype = "suv"
     else:
         archetype = ("sedan", "suv", "hatchback", "pickup")[idx % 4]
 
-    c_body = LUX_COLORS[idx % len(LUX_COLORS)] if archetype == "supercar" else (
-        ("#23282D" if idx % 2 == 0 else "#4A5240") if sub == "security_commando" else CAR_COLORS[idx % len(CAR_COLORS)]
-    )
+    if sub == "taxis_vans" and force_type == "taxi":
+        c_body = "#FFC107"
+    elif sub == "emergency" and force_type == "police":
+        c_body = "#1C2530"
+    elif archetype == "supercar":
+        c_body = LUX_COLORS[idx % len(LUX_COLORS)]
+    elif sub == "security_commando":
+        c_body = "#23282D" if idx % 2 == 0 else "#4A5240"
+    else:
+        c_body = CAR_COLORS[idx % len(CAR_COLORS)]
+
     m_body = make_mat("Body", c_body, roughness=0.16 if archetype == "supercar" else 0.28,
                       metallic=0.78 if archetype == "supercar" else 0.52, specular=0.85)
     m_dark = make_mat("TireTrim", "#1A1D21", roughness=0.78, metallic=0.18)
@@ -208,14 +228,11 @@ def build_sculpted_passenger(sub, idx, rng):
 
     if archetype == "supercar":
         w, wr = 2.08, 0.36
-        # Long low-slung hypercar wedge side profile (y, z)
         prof = [(-2.40, 0.26), (-2.22, 0.62), (-1.45, 0.78), (-0.75, 1.18),
                 (0.52, 1.20), (1.38, 0.90), (2.28, 0.84), (2.38, 0.34), (1.70, 0.26)]
         extrude_profile_x(bm_b, prof, w)
-        # Windshield + side glass + rear deck louver
-        add_box(bm_g, (0, -0.18, 1.02), (w * 0.82, 1.56, 0.34))
+        add_matched_glass(bm_g, -1.36, -0.74, 0.48, 1.18, 0.81, 1.16, w + 0.016)
         add_interior(bm_i, bm_d, w * 0.82, -0.85, 0.45, 0.38)
-        # Aggressive aero rear wing + side air intakes + diffuser
         add_box(bm_d, (0, 2.20, 1.18), (w * 0.98, 0.34, 0.06))
         for sx in (-0.52, 0.52):
             add_box(bm_d, (sx, 2.15, 0.98), (0.07, 0.20, 0.36))
@@ -226,19 +243,16 @@ def build_sculpted_passenger(sub, idx, rng):
 
     elif archetype == "suv":
         w, wr = 2.12, 0.44
-        # Tall, bold, muscular long SUV profile!
         prof = [(-2.45, 0.38), (-2.38, 0.98), (-1.22, 1.08), (-0.72, 1.78),
                 (1.98, 1.80), (2.36, 1.62), (2.42, 0.48), (1.78, 0.38)]
         extrude_profile_x(bm_b, prof, w)
-        add_box(bm_g, (0, 0.58, 1.42), (w * 0.94, 2.75, 0.56))
+        add_matched_glass(bm_g, -1.16, -0.70, 1.92, 2.26, 1.12, 1.72, w + 0.016)
         add_interior(bm_i, bm_d, w * 0.86, -0.85, 1.72, 0.52)
-        # Roof rails!
         for sx in (-w * 0.38, w * 0.38):
             add_box(bm_r, (sx, 0.62, 1.88), (0.08, 2.45, 0.08))
-        # Rear spare tire on tailgate
         add_cyl(bm_d, (0, 2.50, 1.02), 0.40, 0.40, 0.22, 16, rx=math.pi * 0.5)
         add_cyl(bm_r, (0, 2.61, 1.02), 0.22, 0.22, 0.05, 12, rx=math.pi * 0.5)
-        if sub == "security_commando":  # Bull bar + tactical lightbar!
+        if sub == "security_commando":
             add_box(bm_d, (0, -2.56, 0.72), (w * 0.82, 0.14, 0.52))
             add_box(bm_tl, (-0.42, -0.35, 1.89), (0.55, 0.24, 0.14))
             add_box(bm_bl, (0.42, -0.35, 1.89), (0.55, 0.24, 0.14))
@@ -251,9 +265,9 @@ def build_sculpted_passenger(sub, idx, rng):
         prof = [(-2.05, 0.28), (-1.98, 0.76), (-1.05, 0.88), (-0.52, 1.48),
                 (1.28, 1.48), (1.88, 0.94), (1.96, 0.34)]
         extrude_profile_x(bm_b, prof, w)
-        add_box(bm_g, (0, 0.36, 1.18), (w * 0.92, 1.86, 0.48))
+        add_matched_glass(bm_g, -0.98, -0.50, 1.24, 1.76, 0.92, 1.42, w + 0.016)
         add_interior(bm_i, bm_d, w * 0.84, -0.62, 1.20, 0.40)
-        add_box(bm_b, (0, 1.38, 1.50), (w * 0.82, 0.24, 0.06))  # hatch spoiler
+        add_box(bm_b, (0, 1.38, 1.50), (w * 0.82, 0.24, 0.06))
         add_side_mirrors_and_doors(bm_b, bm_r, bm_g, w, -0.62, 1.02, 0.90, 1.48)
         add_sculpted_front_rear(bm_d, bm_hl, bm_tl, w, -2.05, 1.96, 0.68, wr)
         wy_f, wy_b = -1.32, 1.28
@@ -263,23 +277,34 @@ def build_sculpted_passenger(sub, idx, rng):
         prof = [(-2.55, 0.38), (-2.46, 0.98), (-1.22, 1.08), (-0.75, 1.76),
                 (0.55, 1.76), (0.62, 1.04), (2.48, 1.04), (2.52, 0.44)]
         extrude_profile_x(bm_b, prof, w)
-        add_box(bm_g, (0, -0.10, 1.42), (w * 0.92, 1.22, 0.54))
+        add_matched_glass(bm_g, -1.16, -0.73, 0.48, 0.56, 1.12, 1.70, w + 0.016)
         add_interior(bm_i, bm_d, w * 0.84, -0.78, 0.45, 0.52)
-        # Open cargo bed liner
         add_box(bm_d, (0, 1.55, 0.98), (w * 0.84, 1.65, 0.22))
         add_side_mirrors_and_doors(bm_b, bm_r, bm_g, w, -0.78, 0.48, 1.08, 1.76, two_door=True)
         add_sculpted_front_rear(bm_d, bm_hl, bm_tl, w, -2.55, 2.52, 0.84, wr)
         wy_f, wy_b = -1.66, 1.62
 
-    else:  # sculpted sedan
+    else:  # sculpted sedan (also used for City Taxi & Police Car!)
         w, wr = 1.92, 0.36
         prof = [(-2.32, 0.28), (-2.24, 0.78), (-1.18, 0.90), (-0.56, 1.48),
                 (0.88, 1.48), (1.46, 0.98), (2.22, 0.92), (2.28, 0.34)]
         extrude_profile_x(bm_b, prof, w)
-        add_box(bm_g, (0, 0.16, 1.19), (w * 0.92, 1.98, 0.48))
+        add_matched_glass(bm_g, -1.12, -0.54, 0.84, 1.38, 0.94, 1.43, w + 0.016)
         add_interior(bm_i, bm_d, w * 0.84, -0.68, 1.12, 0.40)
         add_side_mirrors_and_doors(bm_b, bm_r, bm_g, w, -0.68, 1.04, 0.92, 1.48)
         add_sculpted_front_rear(bm_d, bm_hl, bm_tl, w, -2.32, 2.28, 0.68, wr)
+        if archetype == "taxi":
+            # Glowing TAXI roof sign + dark side belt trim
+            add_box(bm_d, (0, 0.16, 1.54), (0.68, 0.28, 0.08))
+            add_box(bm_hl, (0, 0.16, 1.64), (0.58, 0.22, 0.16))
+            for sx in (-1.0, 1.0):
+                add_box(bm_d, (sx * (w * 0.5 + 0.006), 0.1, 0.74), (0.014, 3.6, 0.08))
+        elif archetype == "police":
+            # Police white doors + bull bar + red/blue roof lightbar
+            add_box(bm_r, (0, 0.18, 1.24), (w + 0.008, 1.55, 0.58))
+            add_box(bm_d, (0, -2.42, 0.62), (w * 0.68, 0.12, 0.46))
+            add_box(bm_tl, (-0.36, 0.15, 1.59), (0.48, 0.24, 0.14))
+            add_box(bm_bl, (0.36, 0.15, 1.59), (0.48, 0.24, 0.14))
         wy_f, wy_b = -1.48, 1.42
 
     for wx in (-w * 0.49, w * 0.49):
@@ -341,9 +366,9 @@ def build_other_vehicle(sub, idx, rng):
         prof = [(-l * 0.5, wr * 0.9), (-l * 0.48, wr + bh * 0.55), (-l * 0.36, wr + bh),
                 (l * 0.46, wr + bh), (l * 0.5, wr + bh * 0.85), (l * 0.5, wr * 0.9)]
         extrude_profile_x(bm_b, prof, w)
-        add_box(bm_g, (0, -l * 0.25 if is_fire else 0.0, wr + bh * 0.72), (w * 0.96, l * 0.42 if is_fire else l * 0.84, bh * 0.36))
+        add_matched_glass(bm_g, -l * 0.44, -l * 0.34, l * 0.44, l * 0.48, wr + bh * 0.56, wr + bh * 0.90, w + 0.018)
         add_interior(bm_i, bm_d, w * 0.84, -l * 0.38, -l * 0.04, wr + 0.12)
-        add_side_mirrors_and_doors(bm_b, bm_r, bm_g, w, -l * 0.34, l * 0.18, wr + bh * 0.56, wr + bh)
+        add_side_mirrors_and_doors(bm_b, bm_r, bm_g, w, -l * 0.30, l * 0.18, wr + bh * 0.58, wr + bh)
         add_sculpted_front_rear(bm_d, bm_hl, bm_tl, w, -l * 0.5, l * 0.5, wr + 0.52, wr)
         if is_fire:
             add_box(bm_r, (0, 0.65, wr + bh + 0.24), (0.86, l * 0.68, 0.22))
@@ -503,6 +528,10 @@ def main():
             name = f"{labels[i % len(labels)]} #{i+1:02d}"
             if sub in ("cars", "supercars", "security_commando"):
                 objs, col = build_sculpted_passenger(sub, i, rng)
+            elif sub == "taxis_vans" and i % 3 == 0:
+                objs, col = build_sculpted_passenger(sub, i, rng, force_type="taxi")
+            elif sub == "emergency" and i % 3 == 2:
+                objs, col = build_sculpted_passenger(sub, i, rng, force_type="police")
             else:
                 objs, col = build_other_vehicle(sub, i, rng)
             folder = os.path.join(sdir, aid)

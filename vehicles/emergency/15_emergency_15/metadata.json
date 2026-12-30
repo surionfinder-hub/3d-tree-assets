@@ -8,7 +8,7 @@
   "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#1D3557",
+      "#1C2530",
       "#1A1D21",
       "#7CC6E8"
     ]
@@ -17,12 +17,12 @@
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 1020,
-    "faces": 738,
+    "vertices": 1096,
+    "faces": 800,
     "dimensions_m": [
-      2.4,
-      5.0,
-      1.874
+      2.3,
+      4.88,
+      1.655
     ]
   }
 }

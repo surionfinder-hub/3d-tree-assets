@@ -17,11 +17,11 @@
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 992,
-    "faces": 722,
+    "vertices": 1024,
+    "faces": 746,
     "dimensions_m": [
       2.44,
-      5.37,
+      5.31,
       1.754
     ]
   }
