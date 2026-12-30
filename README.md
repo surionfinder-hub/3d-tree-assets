@@ -1,7 +1,7 @@
-# 3D Assets Pack v3.0 (76 Assets)
+# 3D Assets Pack v4.0 (76 Assets — High-Quality Smooth Figures)
 
 [![Live 3D Viewer](https://img.shields.io/badge/Live_3D_Viewer-GitHub_Pages-3fb950?style=for-the-badge)](https://surionfinder-hub.github.io/3d-tree-assets/)
-[![Version](https://img.shields.io/badge/Version-v3.0-orange?style=for-the-badge)](https://github.com/surionfinder-hub/3d-tree-assets/releases/tag/v3.0)
+[![Version](https://img.shields.io/badge/Version-v4.0-orange?style=for-the-badge)](https://github.com/surionfinder-hub/3d-tree-assets/releases/tag/v4.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)
 [![Formats](https://img.shields.io/badge/Formats-GLB_%7C_OBJ_%7C_MTL-purple?style=for-the-badge)](#folder-structure)
 
@@ -13,7 +13,10 @@ A free, open-source collection of **76 stylized, colorful 3D assets** procedural
 
 ## Previews
 
-### v3.0 New — 22 Articulated & Animated 3D Figures
+### v4.0 High-Quality Upgrade — Expressive Faces, Layered Hair & Smooth Organic Animals
+![v4.0 High-Quality Figures Close-Up](./figures_v4_closeup.png)
+
+### v3.0 Articulated & Animated 3D Figures Overview
 ![v3.0 Articulated Figures Preview](./figures_preview.png)
 
 ### v2.0 — 10 Terrains · 8 Concrete & City Roads · 6 Props

@@ -5,6 +5,7 @@
   "group": "figures",
   "subgroup": "men",
   "category": "Men",
+  "quality": "v4.0-smooth-subsurf",
   "palette": {
     "primary": [
       "#5C3A21",
@@ -39,12 +40,12 @@
     ]
   },
   "stats": {
-    "vertices": 2476,
-    "faces": 2684,
+    "vertices": 6532,
+    "faces": 6660,
     "dimensions_m": [
-      0.579,
-      1.06,
-      1.839
+      0.573,
+      0.973,
+      1.846
     ]
   }
 }

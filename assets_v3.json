@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "4.0",
   "counts": {
     "trees": 30,
     "terrains": 10,
@@ -1826,6 +1826,7 @@
       "group": "figures",
       "subgroup": "men",
       "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#F2C9A5",
@@ -1860,12 +1861,12 @@
         ]
       },
       "stats": {
-        "vertices": 2476,
-        "faces": 2684,
+        "vertices": 6532,
+        "faces": 6660,
         "dimensions_m": [
-          0.568,
-          1.039,
-          1.803
+          0.561,
+          0.954,
+          1.81
         ]
       }
     },
@@ -1876,6 +1877,7 @@
       "group": "figures",
       "subgroup": "men",
       "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#B97A56",
@@ -1910,12 +1912,12 @@
         ]
       },
       "stats": {
-        "vertices": 2504,
-        "faces": 2700,
+        "vertices": 6786,
+        "faces": 6912,
         "dimensions_m": [
-          0.568,
-          1.039,
-          1.803
+          0.561,
+          0.954,
+          1.81
         ]
       }
     },
@@ -1926,6 +1928,7 @@
       "group": "figures",
       "subgroup": "men",
       "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#5C3A21",
@@ -1960,12 +1963,12 @@
         ]
       },
       "stats": {
-        "vertices": 2476,
-        "faces": 2684,
+        "vertices": 6532,
+        "faces": 6660,
         "dimensions_m": [
-          0.579,
-          1.06,
-          1.839
+          0.573,
+          0.973,
+          1.846
         ]
       }
     },
@@ -1976,6 +1979,7 @@
       "group": "figures",
       "subgroup": "men",
       "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#E6BC98",
@@ -2010,12 +2014,12 @@
         ]
       },
       "stats": {
-        "vertices": 2524,
-        "faces": 2714,
+        "vertices": 6520,
+        "faces": 6644,
         "dimensions_m": [
-          0.562,
-          1.029,
-          1.814
+          0.556,
+          0.944,
+          1.799
         ]
       }
     },
@@ -2026,6 +2030,7 @@
       "group": "figures",
       "subgroup": "women",
       "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#F5D0B5",
@@ -2060,12 +2065,12 @@
         ]
       },
       "stats": {
-        "vertices": 2590,
-        "faces": 2796,
+        "vertices": 6962,
+        "faces": 7116,
         "dimensions_m": [
-          0.463,
-          0.976,
-          1.695
+          0.449,
+          0.893,
+          1.7
         ]
       }
     },
@@ -2076,6 +2081,7 @@
       "group": "figures",
       "subgroup": "women",
       "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#C07F59",
@@ -2110,12 +2116,12 @@
         ]
       },
       "stats": {
-        "vertices": 2580,
-        "faces": 2778,
+        "vertices": 7228,
+        "faces": 7406,
         "dimensions_m": [
-          0.458,
-          0.966,
-          1.677
+          0.444,
+          0.884,
+          1.682
         ]
       }
     },
@@ -2126,6 +2132,7 @@
       "group": "figures",
       "subgroup": "women",
       "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#5E3B23",
@@ -2160,12 +2167,12 @@
         ]
       },
       "stats": {
-        "vertices": 2604,
-        "faces": 2824,
+        "vertices": 7620,
+        "faces": 7848,
         "dimensions_m": [
-          0.467,
-          0.987,
-          1.765
+          0.454,
+          0.903,
+          1.769
         ]
       }
     },
@@ -2176,6 +2183,7 @@
       "group": "figures",
       "subgroup": "women",
       "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#E9C3A3",
@@ -2210,12 +2218,12 @@
         ]
       },
       "stats": {
-        "vertices": 2590,
-        "faces": 2796,
+        "vertices": 7034,
+        "faces": 7204,
         "dimensions_m": [
-          0.453,
-          0.956,
-          1.659
+          0.44,
+          0.874,
+          1.664
         ]
       }
     },
@@ -2226,6 +2234,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#F4CCB0",
@@ -2260,12 +2269,12 @@
         ]
       },
       "stats": {
-        "vertices": 2524,
-        "faces": 2714,
+        "vertices": 6624,
+        "faces": 6764,
         "dimensions_m": [
-          0.344,
-          0.686,
-          1.201
+          0.34,
+          0.629,
+          1.192
         ]
       }
     },
@@ -2276,6 +2285,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#F5D0B5",
@@ -2310,12 +2320,12 @@
         ]
       },
       "stats": {
-        "vertices": 2648,
-        "faces": 2860,
+        "vertices": 6866,
+        "faces": 6996,
         "dimensions_m": [
-          0.315,
-          0.665,
-          1.141
+          0.322,
+          0.608,
+          1.15
         ]
       }
     },
@@ -2326,6 +2336,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#B97A56",
@@ -2360,12 +2371,12 @@
         ]
       },
       "stats": {
-        "vertices": 2504,
-        "faces": 2700,
+        "vertices": 6890,
+        "faces": 7032,
         "dimensions_m": [
-          0.344,
-          0.686,
-          1.177
+          0.34,
+          0.629,
+          1.187
         ]
       }
     },
@@ -2376,6 +2387,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#C07F59",
@@ -2410,12 +2422,12 @@
         ]
       },
       "stats": {
-        "vertices": 2700,
-        "faces": 2912,
+        "vertices": 7292,
+        "faces": 7468,
         "dimensions_m": [
-          0.315,
-          0.665,
-          1.141
+          0.281,
+          0.608,
+          1.15
         ]
       }
     },
@@ -2426,6 +2438,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#5C3A21",
@@ -2460,12 +2473,12 @@
         ]
       },
       "stats": {
-        "vertices": 2476,
-        "faces": 2684,
+        "vertices": 6636,
+        "faces": 6780,
         "dimensions_m": [
-          0.349,
-          0.696,
-          1.195
+          0.346,
+          0.639,
+          1.205
         ]
       }
     },
@@ -2476,6 +2489,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#5E3B23",
@@ -2510,12 +2524,12 @@
         ]
       },
       "stats": {
-        "vertices": 2632,
-        "faces": 2840,
+        "vertices": 7902,
+        "faces": 8128,
         "dimensions_m": [
-          0.319,
-          0.675,
-          1.204
+          0.285,
+          0.618,
+          1.211
         ]
       }
     },
@@ -2526,6 +2540,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#E6BC98",
@@ -2560,12 +2575,12 @@
         ]
       },
       "stats": {
-        "vertices": 2476,
-        "faces": 2684,
+        "vertices": 6636,
+        "faces": 6780,
         "dimensions_m": [
-          0.339,
-          0.676,
-          1.159
+          0.335,
+          0.62,
+          1.169
         ]
       }
     },
@@ -2576,6 +2591,7 @@
       "group": "figures",
       "subgroup": "children",
       "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#E9C3A3",
@@ -2610,12 +2626,12 @@
         ]
       },
       "stats": {
-        "vertices": 2576,
-        "faces": 2780,
+        "vertices": 6834,
+        "faces": 6956,
         "dimensions_m": [
-          0.31,
-          0.654,
-          1.124
+          0.276,
+          0.599,
+          1.132
         ]
       }
     },
@@ -2626,6 +2642,7 @@
       "group": "figures",
       "subgroup": "animals",
       "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#D4A359",
@@ -2657,12 +2674,12 @@
         ]
       },
       "stats": {
-        "vertices": 1480,
-        "faces": 1618,
+        "vertices": 4984,
+        "faces": 5012,
         "dimensions_m": [
-          0.459,
-          1.357,
-          1.064
+          0.464,
+          1.402,
+          1.038
         ]
       }
     },
@@ -2673,6 +2690,7 @@
       "group": "figures",
       "subgroup": "animals",
       "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#E67E22",
@@ -2704,12 +2722,12 @@
         ]
       },
       "stats": {
-        "vertices": 1408,
-        "faces": 1538,
+        "vertices": 4594,
+        "faces": 4636,
         "dimensions_m": [
-          0.306,
-          1.029,
-          0.77
+          0.316,
+          0.978,
+          0.962
         ]
       }
     },
@@ -2720,6 +2738,7 @@
       "group": "figures",
       "subgroup": "animals",
       "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#7B4B2A",
@@ -2751,12 +2770,12 @@
         ]
       },
       "stats": {
-        "vertices": 1466,
-        "faces": 1602,
+        "vertices": 4732,
+        "faces": 4772,
         "dimensions_m": [
-          0.743,
-          2.39,
-          2.178
+          0.693,
+          2.265,
+          2.262
         ]
       }
     },
@@ -2767,6 +2786,7 @@
       "group": "figures",
       "subgroup": "animals",
       "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#F4A6B8",
@@ -2798,12 +2818,12 @@
         ]
       },
       "stats": {
-        "vertices": 1408,
-        "faces": 1538,
+        "vertices": 4602,
+        "faces": 4632,
         "dimensions_m": [
-          0.633,
-          1.311,
-          1.031
+          0.609,
+          1.387,
+          0.962
         ]
       }
     },
@@ -2814,6 +2834,7 @@
       "group": "figures",
       "subgroup": "animals",
       "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#F2F2F2",
@@ -2845,12 +2866,12 @@
         ]
       },
       "stats": {
-        "vertices": 1656,
-        "faces": 1798,
+        "vertices": 6398,
+        "faces": 6444,
         "dimensions_m": [
-          0.855,
-          2.125,
-          1.912
+          0.901,
+          2.01,
+          1.937
         ]
       }
     },
@@ -2861,6 +2882,7 @@
       "group": "figures",
       "subgroup": "animals",
       "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
       "palette": {
         "primary": [
           "#F0E6D2",
@@ -2892,12 +2914,12 @@
         ]
       },
       "stats": {
-        "vertices": 1494,
-        "faces": 1634,
+        "vertices": 6116,
+        "faces": 6152,
         "dimensions_m": [
-          0.672,
-          1.869,
-          2.12
+          0.597,
+          1.805,
+          2.236
         ]
       }
     }

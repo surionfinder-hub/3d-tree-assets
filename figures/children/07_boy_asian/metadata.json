@@ -5,6 +5,7 @@
   "group": "figures",
   "subgroup": "children",
   "category": "Children",
+  "quality": "v4.0-smooth-subsurf",
   "palette": {
     "primary": [
       "#E6BC98",
@@ -39,12 +40,12 @@
     ]
   },
   "stats": {
-    "vertices": 2476,
-    "faces": 2684,
+    "vertices": 6636,
+    "faces": 6780,
     "dimensions_m": [
-      0.339,
-      0.676,
-      1.159
+      0.335,
+      0.62,
+      1.169
     ]
   }
 }

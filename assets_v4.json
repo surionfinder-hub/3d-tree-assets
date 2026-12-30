@@ -1,0 +1,2927 @@
+{
+  "version": "4.0",
+  "counts": {
+    "trees": 30,
+    "terrains": 10,
+    "roads": 8,
+    "props": 6,
+    "figures": 22,
+    "men": 4,
+    "women": 4,
+    "children": 8,
+    "animals": 6,
+    "total": 76
+  },
+  "assets": [
+    {
+      "id": "01_royal_oak",
+      "path": "trees/01_royal_oak",
+      "name": "Royal Oak",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#2E7D32",
+          "#388E3C",
+          "#66BB6A"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.703,
+          5.447,
+          6.445
+        ],
+        "bbox_min": [
+          -2.074,
+          -2.755,
+          -0.05
+        ],
+        "bbox_max": [
+          2.629,
+          2.692,
+          6.395
+        ]
+      }
+    },
+    {
+      "id": "02_japanese_maple",
+      "path": "trees/02_japanese_maple",
+      "name": "Japanese Maple",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#B71C1C",
+          "#D32F2F",
+          "#FF5722"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.181,
+          4.391,
+          5.12
+        ],
+        "bbox_min": [
+          -2.668,
+          -2.656,
+          -0.038
+        ],
+        "bbox_max": [
+          1.513,
+          1.734,
+          5.082
+        ]
+      }
+    },
+    {
+      "id": "03_silver_birch",
+      "path": "trees/03_silver_birch",
+      "name": "Silver Birch",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#F9A825",
+          "#FBC02D",
+          "#FFF176"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1163,
+        "faces": 1596,
+        "dimensions_m": [
+          3.455,
+          4.055,
+          6.802
+        ],
+        "bbox_min": [
+          -1.447,
+          -2.177,
+          -0.034
+        ],
+        "bbox_max": [
+          2.008,
+          1.877,
+          6.768
+        ]
+      }
+    },
+    {
+      "id": "04_weeping_willow",
+      "path": "trees/04_weeping_willow",
+      "name": "Weeping Willow",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#558B2F",
+          "#7CB342",
+          "#AED581"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 3528,
+        "faces": 3792,
+        "dimensions_m": [
+          4.611,
+          5.558,
+          4.793
+        ],
+        "bbox_min": [
+          -2.016,
+          -2.118,
+          -0.047
+        ],
+        "bbox_max": [
+          2.595,
+          3.44,
+          4.746
+        ]
+      }
+    },
+    {
+      "id": "05_golden_aspen",
+      "path": "trees/05_golden_aspen",
+      "name": "Golden Aspen",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#FFB300",
+          "#FFCA28",
+          "#FFE082"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1096,
+        "faces": 1611,
+        "dimensions_m": [
+          4.566,
+          5.329,
+          7.226
+        ],
+        "bbox_min": [
+          -1.8,
+          -2.72,
+          -0.035
+        ],
+        "bbox_max": [
+          2.766,
+          2.609,
+          7.191
+        ]
+      }
+    },
+    {
+      "id": "06_autumn_elm",
+      "path": "trees/06_autumn_elm",
+      "name": "Autumn Elm",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#BF360C",
+          "#E64A19",
+          "#FF8A65"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.933,
+          4.563,
+          6.368
+        ],
+        "bbox_min": [
+          -2.621,
+          -2.537,
+          -0.045
+        ],
+        "bbox_max": [
+          2.311,
+          2.027,
+          6.323
+        ]
+      }
+    },
+    {
+      "id": "07_copper_beech",
+      "path": "trees/07_copper_beech",
+      "name": "Copper Beech",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#4A148C",
+          "#6A1B9A",
+          "#8E24AA"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          5.2,
+          4.671,
+          6.56
+        ],
+        "bbox_min": [
+          -2.471,
+          -2.151,
+          -0.048
+        ],
+        "bbox_max": [
+          2.729,
+          2.52,
+          6.511
+        ]
+      }
+    },
+    {
+      "id": "08_linden_heartwood",
+      "path": "trees/08_linden_heartwood",
+      "name": "Linden Heartwood",
+      "group": "trees",
+      "category": "Deciduous",
+      "palette": {
+        "primary": [
+          "#689F38",
+          "#8BC34A",
+          "#C5E1A5"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1096,
+        "faces": 1611,
+        "dimensions_m": [
+          5.011,
+          5.023,
+          5.811
+        ],
+        "bbox_min": [
+          -2.591,
+          -2.53,
+          -0.042
+        ],
+        "bbox_max": [
+          2.42,
+          2.493,
+          5.768
+        ]
+      }
+    },
+    {
+      "id": "09_sakura_cherry",
+      "path": "trees/09_sakura_cherry",
+      "name": "Sakura Cherry",
+      "group": "trees",
+      "category": "Flowering",
+      "palette": {
+        "primary": [
+          "#F48FB1",
+          "#F8BBD0",
+          "#FCE4EC"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.761,
+          4.471,
+          5.875
+        ],
+        "bbox_min": [
+          -2.139,
+          -2.077,
+          -0.063
+        ],
+        "bbox_max": [
+          2.622,
+          2.394,
+          5.813
+        ]
+      }
+    },
+    {
+      "id": "10_jacaranda_purple",
+      "path": "trees/10_jacaranda_purple",
+      "name": "Jacaranda Purple",
+      "group": "trees",
+      "category": "Flowering",
+      "palette": {
+        "primary": [
+          "#7E57C2",
+          "#9575CD",
+          "#D1C4E9"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          5.083,
+          4.831,
+          6.303
+        ],
+        "bbox_min": [
+          -2.568,
+          -2.385,
+          -0.043
+        ],
+        "bbox_max": [
+          2.515,
+          2.446,
+          6.26
+        ]
+      }
+    },
+    {
+      "id": "11_royal_poinciana",
+      "path": "trees/11_royal_poinciana",
+      "name": "Royal Poinciana",
+      "group": "trees",
+      "category": "Flowering",
+      "palette": {
+        "primary": [
+          "#D84315",
+          "#FF5722",
+          "#FFAB91"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1424,
+        "faces": 2147,
+        "dimensions_m": [
+          5.619,
+          6.117,
+          5.329
+        ],
+        "bbox_min": [
+          -2.485,
+          -3.247,
+          -0.045
+        ],
+        "bbox_max": [
+          3.134,
+          2.87,
+          5.284
+        ]
+      }
+    },
+    {
+      "id": "12_magnolia_blossom",
+      "path": "trees/12_magnolia_blossom",
+      "name": "Magnolia Blossom",
+      "group": "trees",
+      "category": "Flowering",
+      "palette": {
+        "primary": [
+          "#2E7D32",
+          "#FFF8E1",
+          "#F8BBD0"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1096,
+        "faces": 1611,
+        "dimensions_m": [
+          4.01,
+          3.517,
+          5.244
+        ],
+        "bbox_min": [
+          -1.616,
+          -1.546,
+          -0.04
+        ],
+        "bbox_max": [
+          2.393,
+          1.971,
+          5.204
+        ]
+      }
+    },
+    {
+      "id": "13_wisteria_cascade",
+      "path": "trees/13_wisteria_cascade",
+      "name": "Wisteria Cascade",
+      "group": "trees",
+      "category": "Flowering",
+      "palette": {
+        "primary": [
+          "#7B1FA2",
+          "#BA68C8",
+          "#E1BEE7"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 3066,
+        "faces": 3291,
+        "dimensions_m": [
+          4.414,
+          4.351,
+          5.113
+        ],
+        "bbox_min": [
+          -2.237,
+          -2.241,
+          -0.094
+        ],
+        "bbox_max": [
+          2.177,
+          2.11,
+          5.019
+        ]
+      }
+    },
+    {
+      "id": "14_golden_laburnum",
+      "path": "trees/14_golden_laburnum",
+      "name": "Golden Laburnum",
+      "group": "trees",
+      "category": "Flowering",
+      "palette": {
+        "primary": [
+          "#F57F17",
+          "#FDD835",
+          "#FFF59D"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 3066,
+        "faces": 3291,
+        "dimensions_m": [
+          4.142,
+          4.156,
+          4.519
+        ],
+        "bbox_min": [
+          -2.274,
+          -1.804,
+          -0.053
+        ],
+        "bbox_max": [
+          1.869,
+          2.351,
+          4.466
+        ]
+      }
+    },
+    {
+      "id": "15_alpine_pine",
+      "path": "trees/15_alpine_pine",
+      "name": "Alpine Pine",
+      "group": "trees",
+      "category": "Conifer",
+      "palette": {
+        "primary": [
+          "#1B5E20",
+          "#2E7D32",
+          "#388E3C"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 445,
+        "faces": 499,
+        "dimensions_m": [
+          4.218,
+          4.251,
+          7.855
+        ],
+        "bbox_min": [
+          -1.965,
+          -2.119,
+          -0.041
+        ],
+        "bbox_max": [
+          2.252,
+          2.132,
+          7.814
+        ]
+      }
+    },
+    {
+      "id": "16_blue_spruce",
+      "path": "trees/16_blue_spruce",
+      "name": "Blue Spruce",
+      "group": "trees",
+      "category": "Conifer",
+      "palette": {
+        "primary": [
+          "#006064",
+          "#00838F",
+          "#4DD0E1"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 475,
+        "faces": 541,
+        "dimensions_m": [
+          3.973,
+          3.76,
+          8.028
+        ],
+        "bbox_min": [
+          -1.901,
+          -1.966,
+          -0.04
+        ],
+        "bbox_max": [
+          2.071,
+          1.794,
+          7.989
+        ]
+      }
+    },
+    {
+      "id": "17_giant_sequoia",
+      "path": "trees/17_giant_sequoia",
+      "name": "Giant Sequoia",
+      "group": "trees",
+      "category": "Conifer",
+      "palette": {
+        "primary": [
+          "#1B5E20",
+          "#2E7D32",
+          "#558B2F"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 546,
+        "faces": 591,
+        "dimensions_m": [
+          4.76,
+          4.76,
+          10.062
+        ],
+        "bbox_min": [
+          -2.38,
+          -2.38,
+          -0.07
+        ],
+        "bbox_max": [
+          2.38,
+          2.38,
+          9.992
+        ]
+      }
+    },
+    {
+      "id": "18_italian_cypress",
+      "path": "trees/18_italian_cypress",
+      "name": "Italian Cypress",
+      "group": "trees",
+      "category": "Conifer",
+      "palette": {
+        "primary": [
+          "#33691E",
+          "#558B2F",
+          "#689F38"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 374,
+        "faces": 619,
+        "dimensions_m": [
+          2.624,
+          2.624,
+          8.073
+        ],
+        "bbox_min": [
+          -1.312,
+          -1.312,
+          0.0
+        ],
+        "bbox_max": [
+          1.312,
+          1.312,
+          8.073
+        ]
+      }
+    },
+    {
+      "id": "19_cedar_of_lebanon",
+      "path": "trees/19_cedar_of_lebanon",
+      "name": "Cedar of Lebanon",
+      "group": "trees",
+      "category": "Conifer",
+      "palette": {
+        "primary": [
+          "#1E4620",
+          "#2E7D32",
+          "#4CAF50"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1494,
+        "faces": 2229,
+        "dimensions_m": [
+          5.195,
+          5.104,
+          7.27
+        ],
+        "bbox_min": [
+          -2.527,
+          -2.474,
+          -0.056
+        ],
+        "bbox_max": [
+          2.667,
+          2.63,
+          7.214
+        ]
+      }
+    },
+    {
+      "id": "20_frost_fir",
+      "path": "trees/20_frost_fir",
+      "name": "Frost Fir",
+      "group": "trees",
+      "category": "Conifer",
+      "palette": {
+        "primary": [
+          "#004D40",
+          "#00695C"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 673,
+        "faces": 823,
+        "dimensions_m": [
+          3.714,
+          4.029,
+          7.751
+        ],
+        "bbox_min": [
+          -1.847,
+          -1.986,
+          -0.04
+        ],
+        "bbox_max": [
+          1.867,
+          2.044,
+          7.712
+        ]
+      }
+    },
+    {
+      "id": "21_coconut_palm",
+      "path": "trees/21_coconut_palm",
+      "name": "Coconut Palm",
+      "group": "trees",
+      "category": "Tropical",
+      "palette": {
+        "primary": [
+          "#2E7D32",
+          "#43A047",
+          "#66BB6A"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 574,
+        "faces": 459,
+        "dimensions_m": [
+          4.462,
+          4.782,
+          7.652
+        ],
+        "bbox_min": [
+          -1.431,
+          -1.755,
+          -0.012
+        ],
+        "bbox_max": [
+          3.032,
+          3.027,
+          7.641
+        ]
+      }
+    },
+    {
+      "id": "22_date_palm",
+      "path": "trees/22_date_palm",
+      "name": "Date Palm",
+      "group": "trees",
+      "category": "Tropical",
+      "palette": {
+        "primary": [
+          "#00695C",
+          "#00897B",
+          "#4DB6AC"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 634,
+        "faces": 495,
+        "dimensions_m": [
+          4.589,
+          4.449,
+          7.302
+        ],
+        "bbox_min": [
+          -2.861,
+          -2.231,
+          -0.008
+        ],
+        "bbox_max": [
+          1.728,
+          2.217,
+          7.294
+        ]
+      }
+    },
+    {
+      "id": "23_savanna_acacia",
+      "path": "trees/23_savanna_acacia",
+      "name": "Savanna Acacia",
+      "group": "trees",
+      "category": "Tropical",
+      "palette": {
+        "primary": [
+          "#689F38",
+          "#9E9D24",
+          "#C0CA33"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          6.68,
+          6.609,
+          5.222
+        ],
+        "bbox_min": [
+          -3.432,
+          -3.631,
+          -0.056
+        ],
+        "bbox_max": [
+          3.248,
+          2.978,
+          5.166
+        ]
+      }
+    },
+    {
+      "id": "24_baobab_giant",
+      "path": "trees/24_baobab_giant",
+      "name": "Baobab Giant",
+      "group": "trees",
+      "category": "Tropical",
+      "palette": {
+        "primary": [
+          "#33691E",
+          "#558B2F",
+          "#8BC34A"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1446,
+        "faces": 2123,
+        "dimensions_m": [
+          5.9,
+          5.376,
+          6.732
+        ],
+        "bbox_min": [
+          -2.688,
+          -2.688,
+          -0.092
+        ],
+        "bbox_max": [
+          3.212,
+          2.688,
+          6.64
+        ]
+      }
+    },
+    {
+      "id": "25_bamboo_grove",
+      "path": "trees/25_bamboo_grove",
+      "name": "Bamboo Grove",
+      "group": "trees",
+      "category": "Tropical",
+      "palette": {
+        "primary": [
+          "#388E3C",
+          "#66BB6A",
+          "#A5D6A7"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1394,
+        "faces": 2135,
+        "dimensions_m": [
+          3.422,
+          4.158,
+          7.964
+        ],
+        "bbox_min": [
+          -1.872,
+          -1.891,
+          -0.002
+        ],
+        "bbox_max": [
+          1.55,
+          2.267,
+          7.963
+        ]
+      }
+    },
+    {
+      "id": "26_joshua_yucca",
+      "path": "trees/26_joshua_yucca",
+      "name": "Joshua Yucca",
+      "group": "trees",
+      "category": "Desert",
+      "palette": {
+        "primary": [
+          "#827717",
+          "#AFB42B",
+          "#DCE775"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1474,
+        "faces": 1410,
+        "dimensions_m": [
+          3.233,
+          3.138,
+          4.861
+        ],
+        "bbox_min": [
+          -1.53,
+          -1.53,
+          -0.02
+        ],
+        "bbox_max": [
+          1.703,
+          1.608,
+          4.841
+        ]
+      }
+    },
+    {
+      "id": "27_dragon_blood_tree",
+      "path": "trees/27_dragon_blood_tree",
+      "name": "Dragon Blood Tree",
+      "group": "trees",
+      "category": "Unique",
+      "palette": {
+        "primary": [
+          "#1B5E20",
+          "#2E7D32",
+          "#43A047"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 598,
+        "faces": 664,
+        "dimensions_m": [
+          4.884,
+          5.032,
+          4.746
+        ],
+        "bbox_min": [
+          -2.511,
+          -2.397,
+          -0.052
+        ],
+        "bbox_max": [
+          2.373,
+          2.635,
+          4.694
+        ]
+      }
+    },
+    {
+      "id": "28_bonsai_zen",
+      "path": "trees/28_bonsai_zen",
+      "name": "Bonsai Zen",
+      "group": "trees",
+      "category": "Stylized",
+      "palette": {
+        "primary": [
+          "#2E7D32",
+          "#4CAF50",
+          "#81C784"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 366,
+        "faces": 425,
+        "dimensions_m": [
+          4.041,
+          3.192,
+          4.146
+        ],
+        "bbox_min": [
+          -2.076,
+          -1.596,
+          -0.178
+        ],
+        "bbox_max": [
+          1.965,
+          1.596,
+          3.967
+        ]
+      }
+    },
+    {
+      "id": "29_crystal_biolum",
+      "path": "trees/29_crystal_biolum",
+      "name": "Crystal Biolum",
+      "group": "trees",
+      "category": "Fantasy",
+      "palette": {
+        "primary": [
+          "#00BCD4",
+          "#26C6DA",
+          "#80DEEA"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1405,
+        "faces": 1323,
+        "dimensions_m": [
+          4.48,
+          4.793,
+          5.834
+        ],
+        "bbox_min": [
+          -1.803,
+          -2.585,
+          -0.043
+        ],
+        "bbox_max": [
+          2.677,
+          2.208,
+          5.791
+        ]
+      }
+    },
+    {
+      "id": "30_coral_ginkgo",
+      "path": "trees/30_coral_ginkgo",
+      "name": "Coral Autumn Ginkgo",
+      "group": "trees",
+      "category": "Stylized",
+      "palette": {
+        "primary": [
+          "#FF7043",
+          "#FFAB40",
+          "#FFD54F"
+        ]
+      },
+      "files": {
+        "glb": "tree.glb",
+        "obj": "tree.obj",
+        "mtl": "tree.mtl"
+      },
+      "stats": {
+        "vertices": 1260,
+        "faces": 1879,
+        "dimensions_m": [
+          4.217,
+          4.319,
+          6.134
+        ],
+        "bbox_min": [
+          -2.056,
+          -2.304,
+          -0.042
+        ],
+        "bbox_max": [
+          2.16,
+          2.015,
+          6.092
+        ]
+      }
+    },
+    {
+      "id": "01_lush_grass",
+      "path": "terrains/01_lush_grass",
+      "name": "Lush Grass Field",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#4CAF50",
+          "#7CB342",
+          "#6D4C41"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 521,
+        "faces": 430,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          1.03
+        ]
+      }
+    },
+    {
+      "id": "02_white_marble",
+      "path": "terrains/02_white_marble",
+      "name": "White Marble Tiles",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#F5F5F7",
+          "#90A4AE",
+          "#CFD8DC"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 152,
+        "faces": 114,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.556
+        ]
+      }
+    },
+    {
+      "id": "03_desert_sand",
+      "path": "terrains/03_desert_sand",
+      "name": "Desert Sand Dunes",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#E9C46A",
+          "#D4A373",
+          "#B88B4A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 537,
+        "faces": 610,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.912
+        ]
+      }
+    },
+    {
+      "id": "04_mountain_rock",
+      "path": "terrains/04_mountain_rock",
+      "name": "Mountain Granite Rock",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#607D8B",
+          "#37474F",
+          "#558B2F"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 353,
+        "faces": 402,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          1.392
+        ]
+      }
+    },
+    {
+      "id": "05_snow_tundra",
+      "path": "terrains/05_snow_tundra",
+      "name": "Snow Tundra Ice",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#F0F4F8",
+          "#80DEEA",
+          "#546E7A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 417,
+        "faces": 462,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.853
+        ]
+      }
+    },
+    {
+      "id": "06_volcanic_lava",
+      "path": "terrains/06_volcanic_lava",
+      "name": "Volcanic Lava Basalt",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#212121",
+          "#FF5722",
+          "#FF6D00"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 88,
+        "faces": 66,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.65
+        ]
+      }
+    },
+    {
+      "id": "07_forest_dirt",
+      "path": "terrains/07_forest_dirt",
+      "name": "Forest Dirt Soil",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#795548",
+          "#4E342E",
+          "#9E9E9E"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 537,
+        "faces": 662,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.714
+        ]
+      }
+    },
+    {
+      "id": "08_cobblestone_plaza",
+      "path": "terrains/08_cobblestone_plaza",
+      "name": "Cobblestone Plaza",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#9E9E9E",
+          "#B0A89F",
+          "#5D5A58"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 296,
+        "faces": 222,
+        "dimensions_m": [
+          6.024,
+          6.0,
+          0.638
+        ]
+      }
+    },
+    {
+      "id": "09_shallow_water",
+      "path": "terrains/09_shallow_water",
+      "name": "Shallow Rippled Water",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#00BCD4",
+          "#E0F7FA",
+          "#D7B484"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 433,
+        "faces": 378,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.599
+        ]
+      }
+    },
+    {
+      "id": "10_terracotta_tiles",
+      "path": "terrains/10_terracotta_tiles",
+      "name": "Terracotta Clay Tiles",
+      "group": "terrains",
+      "category": "Terrain",
+      "palette": {
+        "primary": [
+          "#D86A42",
+          "#E68A5C",
+          "#8D6E63"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 136,
+        "faces": 102,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.59
+        ]
+      }
+    },
+    {
+      "id": "01_straight_concrete_2lane",
+      "path": "roads/01_straight_concrete_2lane",
+      "name": "Straight Concrete 2-Lane",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#9EA4AA",
+          "#CFD4DA",
+          "#FFC107"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 48,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.39
+        ]
+      }
+    },
+    {
+      "id": "02_concrete_crosswalk",
+      "path": "roads/02_concrete_crosswalk",
+      "name": "Concrete Crosswalk",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#9EA4AA",
+          "#F8F9FA",
+          "#CFD4DA"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 88,
+        "faces": 66,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.39
+        ]
+      }
+    },
+    {
+      "id": "03_concrete_curved_90",
+      "path": "roads/03_concrete_curved_90",
+      "name": "Curved Concrete 90\u00b0",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#9EA4AA",
+          "#CFD4DA",
+          "#FFC107"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 388,
+        "faces": 372,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.38
+        ]
+      }
+    },
+    {
+      "id": "04_concrete_t_junction",
+      "path": "roads/04_concrete_t_junction",
+      "name": "Concrete T-Junction",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#9EA4AA",
+          "#FFC107",
+          "#F8F9FA"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 72,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.39
+        ]
+      }
+    },
+    {
+      "id": "05_concrete_4way_intersection",
+      "path": "roads/05_concrete_4way_intersection",
+      "name": "Concrete 4-Way Crossroads",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#9EA4AA",
+          "#F8F9FA",
+          "#CFD4DA"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 168,
+        "faces": 126,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.39
+        ]
+      }
+    },
+    {
+      "id": "06_highway_asphalt_divider",
+      "path": "roads/06_highway_asphalt_divider",
+      "name": "Highway Asphalt + Divider",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#343A40",
+          "#CFD4DA",
+          "#FFC107"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 104,
+        "faces": 78,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.82
+        ]
+      }
+    },
+    {
+      "id": "07_cracked_old_concrete",
+      "path": "roads/07_cracked_old_concrete",
+      "name": "Aged Cracked Concrete",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#8E918B",
+          "#3B3E3B",
+          "#FFC107"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 72,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.43
+        ]
+      }
+    },
+    {
+      "id": "08_cobble_street_curb",
+      "path": "roads/08_cobble_street_curb",
+      "name": "Cobble Street + Curb",
+      "group": "roads",
+      "category": "Road",
+      "palette": {
+        "primary": [
+          "#7A7D80",
+          "#CFD4DA",
+          "#343A40"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 344,
+        "faces": 258,
+        "dimensions_m": [
+          6.0,
+          6.0,
+          0.42
+        ]
+      }
+    },
+    {
+      "id": "01_granite_boulder",
+      "path": "props/01_granite_boulder",
+      "name": "Mossy Granite Boulder",
+      "group": "props",
+      "category": "Prop",
+      "palette": {
+        "primary": [
+          "#78909C",
+          "#558B2F"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 96,
+        "faces": 180,
+        "dimensions_m": [
+          2.844,
+          2.142,
+          1.89
+        ]
+      }
+    },
+    {
+      "id": "02_park_bench",
+      "path": "props/02_park_bench",
+      "name": "Wooden Park Bench",
+      "group": "props",
+      "category": "Prop",
+      "palette": {
+        "primary": [
+          "#A1662F",
+          "#2B3036"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 120,
+        "faces": 90,
+        "dimensions_m": [
+          2.15,
+          0.785,
+          1.1
+        ]
+      }
+    },
+    {
+      "id": "03_street_lamp",
+      "path": "props/03_street_lamp",
+      "name": "Modern Street Lamp",
+      "group": "props",
+      "category": "Prop",
+      "palette": {
+        "primary": [
+          "#263238",
+          "#FFD54F"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 64,
+        "faces": 42,
+        "dimensions_m": [
+          1.386,
+          0.56,
+          4.3
+        ]
+      }
+    },
+    {
+      "id": "04_wooden_fence",
+      "path": "props/04_wooden_fence",
+      "name": "Cedar Wooden Fence",
+      "group": "props",
+      "category": "Prop",
+      "palette": {
+        "primary": [
+          "#8D5A34",
+          "#6E4323"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 72,
+        "faces": 54,
+        "dimensions_m": [
+          4.24,
+          0.24,
+          1.525
+        ]
+      }
+    },
+    {
+      "id": "05_concrete_barrier",
+      "path": "props/05_concrete_barrier",
+      "name": "Concrete Highway Barrier",
+      "group": "props",
+      "category": "Prop",
+      "palette": {
+        "primary": [
+          "#B8BEC4",
+          "#FF6D00"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 48,
+        "faces": 36,
+        "dimensions_m": [
+          3.2,
+          0.68,
+          1.17
+        ]
+      }
+    },
+    {
+      "id": "06_flower_planter",
+      "path": "props/06_flower_planter",
+      "name": "Concrete Flower Planter",
+      "group": "props",
+      "category": "Prop",
+      "palette": {
+        "primary": [
+          "#CFD4DA",
+          "#388E3C",
+          "#EC407A"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "stats": {
+        "vertices": 200,
+        "faces": 300,
+        "dimensions_m": [
+          2.1,
+          2.1,
+          1.42
+        ]
+      }
+    },
+    {
+      "id": "01_white_man",
+      "path": "figures/men/01_white_man",
+      "name": "White Man",
+      "group": "figures",
+      "subgroup": "men",
+      "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#F2C9A5",
+          "#1E88E5",
+          "#37474F"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6532,
+        "faces": 6660,
+        "dimensions_m": [
+          0.561,
+          0.954,
+          1.81
+        ]
+      }
+    },
+    {
+      "id": "02_indian_man",
+      "path": "figures/men/02_indian_man",
+      "name": "Indian Man",
+      "group": "figures",
+      "subgroup": "men",
+      "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#B97A56",
+          "#FF8F00",
+          "#F5F5F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6786,
+        "faces": 6912,
+        "dimensions_m": [
+          0.561,
+          0.954,
+          1.81
+        ]
+      }
+    },
+    {
+      "id": "03_black_man",
+      "path": "figures/men/03_black_man",
+      "name": "Black Man",
+      "group": "figures",
+      "subgroup": "men",
+      "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#5C3A21",
+          "#2E7D32",
+          "#263238"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6532,
+        "faces": 6660,
+        "dimensions_m": [
+          0.573,
+          0.973,
+          1.846
+        ]
+      }
+    },
+    {
+      "id": "04_asian_man",
+      "path": "figures/men/04_asian_man",
+      "name": "Asian Man",
+      "group": "figures",
+      "subgroup": "men",
+      "category": "Men",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#E6BC98",
+          "#3949AB",
+          "#455A64"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6520,
+        "faces": 6644,
+        "dimensions_m": [
+          0.556,
+          0.944,
+          1.799
+        ]
+      }
+    },
+    {
+      "id": "01_white_woman",
+      "path": "figures/women/01_white_woman",
+      "name": "White Woman",
+      "group": "figures",
+      "subgroup": "women",
+      "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#F5D0B5",
+          "#E53935",
+          "#37474F"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6962,
+        "faces": 7116,
+        "dimensions_m": [
+          0.449,
+          0.893,
+          1.7
+        ]
+      }
+    },
+    {
+      "id": "02_indian_woman",
+      "path": "figures/women/02_indian_woman",
+      "name": "Indian Woman",
+      "group": "figures",
+      "subgroup": "women",
+      "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#C07F59",
+          "#D81B60",
+          "#AD1457"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 7228,
+        "faces": 7406,
+        "dimensions_m": [
+          0.444,
+          0.884,
+          1.682
+        ]
+      }
+    },
+    {
+      "id": "03_black_woman",
+      "path": "figures/women/03_black_woman",
+      "name": "Black Woman",
+      "group": "figures",
+      "subgroup": "women",
+      "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#5E3B23",
+          "#00897B",
+          "#263238"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 7620,
+        "faces": 7848,
+        "dimensions_m": [
+          0.454,
+          0.903,
+          1.769
+        ]
+      }
+    },
+    {
+      "id": "04_asian_woman",
+      "path": "figures/women/04_asian_woman",
+      "name": "Asian Woman",
+      "group": "figures",
+      "subgroup": "women",
+      "category": "Women",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#E9C3A3",
+          "#8E24AA",
+          "#ECEFF1"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 7034,
+        "faces": 7204,
+        "dimensions_m": [
+          0.44,
+          0.874,
+          1.664
+        ]
+      }
+    },
+    {
+      "id": "01_boy_white",
+      "path": "figures/children/01_boy_white",
+      "name": "White Boy",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#F4CCB0",
+          "#29B6F6",
+          "#3949AB"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6624,
+        "faces": 6764,
+        "dimensions_m": [
+          0.34,
+          0.629,
+          1.192
+        ]
+      }
+    },
+    {
+      "id": "02_girl_white",
+      "path": "figures/children/02_girl_white",
+      "name": "White Girl",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#F5D0B5",
+          "#FF7043",
+          "#FFF3E0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6866,
+        "faces": 6996,
+        "dimensions_m": [
+          0.322,
+          0.608,
+          1.15
+        ]
+      }
+    },
+    {
+      "id": "03_boy_indian",
+      "path": "figures/children/03_boy_indian",
+      "name": "Indian Boy",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#B97A56",
+          "#43A047",
+          "#F5F5F0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6890,
+        "faces": 7032,
+        "dimensions_m": [
+          0.34,
+          0.629,
+          1.187
+        ]
+      }
+    },
+    {
+      "id": "04_girl_indian",
+      "path": "figures/children/04_girl_indian",
+      "name": "Indian Girl",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#C07F59",
+          "#AB47BC",
+          "#FFD54F"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 7292,
+        "faces": 7468,
+        "dimensions_m": [
+          0.281,
+          0.608,
+          1.15
+        ]
+      }
+    },
+    {
+      "id": "05_boy_black",
+      "path": "figures/children/05_boy_black",
+      "name": "Black Boy",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#5C3A21",
+          "#FFB300",
+          "#37474F"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6636,
+        "faces": 6780,
+        "dimensions_m": [
+          0.346,
+          0.639,
+          1.205
+        ]
+      }
+    },
+    {
+      "id": "06_girl_black",
+      "path": "figures/children/06_girl_black",
+      "name": "Black Girl",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#5E3B23",
+          "#EC407A",
+          "#455A64"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 7902,
+        "faces": 8128,
+        "dimensions_m": [
+          0.285,
+          0.618,
+          1.211
+        ]
+      }
+    },
+    {
+      "id": "07_boy_asian",
+      "path": "figures/children/07_boy_asian",
+      "name": "Asian Boy",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#E6BC98",
+          "#26A69A",
+          "#4E342E"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6636,
+        "faces": 6780,
+        "dimensions_m": [
+          0.335,
+          0.62,
+          1.169
+        ]
+      }
+    },
+    {
+      "id": "08_girl_asian",
+      "path": "figures/children/08_girl_asian",
+      "name": "Asian Girl",
+      "group": "figures",
+      "subgroup": "children",
+      "category": "Children",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#E9C3A3",
+          "#FDD835",
+          "#5C6BC0"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Hips",
+          "Torso",
+          "Head",
+          "Shoulder_L",
+          "Forearm_L",
+          "Shoulder_R",
+          "Forearm_R",
+          "Thigh_L",
+          "Shin_L",
+          "Thigh_R",
+          "Shin_R"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "Wave"
+        ]
+      },
+      "stats": {
+        "vertices": 6834,
+        "faces": 6956,
+        "dimensions_m": [
+          0.276,
+          0.599,
+          1.132
+        ]
+      }
+    },
+    {
+      "id": "01_dog",
+      "path": "figures/animals/01_dog",
+      "name": "Golden Dog",
+      "group": "figures",
+      "subgroup": "animals",
+      "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#D4A359",
+          "#F5DEB3",
+          "#2B2118"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Body",
+          "Neck",
+          "Head",
+          "Tail",
+          "Leg_FL",
+          "Leg_FR",
+          "Leg_BL",
+          "Leg_BR"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "HeadTurn"
+        ]
+      },
+      "stats": {
+        "vertices": 4984,
+        "faces": 5012,
+        "dimensions_m": [
+          0.464,
+          1.402,
+          1.038
+        ]
+      }
+    },
+    {
+      "id": "02_cat",
+      "path": "figures/animals/02_cat",
+      "name": "Ginger Cat",
+      "group": "figures",
+      "subgroup": "animals",
+      "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#E67E22",
+          "#FDEBD0",
+          "#3E2723"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Body",
+          "Neck",
+          "Head",
+          "Tail",
+          "Leg_FL",
+          "Leg_FR",
+          "Leg_BL",
+          "Leg_BR"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "HeadTurn"
+        ]
+      },
+      "stats": {
+        "vertices": 4594,
+        "faces": 4636,
+        "dimensions_m": [
+          0.316,
+          0.978,
+          0.962
+        ]
+      }
+    },
+    {
+      "id": "03_horse",
+      "path": "figures/animals/03_horse",
+      "name": "Bay Horse",
+      "group": "figures",
+      "subgroup": "animals",
+      "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#7B4B2A",
+          "#2C1B12",
+          "#1E140E"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Body",
+          "Neck",
+          "Head",
+          "Tail",
+          "Leg_FL",
+          "Leg_FR",
+          "Leg_BL",
+          "Leg_BR"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "HeadTurn"
+        ]
+      },
+      "stats": {
+        "vertices": 4732,
+        "faces": 4772,
+        "dimensions_m": [
+          0.693,
+          2.265,
+          2.262
+        ]
+      }
+    },
+    {
+      "id": "04_pig",
+      "path": "figures/animals/04_pig",
+      "name": "Pink Pig",
+      "group": "figures",
+      "subgroup": "animals",
+      "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#F4A6B8",
+          "#E87A90",
+          "#4A3136"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Body",
+          "Neck",
+          "Head",
+          "Tail",
+          "Leg_FL",
+          "Leg_FR",
+          "Leg_BL",
+          "Leg_BR"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "HeadTurn"
+        ]
+      },
+      "stats": {
+        "vertices": 4602,
+        "faces": 4632,
+        "dimensions_m": [
+          0.609,
+          1.387,
+          0.962
+        ]
+      }
+    },
+    {
+      "id": "05_cow",
+      "path": "figures/animals/05_cow",
+      "name": "Dairy Cow",
+      "group": "figures",
+      "subgroup": "animals",
+      "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#F2F2F2",
+          "#F8BBD0",
+          "#212121"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Body",
+          "Neck",
+          "Head",
+          "Tail",
+          "Leg_FL",
+          "Leg_FR",
+          "Leg_BL",
+          "Leg_BR"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "HeadTurn"
+        ]
+      },
+      "stats": {
+        "vertices": 6398,
+        "faces": 6444,
+        "dimensions_m": [
+          0.901,
+          2.01,
+          1.937
+        ]
+      }
+    },
+    {
+      "id": "06_llama",
+      "path": "figures/animals/06_llama",
+      "name": "Cream Llama",
+      "group": "figures",
+      "subgroup": "animals",
+      "category": "Animals",
+      "quality": "v4.0-smooth-subsurf",
+      "palette": {
+        "primary": [
+          "#F0E6D2",
+          "#DCCBB0",
+          "#5D4037"
+        ]
+      },
+      "files": {
+        "glb": "asset.glb",
+        "obj": "asset.obj",
+        "mtl": "asset.mtl"
+      },
+      "rig": {
+        "joints": [
+          "Root",
+          "Body",
+          "Neck",
+          "Head",
+          "Tail",
+          "Leg_FL",
+          "Leg_FR",
+          "Leg_BL",
+          "Leg_BR"
+        ],
+        "animations": [
+          "Idle",
+          "Walk",
+          "HeadTurn"
+        ]
+      },
+      "stats": {
+        "vertices": 6116,
+        "faces": 6152,
+        "dimensions_m": [
+          0.597,
+          1.805,
+          2.236
+        ]
+      }
+    }
+  ]
+}

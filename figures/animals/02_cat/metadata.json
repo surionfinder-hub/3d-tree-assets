@@ -5,6 +5,7 @@
   "group": "figures",
   "subgroup": "animals",
   "category": "Animals",
+  "quality": "v4.0-smooth-subsurf",
   "palette": {
     "primary": [
       "#E67E22",
@@ -36,12 +37,12 @@
     ]
   },
   "stats": {
-    "vertices": 1408,
-    "faces": 1538,
+    "vertices": 4594,
+    "faces": 4636,
     "dimensions_m": [
-      0.306,
-      1.029,
-      0.77
+      0.316,
+      0.978,
+      0.962
     ]
   }
 }

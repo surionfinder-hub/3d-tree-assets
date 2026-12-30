@@ -5,6 +5,7 @@
   "group": "figures",
   "subgroup": "women",
   "category": "Women",
+  "quality": "v4.0-smooth-subsurf",
   "palette": {
     "primary": [
       "#C07F59",
@@ -39,12 +40,12 @@
     ]
   },
   "stats": {
-    "vertices": 2580,
-    "faces": 2778,
+    "vertices": 7228,
+    "faces": 7406,
     "dimensions_m": [
-      0.458,
-      0.966,
-      1.677
+      0.444,
+      0.884,
+      1.682
     ]
   }
 }
