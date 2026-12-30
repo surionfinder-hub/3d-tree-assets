@@ -1,27 +1,28 @@
 {
   "id": "04_emergency_04",
   "path": "vehicles/emergency/04_emergency_04",
-  "name": "Emergency Vehicle #04",
+  "name": "Ambulance #04",
   "group": "vehicles",
   "subgroup": "emergency",
   "category": "Emergency",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#F4A261",
-      "#1C1F23",
-      "#8ECAE6"
+      "#F8F9FA",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 352,
-    "faces": 228,
+    "vertices": 1036,
+    "faces": 750,
     "dimensions_m": [
-      2.281,
-      5.36,
-      2.72
+      2.4,
+      5.7,
+      2.774
     ]
   }
 }

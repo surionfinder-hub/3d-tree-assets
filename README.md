@@ -1,7 +1,7 @@
-# 3D Assets Pack v6.0 (536 Total Assets)
+# 3D Assets Pack v6.1 (536 Total Assets)
 
 [![Live 3D Viewer](https://img.shields.io/badge/Live_3D_Viewer-GitHub_Pages-3fb950?style=for-the-badge)](https://surionfinder-hub.github.io/3d-tree-assets/)
-[![Version](https://img.shields.io/badge/Version-v6.0-orange?style=for-the-badge)](https://github.com/surionfinder-hub/3d-tree-assets/releases/tag/v6.0)
+[![Version](https://img.shields.io/badge/Version-v6.1-orange?style=for-the-badge)](https://github.com/surionfinder-hub/3d-tree-assets/releases/tag/v6.1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)
 [![Total Assets](https://img.shields.io/badge/3D_Assets-536_Models-purple?style=for-the-badge)](#folder-structure)
 
@@ -65,6 +65,9 @@ A massive, free, open-source **536-asset 3D game & simulation library** generate
 | [`buildings/airport_transport/`](./buildings/airport_transport) | **10** | Airport Transport |
 
 ## Previews
+### v6.1 Sculpted Vehicles (Distinct Shapes, Doors, Handles, Mirrors, Grilles & Alloy Wheels)
+![v6.1 Sculpted Vehicles Showcase](./vehicles_v61_showcase.png)
+
 ![v5.0 Buildings Pack Preview](./buildings_preview.png)
 ![v4.1 Connected Joints Check](./joints_fixed_check.png)
 ![v4.0 High-Quality Figures Close-Up](./figures_v4_closeup.png)

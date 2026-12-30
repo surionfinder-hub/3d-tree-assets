@@ -1,27 +1,28 @@
 {
   "id": "26_cars_26",
   "path": "vehicles/cars/26_cars_26",
-  "name": "City Car / SUV #26",
+  "name": "SUV #26",
   "group": "vehicles",
   "subgroup": "cars",
   "category": "Cars",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#FF6D00",
-      "#1C1F23",
-      "#8ECAE6"
+      "#D9480F",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 328,
-    "faces": 210,
+    "vertices": 1088,
+    "faces": 780,
     "dimensions_m": [
-      2.149,
-      4.373,
-      1.641
+      2.5,
+      5.235,
+      1.913
     ]
   }
 }

@@ -1,27 +1,28 @@
 {
   "id": "11_security_commando_11",
   "path": "vehicles/security_commando/11_security_commando_11",
-  "name": "Commando / BSF #11",
+  "name": "Commando SUV #11",
   "group": "vehicles",
   "subgroup": "security_commando",
   "category": "Security Commando",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#FF6D00",
-      "#1C1F23",
-      "#8ECAE6"
+      "#23282D",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 336,
-    "faces": 216,
+    "vertices": 1112,
+    "faces": 798,
     "dimensions_m": [
-      2.281,
-      4.76,
-      1.67
+      2.5,
+      5.265,
+      1.953
     ]
   }
 }

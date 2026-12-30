@@ -1,15 +1,16 @@
 {
   "id": "15_military_vehicles_15",
   "path": "vehicles/military_vehicles/15_military_vehicles_15",
-  "name": "Tank / Missile Truck #15",
+  "name": "Guided Missile #15",
   "group": "vehicles",
   "subgroup": "military_vehicles",
   "category": "Military Vehicles",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#C0C0C0",
-      "#1C1F23",
-      "#8ECAE6"
+      "#4F5B42",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {

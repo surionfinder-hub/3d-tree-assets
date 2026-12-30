@@ -1,27 +1,28 @@
 {
   "id": "28_cars_28",
   "path": "vehicles/cars/28_cars_28",
-  "name": "City Car / SUV #28",
+  "name": "Pickup #28",
   "group": "vehicles",
   "subgroup": "cars",
   "category": "Cars",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#9B2226",
-      "#1C1F23",
-      "#8ECAE6"
+      "#7F1D1D",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 328,
-    "faces": 210,
+    "vertices": 992,
+    "faces": 722,
     "dimensions_m": [
-      2.171,
-      4.44,
-      1.641
+      2.44,
+      5.37,
+      1.754
     ]
   }
 }

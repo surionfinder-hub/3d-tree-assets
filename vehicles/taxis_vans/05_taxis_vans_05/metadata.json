@@ -1,27 +1,28 @@
 {
   "id": "05_taxis_vans_05",
   "path": "vehicles/taxis_vans/05_taxis_vans_05",
-  "name": "Taxi / Van / Bus #05",
+  "name": "Passenger Van #05",
   "group": "vehicles",
   "subgroup": "taxis_vans",
   "category": "Taxis Vans",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#E9C46A",
-      "#1C1F23",
-      "#8ECAE6"
+      "#F8F9FA",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 320,
-    "faces": 204,
+    "vertices": 1004,
+    "faces": 726,
     "dimensions_m": [
-      2.281,
-      4.76,
-      1.42
+      2.4,
+      5.0,
+      1.624
     ]
   }
 }

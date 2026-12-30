@@ -1,5 +1,5 @@
 {
-  "version": "6.0",
+  "version": "6.1",
   "counts": {
     "trees": 30,
     "terrains": 10,
@@ -10291,864 +10291,896 @@
     {
       "id": "01_cars_01",
       "path": "vehicles/cars/01_cars_01",
-      "name": "City Car / SUV #01",
+      "name": "Sedan #01",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#C81E2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.049,
-          4.364,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "02_cars_02",
       "path": "vehicles/cars/02_cars_02",
-      "name": "City Car / SUV #02",
+      "name": "SUV #02",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1E3A5F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.125,
-          4.503,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "03_cars_03",
       "path": "vehicles/cars/03_cars_03",
-      "name": "City Car / SUV #03",
+      "name": "Hatchback #03",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1B7F79",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.143,
-          4.227,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "04_cars_04",
       "path": "vehicles/cars/04_cars_04",
-      "name": "City Car / SUV #04",
+      "name": "Pickup #04",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E07A2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.055,
-          4.219,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
     {
       "id": "05_cars_05",
       "path": "vehicles/cars/05_cars_05",
-      "name": "City Car / SUV #05",
+      "name": "Sedan #05",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9A441",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.099,
-          4.333,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "06_cars_06",
       "path": "vehicles/cars/06_cars_06",
-      "name": "City Car / SUV #06",
+      "name": "SUV #06",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#3B607E",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.091,
-          4.158,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "07_cars_07",
       "path": "vehicles/cars/07_cars_07",
-      "name": "City Car / SUV #07",
+      "name": "Hatchback #07",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F1F3F5",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.134,
-          4.4,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "08_cars_08",
       "path": "vehicles/cars/08_cars_08",
-      "name": "City Car / SUV #08",
+      "name": "Pickup #08",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1F2428",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.159,
-          4.646,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
     {
       "id": "09_cars_09",
       "path": "vehicles/cars/09_cars_09",
-      "name": "City Car / SUV #09",
+      "name": "Sedan #09",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#5E4B6B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.083,
-          4.738,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "10_cars_10",
       "path": "vehicles/cars/10_cars_10",
-      "name": "City Car / SUV #10",
+      "name": "SUV #10",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#2D6A4F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.192,
-          4.206,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "11_cars_11",
       "path": "vehicles/cars/11_cars_11",
-      "name": "City Car / SUV #11",
+      "name": "Hatchback #11",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9480F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.193,
-          4.389,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "12_cars_12",
       "path": "vehicles/cars/12_cars_12",
-      "name": "City Car / SUV #12",
+      "name": "Pickup #12",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#0077B6",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.109,
-          4.829,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
     {
       "id": "13_cars_13",
       "path": "vehicles/cars/13_cars_13",
-      "name": "City Car / SUV #13",
+      "name": "Sedan #13",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#7F1D1D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.199,
-          4.166,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "14_cars_14",
       "path": "vehicles/cars/14_cars_14",
-      "name": "City Car / SUV #14",
+      "name": "SUV #14",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.039,
-          4.277,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "15_cars_15",
       "path": "vehicles/cars/15_cars_15",
-      "name": "City Car / SUV #15",
+      "name": "Hatchback #15",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#9EA4AA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.072,
-          4.657,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "16_cars_16",
       "path": "vehicles/cars/16_cars_16",
-      "name": "City Car / SUV #16",
+      "name": "Pickup #16",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#C81E2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.048,
-          4.236,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
     {
       "id": "17_cars_17",
       "path": "vehicles/cars/17_cars_17",
-      "name": "City Car / SUV #17",
+      "name": "Sedan #17",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1E3A5F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.191,
-          4.47,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "18_cars_18",
       "path": "vehicles/cars/18_cars_18",
-      "name": "City Car / SUV #18",
+      "name": "SUV #18",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1B7F79",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.087,
-          4.585,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "19_cars_19",
       "path": "vehicles/cars/19_cars_19",
-      "name": "City Car / SUV #19",
+      "name": "Hatchback #19",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E07A2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.175,
-          4.316,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "20_cars_20",
       "path": "vehicles/cars/20_cars_20",
-      "name": "City Car / SUV #20",
+      "name": "Pickup #20",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9A441",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.04,
-          4.159,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
     {
       "id": "21_cars_21",
       "path": "vehicles/cars/21_cars_21",
-      "name": "City Car / SUV #21",
+      "name": "Sedan #21",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#3B607E",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.19,
-          4.388,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "22_cars_22",
       "path": "vehicles/cars/22_cars_22",
-      "name": "City Car / SUV #22",
+      "name": "SUV #22",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F1F3F5",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.2,
-          4.336,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "23_cars_23",
       "path": "vehicles/cars/23_cars_23",
-      "name": "City Car / SUV #23",
+      "name": "Hatchback #23",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1F2428",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.078,
-          4.406,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "24_cars_24",
       "path": "vehicles/cars/24_cars_24",
-      "name": "City Car / SUV #24",
+      "name": "Pickup #24",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#5E4B6B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.175,
-          4.405,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
     {
       "id": "25_cars_25",
       "path": "vehicles/cars/25_cars_25",
-      "name": "City Car / SUV #25",
+      "name": "Sedan #25",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#2D6A4F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.135,
-          4.245,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "26_cars_26",
       "path": "vehicles/cars/26_cars_26",
-      "name": "City Car / SUV #26",
+      "name": "SUV #26",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9480F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.149,
-          4.373,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "27_cars_27",
       "path": "vehicles/cars/27_cars_27",
-      "name": "City Car / SUV #27",
+      "name": "Hatchback #27",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#0077B6",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.097,
-          4.53,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "28_cars_28",
       "path": "vehicles/cars/28_cars_28",
-      "name": "City Car / SUV #28",
+      "name": "Pickup #28",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#7F1D1D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.171,
-          4.44,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
     {
       "id": "29_cars_29",
       "path": "vehicles/cars/29_cars_29",
-      "name": "City Car / SUV #29",
+      "name": "Sedan #29",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1032,
+        "faces": 752,
         "dimensions_m": [
-          2.078,
-          4.508,
-          1.641
+          2.3,
+          4.9,
+          1.475
         ]
       }
     },
     {
       "id": "30_cars_30",
       "path": "vehicles/cars/30_cars_30",
-      "name": "City Car / SUV #30",
+      "name": "SUV #30",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#9EA4AA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1088,
+        "faces": 780,
         "dimensions_m": [
-          2.07,
-          4.163,
-          1.641
+          2.5,
+          5.235,
+          1.913
         ]
       }
     },
     {
       "id": "31_cars_31",
       "path": "vehicles/cars/31_cars_31",
-      "name": "City Car / SUV #31",
+      "name": "Hatchback #31",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#C81E2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1074,
+        "faces": 793,
         "dimensions_m": [
-          2.083,
-          4.151,
-          1.641
+          2.22,
+          4.31,
+          1.525
         ]
       }
     },
     {
       "id": "32_cars_32",
       "path": "vehicles/cars/32_cars_32",
-      "name": "City Car / SUV #32",
+      "name": "Pickup #32",
       "group": "vehicles",
       "subgroup": "cars",
       "category": "Cars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1E3A5F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 992,
+        "faces": 722,
         "dimensions_m": [
-          2.182,
-          4.526,
-          1.641
+          2.44,
+          5.37,
+          1.754
         ]
       }
     },
@@ -11159,23 +11191,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FFD700",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFD000",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11186,23 +11219,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#111111",
-          "#1C1F23",
-          "#8ECAE6"
+          "#121316",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11213,23 +11247,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#DC143C",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D90429",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11240,23 +11275,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#0077FF",
-          "#1C1F23",
-          "#8ECAE6"
+          "#0066FF",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11267,23 +11303,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E5E4E2",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E5E7EB",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11294,23 +11331,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
           "#FF4500",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11321,23 +11359,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6F42C1",
-          "#1C1F23",
-          "#8ECAE6"
+          "#6D28D9",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11348,23 +11387,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00C9A7",
-          "#1C1F23",
-          "#8ECAE6"
+          "#00B894",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11375,23 +11415,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FFD700",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFD000",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11402,23 +11443,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#111111",
-          "#1C1F23",
-          "#8ECAE6"
+          "#121316",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11429,23 +11471,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#DC143C",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D90429",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11456,23 +11499,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#0077FF",
-          "#1C1F23",
-          "#8ECAE6"
+          "#0066FF",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11483,23 +11527,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E5E4E2",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E5E7EB",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11510,23 +11555,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
           "#FF4500",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11537,23 +11583,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6F42C1",
-          "#1C1F23",
-          "#8ECAE6"
+          "#6D28D9",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11564,23 +11611,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00C9A7",
-          "#1C1F23",
-          "#8ECAE6"
+          "#00B894",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11591,23 +11639,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FFD700",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFD000",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11618,23 +11667,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#111111",
-          "#1C1F23",
-          "#8ECAE6"
+          "#121316",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11645,23 +11695,24 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#DC143C",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D90429",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
@@ -11672,2638 +11723,2736 @@
       "group": "vehicles",
       "subgroup": "supercars",
       "category": "Supercars",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#0077FF",
-          "#1C1F23",
-          "#8ECAE6"
+          "#0066FF",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1014,
+        "faces": 733,
         "dimensions_m": [
-          2.202,
-          4.59,
-          1.337
+          2.46,
+          5.08,
+          1.315
         ]
       }
     },
     {
       "id": "01_motorcycles_cycles_01",
       "path": "vehicles/motorcycles_cycles/01_motorcycles_cycles_01",
-      "name": "Bike / Cycle #01",
+      "name": "Sport Bike #01",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#C81E2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "02_motorcycles_cycles_02",
       "path": "vehicles/motorcycles_cycles/02_motorcycles_cycles_02",
-      "name": "Bike / Cycle #02",
+      "name": "Cruiser Bike #02",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1E3A5F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "03_motorcycles_cycles_03",
       "path": "vehicles/motorcycles_cycles/03_motorcycles_cycles_03",
-      "name": "Bike / Cycle #03",
+      "name": "Bicycle #03",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1B7F79",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.92,
-          0.948
+          2.02,
+          0.971
         ]
       }
     },
     {
       "id": "04_motorcycles_cycles_04",
       "path": "vehicles/motorcycles_cycles/04_motorcycles_cycles_04",
-      "name": "Bike / Cycle #04",
+      "name": "Sport Bike #04",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E07A2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "05_motorcycles_cycles_05",
       "path": "vehicles/motorcycles_cycles/05_motorcycles_cycles_05",
-      "name": "Bike / Cycle #05",
+      "name": "Cruiser Bike #05",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9A441",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "06_motorcycles_cycles_06",
       "path": "vehicles/motorcycles_cycles/06_motorcycles_cycles_06",
-      "name": "Bike / Cycle #06",
+      "name": "Bicycle #06",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#3B607E",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.92,
-          0.948
+          2.02,
+          0.971
         ]
       }
     },
     {
       "id": "07_motorcycles_cycles_07",
       "path": "vehicles/motorcycles_cycles/07_motorcycles_cycles_07",
-      "name": "Bike / Cycle #07",
+      "name": "Sport Bike #07",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F1F3F5",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "08_motorcycles_cycles_08",
       "path": "vehicles/motorcycles_cycles/08_motorcycles_cycles_08",
-      "name": "Bike / Cycle #08",
+      "name": "Cruiser Bike #08",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1F2428",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "09_motorcycles_cycles_09",
       "path": "vehicles/motorcycles_cycles/09_motorcycles_cycles_09",
-      "name": "Bike / Cycle #09",
+      "name": "Bicycle #09",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#5E4B6B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.92,
-          0.948
+          2.02,
+          0.971
         ]
       }
     },
     {
       "id": "10_motorcycles_cycles_10",
       "path": "vehicles/motorcycles_cycles/10_motorcycles_cycles_10",
-      "name": "Bike / Cycle #10",
+      "name": "Sport Bike #10",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#2D6A4F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "11_motorcycles_cycles_11",
       "path": "vehicles/motorcycles_cycles/11_motorcycles_cycles_11",
-      "name": "Bike / Cycle #11",
+      "name": "Cruiser Bike #11",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9480F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "12_motorcycles_cycles_12",
       "path": "vehicles/motorcycles_cycles/12_motorcycles_cycles_12",
-      "name": "Bike / Cycle #12",
+      "name": "Bicycle #12",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#0077B6",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.92,
-          0.948
+          2.02,
+          0.971
         ]
       }
     },
     {
       "id": "13_motorcycles_cycles_13",
       "path": "vehicles/motorcycles_cycles/13_motorcycles_cycles_13",
-      "name": "Bike / Cycle #13",
+      "name": "Sport Bike #13",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#7F1D1D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "14_motorcycles_cycles_14",
       "path": "vehicles/motorcycles_cycles/14_motorcycles_cycles_14",
-      "name": "Bike / Cycle #14",
+      "name": "Cruiser Bike #14",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "15_motorcycles_cycles_15",
       "path": "vehicles/motorcycles_cycles/15_motorcycles_cycles_15",
-      "name": "Bike / Cycle #15",
+      "name": "Bicycle #15",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#9EA4AA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.92,
-          0.948
+          2.02,
+          0.971
         ]
       }
     },
     {
       "id": "16_motorcycles_cycles_16",
       "path": "vehicles/motorcycles_cycles/16_motorcycles_cycles_16",
-      "name": "Bike / Cycle #16",
+      "name": "Sport Bike #16",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#C81E2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "17_motorcycles_cycles_17",
       "path": "vehicles/motorcycles_cycles/17_motorcycles_cycles_17",
-      "name": "Bike / Cycle #17",
+      "name": "Cruiser Bike #17",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1E3A5F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.88,
-          0.929
+          1.98,
+          0.951
         ]
       }
     },
     {
       "id": "18_motorcycles_cycles_18",
       "path": "vehicles/motorcycles_cycles/18_motorcycles_cycles_18",
-      "name": "Bike / Cycle #18",
+      "name": "Bicycle #18",
       "group": "vehicles",
       "subgroup": "motorcycles_cycles",
       "category": "Motorcycles Cycles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1B7F79",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 152,
-        "faces": 96,
+        "vertices": 316,
+        "faces": 202,
         "dimensions_m": [
           0.68,
-          1.92,
-          0.948
+          2.02,
+          0.971
         ]
       }
     },
     {
       "id": "01_taxis_vans_01",
       "path": "vehicles/taxis_vans/01_taxis_vans_01",
-      "name": "Taxi / Van / Bus #01",
+      "name": "City Taxi #01",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFC107",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1012,
+        "faces": 732,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.69
+          2.4,
+          5.0,
+          1.894
         ]
       }
     },
     {
       "id": "02_taxis_vans_02",
       "path": "vehicles/taxis_vans/02_taxis_vans_02",
-      "name": "Taxi / Van / Bus #02",
+      "name": "Passenger Van #02",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.42
+          2.4,
+          5.0,
+          1.624
         ]
       }
     },
     {
       "id": "03_taxis_vans_03",
       "path": "vehicles/taxis_vans/03_taxis_vans_03",
-      "name": "Taxi / Van / Bus #03",
+      "name": "City Bus #03",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E65100",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.732,
-          7.76,
-          2.568
+          2.86,
+          8.1,
+          2.623
         ]
       }
     },
     {
       "id": "04_taxis_vans_04",
       "path": "vehicles/taxis_vans/04_taxis_vans_04",
-      "name": "Taxi / Van / Bus #04",
+      "name": "City Taxi #04",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFC107",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1012,
+        "faces": 732,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.69
+          2.4,
+          5.0,
+          1.894
         ]
       }
     },
     {
       "id": "05_taxis_vans_05",
       "path": "vehicles/taxis_vans/05_taxis_vans_05",
-      "name": "Taxi / Van / Bus #05",
+      "name": "Passenger Van #05",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.42
+          2.4,
+          5.0,
+          1.624
         ]
       }
     },
     {
       "id": "06_taxis_vans_06",
       "path": "vehicles/taxis_vans/06_taxis_vans_06",
-      "name": "Taxi / Van / Bus #06",
+      "name": "City Bus #06",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E65100",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.732,
-          7.76,
-          2.568
+          2.86,
+          8.1,
+          2.623
         ]
       }
     },
     {
       "id": "07_taxis_vans_07",
       "path": "vehicles/taxis_vans/07_taxis_vans_07",
-      "name": "Taxi / Van / Bus #07",
+      "name": "City Taxi #07",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFC107",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1012,
+        "faces": 732,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.69
+          2.4,
+          5.0,
+          1.894
         ]
       }
     },
     {
       "id": "08_taxis_vans_08",
       "path": "vehicles/taxis_vans/08_taxis_vans_08",
-      "name": "Taxi / Van / Bus #08",
+      "name": "Passenger Van #08",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.42
+          2.4,
+          5.0,
+          1.624
         ]
       }
     },
     {
       "id": "09_taxis_vans_09",
       "path": "vehicles/taxis_vans/09_taxis_vans_09",
-      "name": "Taxi / Van / Bus #09",
+      "name": "City Bus #09",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E65100",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.732,
-          7.76,
-          2.568
+          2.86,
+          8.1,
+          2.623
         ]
       }
     },
     {
       "id": "10_taxis_vans_10",
       "path": "vehicles/taxis_vans/10_taxis_vans_10",
-      "name": "Taxi / Van / Bus #10",
+      "name": "City Taxi #10",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFC107",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1012,
+        "faces": 732,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.69
+          2.4,
+          5.0,
+          1.894
         ]
       }
     },
     {
       "id": "11_taxis_vans_11",
       "path": "vehicles/taxis_vans/11_taxis_vans_11",
-      "name": "Taxi / Van / Bus #11",
+      "name": "Passenger Van #11",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.42
+          2.4,
+          5.0,
+          1.624
         ]
       }
     },
     {
       "id": "12_taxis_vans_12",
       "path": "vehicles/taxis_vans/12_taxis_vans_12",
-      "name": "Taxi / Van / Bus #12",
+      "name": "City Bus #12",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E65100",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.732,
-          7.76,
-          2.568
+          2.86,
+          8.1,
+          2.623
         ]
       }
     },
     {
       "id": "13_taxis_vans_13",
       "path": "vehicles/taxis_vans/13_taxis_vans_13",
-      "name": "Taxi / Van / Bus #13",
+      "name": "City Taxi #13",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFC107",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1012,
+        "faces": 732,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.69
+          2.4,
+          5.0,
+          1.894
         ]
       }
     },
     {
       "id": "14_taxis_vans_14",
       "path": "vehicles/taxis_vans/14_taxis_vans_14",
-      "name": "Taxi / Van / Bus #14",
+      "name": "Passenger Van #14",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.42
+          2.4,
+          5.0,
+          1.624
         ]
       }
     },
     {
       "id": "15_taxis_vans_15",
       "path": "vehicles/taxis_vans/15_taxis_vans_15",
-      "name": "Taxi / Van / Bus #15",
+      "name": "City Bus #15",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E65100",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 320,
-        "faces": 204,
+        "vertices": 1004,
+        "faces": 726,
         "dimensions_m": [
-          2.732,
-          7.76,
-          2.568
+          2.86,
+          8.1,
+          2.623
         ]
       }
     },
     {
       "id": "16_taxis_vans_16",
       "path": "vehicles/taxis_vans/16_taxis_vans_16",
-      "name": "Taxi / Van / Bus #16",
+      "name": "City Taxi #16",
       "group": "vehicles",
       "subgroup": "taxis_vans",
       "category": "Taxis Vans",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#FFC107",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 328,
-        "faces": 210,
+        "vertices": 1012,
+        "faces": 732,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.69
+          2.4,
+          5.0,
+          1.894
         ]
       }
     },
     {
       "id": "01_emergency_01",
       "path": "vehicles/emergency/01_emergency_01",
-      "name": "Emergency Vehicle #01",
+      "name": "Ambulance #01",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1036,
+        "faces": 750,
         "dimensions_m": [
-          2.281,
-          5.36,
-          2.72
+          2.4,
+          5.7,
+          2.774
         ]
       }
     },
     {
       "id": "02_emergency_02",
       "path": "vehicles/emergency/02_emergency_02",
-      "name": "Emergency Vehicle #02",
+      "name": "Fire Brigade #02",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D62828",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 222,
+        "vertices": 1028,
+        "faces": 744,
         "dimensions_m": [
-          2.732,
-          6.56,
-          2.538
+          2.86,
+          6.9,
+          2.603
         ]
       }
     },
     {
       "id": "03_emergency_03",
       "path": "vehicles/emergency/03_emergency_03",
-      "name": "Emergency Vehicle #03",
+      "name": "Police Car #03",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1D3557",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1020,
+        "faces": 738,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.4,
+          5.0,
+          1.874
         ]
       }
     },
     {
       "id": "04_emergency_04",
       "path": "vehicles/emergency/04_emergency_04",
-      "name": "Emergency Vehicle #04",
+      "name": "Ambulance #04",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1036,
+        "faces": 750,
         "dimensions_m": [
-          2.281,
-          5.36,
-          2.72
+          2.4,
+          5.7,
+          2.774
         ]
       }
     },
     {
       "id": "05_emergency_05",
       "path": "vehicles/emergency/05_emergency_05",
-      "name": "Emergency Vehicle #05",
+      "name": "Fire Brigade #05",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D62828",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 222,
+        "vertices": 1028,
+        "faces": 744,
         "dimensions_m": [
-          2.732,
-          6.56,
-          2.538
+          2.86,
+          6.9,
+          2.603
         ]
       }
     },
     {
       "id": "06_emergency_06",
       "path": "vehicles/emergency/06_emergency_06",
-      "name": "Emergency Vehicle #06",
+      "name": "Police Car #06",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1D3557",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1020,
+        "faces": 738,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.4,
+          5.0,
+          1.874
         ]
       }
     },
     {
       "id": "07_emergency_07",
       "path": "vehicles/emergency/07_emergency_07",
-      "name": "Emergency Vehicle #07",
+      "name": "Ambulance #07",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
           "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1036,
+        "faces": 750,
         "dimensions_m": [
-          2.281,
-          5.36,
-          2.72
+          2.4,
+          5.7,
+          2.774
         ]
       }
     },
     {
       "id": "08_emergency_08",
       "path": "vehicles/emergency/08_emergency_08",
-      "name": "Emergency Vehicle #08",
+      "name": "Fire Brigade #08",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D62828",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 222,
+        "vertices": 1028,
+        "faces": 744,
         "dimensions_m": [
-          2.732,
-          6.56,
-          2.538
+          2.86,
+          6.9,
+          2.603
         ]
       }
     },
     {
       "id": "09_emergency_09",
       "path": "vehicles/emergency/09_emergency_09",
-      "name": "Emergency Vehicle #09",
+      "name": "Police Car #09",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1D3557",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1020,
+        "faces": 738,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.4,
+          5.0,
+          1.874
         ]
       }
     },
     {
       "id": "10_emergency_10",
       "path": "vehicles/emergency/10_emergency_10",
-      "name": "Emergency Vehicle #10",
+      "name": "Ambulance #10",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1036,
+        "faces": 750,
         "dimensions_m": [
-          2.281,
-          5.36,
-          2.72
+          2.4,
+          5.7,
+          2.774
         ]
       }
     },
     {
       "id": "11_emergency_11",
       "path": "vehicles/emergency/11_emergency_11",
-      "name": "Emergency Vehicle #11",
+      "name": "Fire Brigade #11",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D62828",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 222,
+        "vertices": 1028,
+        "faces": 744,
         "dimensions_m": [
-          2.732,
-          6.56,
-          2.538
+          2.86,
+          6.9,
+          2.603
         ]
       }
     },
     {
       "id": "12_emergency_12",
       "path": "vehicles/emergency/12_emergency_12",
-      "name": "Emergency Vehicle #12",
+      "name": "Police Car #12",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1D3557",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1020,
+        "faces": 738,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.4,
+          5.0,
+          1.874
         ]
       }
     },
     {
       "id": "13_emergency_13",
       "path": "vehicles/emergency/13_emergency_13",
-      "name": "Emergency Vehicle #13",
+      "name": "Ambulance #13",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1036,
+        "faces": 750,
         "dimensions_m": [
-          2.281,
-          5.36,
-          2.72
+          2.4,
+          5.7,
+          2.774
         ]
       }
     },
     {
       "id": "14_emergency_14",
       "path": "vehicles/emergency/14_emergency_14",
-      "name": "Emergency Vehicle #14",
+      "name": "Fire Brigade #14",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D62828",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 222,
+        "vertices": 1028,
+        "faces": 744,
         "dimensions_m": [
-          2.732,
-          6.56,
-          2.538
+          2.86,
+          6.9,
+          2.603
         ]
       }
     },
     {
       "id": "15_emergency_15",
       "path": "vehicles/emergency/15_emergency_15",
-      "name": "Emergency Vehicle #15",
+      "name": "Police Car #15",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1D3557",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1020,
+        "faces": 738,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.4,
+          5.0,
+          1.874
         ]
       }
     },
     {
       "id": "16_emergency_16",
       "path": "vehicles/emergency/16_emergency_16",
-      "name": "Emergency Vehicle #16",
+      "name": "Ambulance #16",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1036,
+        "faces": 750,
         "dimensions_m": [
-          2.281,
-          5.36,
-          2.72
+          2.4,
+          5.7,
+          2.774
         ]
       }
     },
     {
       "id": "17_emergency_17",
       "path": "vehicles/emergency/17_emergency_17",
-      "name": "Emergency Vehicle #17",
+      "name": "Fire Brigade #17",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D62828",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 222,
+        "vertices": 1028,
+        "faces": 744,
         "dimensions_m": [
-          2.732,
-          6.56,
-          2.538
+          2.86,
+          6.9,
+          2.603
         ]
       }
     },
     {
       "id": "18_emergency_18",
       "path": "vehicles/emergency/18_emergency_18",
-      "name": "Emergency Vehicle #18",
+      "name": "Police Car #18",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1D3557",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1020,
+        "faces": 738,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.4,
+          5.0,
+          1.874
         ]
       }
     },
     {
       "id": "19_emergency_19",
       "path": "vehicles/emergency/19_emergency_19",
-      "name": "Emergency Vehicle #19",
+      "name": "Ambulance #19",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F8F9FA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 352,
-        "faces": 228,
+        "vertices": 1036,
+        "faces": 750,
         "dimensions_m": [
-          2.281,
-          5.36,
-          2.72
+          2.4,
+          5.7,
+          2.774
         ]
       }
     },
     {
       "id": "20_emergency_20",
       "path": "vehicles/emergency/20_emergency_20",
-      "name": "Emergency Vehicle #20",
+      "name": "Fire Brigade #20",
       "group": "vehicles",
       "subgroup": "emergency",
       "category": "Emergency",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D62828",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 222,
+        "vertices": 1028,
+        "faces": 744,
         "dimensions_m": [
-          2.732,
-          6.56,
-          2.538
+          2.86,
+          6.9,
+          2.603
         ]
       }
     },
     {
       "id": "01_security_commando_01",
       "path": "vehicles/security_commando/01_security_commando_01",
-      "name": "Commando / BSF #01",
+      "name": "Commando SUV #01",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "02_security_commando_02",
       "path": "vehicles/security_commando/02_security_commando_02",
-      "name": "Commando / BSF #02",
+      "name": "BSF Patrol SUV #02",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "03_security_commando_03",
       "path": "vehicles/security_commando/03_security_commando_03",
-      "name": "Commando / BSF #03",
+      "name": "Commando SUV #03",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "04_security_commando_04",
       "path": "vehicles/security_commando/04_security_commando_04",
-      "name": "Commando / BSF #04",
+      "name": "BSF Patrol SUV #04",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "05_security_commando_05",
       "path": "vehicles/security_commando/05_security_commando_05",
-      "name": "Commando / BSF #05",
+      "name": "Commando SUV #05",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "06_security_commando_06",
       "path": "vehicles/security_commando/06_security_commando_06",
-      "name": "Commando / BSF #06",
+      "name": "BSF Patrol SUV #06",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "07_security_commando_07",
       "path": "vehicles/security_commando/07_security_commando_07",
-      "name": "Commando / BSF #07",
+      "name": "Commando SUV #07",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "08_security_commando_08",
       "path": "vehicles/security_commando/08_security_commando_08",
-      "name": "Commando / BSF #08",
+      "name": "BSF Patrol SUV #08",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "09_security_commando_09",
       "path": "vehicles/security_commando/09_security_commando_09",
-      "name": "Commando / BSF #09",
+      "name": "Commando SUV #09",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "10_security_commando_10",
       "path": "vehicles/security_commando/10_security_commando_10",
-      "name": "Commando / BSF #10",
+      "name": "BSF Patrol SUV #10",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "11_security_commando_11",
       "path": "vehicles/security_commando/11_security_commando_11",
-      "name": "Commando / BSF #11",
+      "name": "Commando SUV #11",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "12_security_commando_12",
       "path": "vehicles/security_commando/12_security_commando_12",
-      "name": "Commando / BSF #12",
+      "name": "BSF Patrol SUV #12",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "13_security_commando_13",
       "path": "vehicles/security_commando/13_security_commando_13",
-      "name": "Commando / BSF #13",
+      "name": "Commando SUV #13",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "14_security_commando_14",
       "path": "vehicles/security_commando/14_security_commando_14",
-      "name": "Commando / BSF #14",
+      "name": "BSF Patrol SUV #14",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "15_security_commando_15",
       "path": "vehicles/security_commando/15_security_commando_15",
-      "name": "Commando / BSF #15",
+      "name": "Commando SUV #15",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#23282D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "16_security_commando_16",
       "path": "vehicles/security_commando/16_security_commando_16",
-      "name": "Commando / BSF #16",
+      "name": "BSF Patrol SUV #16",
       "group": "vehicles",
       "subgroup": "security_commando",
       "category": "Security Commando",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 336,
-        "faces": 216,
+        "vertices": 1112,
+        "faces": 798,
         "dimensions_m": [
-          2.281,
-          4.76,
-          1.67
+          2.5,
+          5.265,
+          1.953
         ]
       }
     },
     {
       "id": "01_trucks_tractors_tow_01",
       "path": "vehicles/trucks_tractors_tow/01_trucks_tractors_tow_01",
-      "name": "Truck / Tractor / Tow #01",
+      "name": "Tow Truck #01",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#C81E2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "02_trucks_tractors_tow_02",
       "path": "vehicles/trucks_tractors_tow/02_trucks_tractors_tow_02",
-      "name": "Truck / Tractor / Tow #02",
+      "name": "Farm Tractor #02",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1E3A5F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "03_trucks_tractors_tow_03",
       "path": "vehicles/trucks_tractors_tow/03_trucks_tractors_tow_03",
-      "name": "Truck / Tractor / Tow #03",
+      "name": "Cargo Truck #03",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1B7F79",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "04_trucks_tractors_tow_04",
       "path": "vehicles/trucks_tractors_tow/04_trucks_tractors_tow_04",
-      "name": "Truck / Tractor / Tow #04",
+      "name": "Tow Truck #04",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E07A2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "05_trucks_tractors_tow_05",
       "path": "vehicles/trucks_tractors_tow/05_trucks_tractors_tow_05",
-      "name": "Truck / Tractor / Tow #05",
+      "name": "Farm Tractor #05",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9A441",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "06_trucks_tractors_tow_06",
       "path": "vehicles/trucks_tractors_tow/06_trucks_tractors_tow_06",
-      "name": "Truck / Tractor / Tow #06",
+      "name": "Cargo Truck #06",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#3B607E",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "07_trucks_tractors_tow_07",
       "path": "vehicles/trucks_tractors_tow/07_trucks_tractors_tow_07",
-      "name": "Truck / Tractor / Tow #07",
+      "name": "Tow Truck #07",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F1F3F5",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "08_trucks_tractors_tow_08",
       "path": "vehicles/trucks_tractors_tow/08_trucks_tractors_tow_08",
-      "name": "Truck / Tractor / Tow #08",
+      "name": "Farm Tractor #08",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1F2428",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "09_trucks_tractors_tow_09",
       "path": "vehicles/trucks_tractors_tow/09_trucks_tractors_tow_09",
-      "name": "Truck / Tractor / Tow #09",
+      "name": "Cargo Truck #09",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#5E4B6B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "10_trucks_tractors_tow_10",
       "path": "vehicles/trucks_tractors_tow/10_trucks_tractors_tow_10",
-      "name": "Truck / Tractor / Tow #10",
+      "name": "Tow Truck #10",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#2D6A4F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "11_trucks_tractors_tow_11",
       "path": "vehicles/trucks_tractors_tow/11_trucks_tractors_tow_11",
-      "name": "Truck / Tractor / Tow #11",
+      "name": "Farm Tractor #11",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9480F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "12_trucks_tractors_tow_12",
       "path": "vehicles/trucks_tractors_tow/12_trucks_tractors_tow_12",
-      "name": "Truck / Tractor / Tow #12",
+      "name": "Cargo Truck #12",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#0077B6",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "13_trucks_tractors_tow_13",
       "path": "vehicles/trucks_tractors_tow/13_trucks_tractors_tow_13",
-      "name": "Truck / Tractor / Tow #13",
+      "name": "Tow Truck #13",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#7F1D1D",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "14_trucks_tractors_tow_14",
       "path": "vehicles/trucks_tractors_tow/14_trucks_tractors_tow_14",
-      "name": "Truck / Tractor / Tow #14",
+      "name": "Farm Tractor #14",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4A5240",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "15_trucks_tractors_tow_15",
       "path": "vehicles/trucks_tractors_tow/15_trucks_tractors_tow_15",
-      "name": "Truck / Tractor / Tow #15",
+      "name": "Cargo Truck #15",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#9EA4AA",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "16_trucks_tractors_tow_16",
       "path": "vehicles/trucks_tractors_tow/16_trucks_tractors_tow_16",
-      "name": "Truck / Tractor / Tow #16",
+      "name": "Tow Truck #16",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#C81E2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "17_trucks_tractors_tow_17",
       "path": "vehicles/trucks_tractors_tow/17_trucks_tractors_tow_17",
-      "name": "Truck / Tractor / Tow #17",
+      "name": "Farm Tractor #17",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1E3A5F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "18_trucks_tractors_tow_18",
       "path": "vehicles/trucks_tractors_tow/18_trucks_tractors_tow_18",
-      "name": "Truck / Tractor / Tow #18",
+      "name": "Cargo Truck #18",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1B7F79",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "19_trucks_tractors_tow_19",
       "path": "vehicles/trucks_tractors_tow/19_trucks_tractors_tow_19",
-      "name": "Truck / Tractor / Tow #19",
+      "name": "Tow Truck #19",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#E07A2B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "20_trucks_tractors_tow_20",
       "path": "vehicles/trucks_tractors_tow/20_trucks_tractors_tow_20",
-      "name": "Truck / Tractor / Tow #20",
+      "name": "Farm Tractor #20",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9A441",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "21_trucks_tractors_tow_21",
       "path": "vehicles/trucks_tractors_tow/21_trucks_tractors_tow_21",
-      "name": "Truck / Tractor / Tow #21",
+      "name": "Cargo Truck #21",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#3B607E",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "22_trucks_tractors_tow_22",
       "path": "vehicles/trucks_tractors_tow/22_trucks_tractors_tow_22",
-      "name": "Truck / Tractor / Tow #22",
+      "name": "Tow Truck #22",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#F1F3F5",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "23_trucks_tractors_tow_23",
       "path": "vehicles/trucks_tractors_tow/23_trucks_tractors_tow_23",
-      "name": "Truck / Tractor / Tow #23",
+      "name": "Farm Tractor #23",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#1F2428",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "24_trucks_tractors_tow_24",
       "path": "vehicles/trucks_tractors_tow/24_trucks_tractors_tow_24",
-      "name": "Truck / Tractor / Tow #24",
+      "name": "Cargo Truck #24",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#5E4B6B",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 312,
-        "faces": 198,
+        "vertices": 664,
+        "faces": 442,
         "dimensions_m": [
-          2.772,
-          7.872,
-          3.387
+          2.797,
+          7.805,
+          3.447
         ]
       }
     },
     {
       "id": "25_trucks_tractors_tow_25",
       "path": "vehicles/trucks_tractors_tow/25_trucks_tractors_tow_25",
-      "name": "Truck / Tractor / Tow #25",
+      "name": "Tow Truck #25",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#2D6A4F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 344,
-        "faces": 220,
+        "vertices": 696,
+        "faces": 464,
         "dimensions_m": [
-          2.628,
-          6.296,
-          3.144
+          2.642,
+          6.26,
+          3.178
         ]
       }
     },
     {
       "id": "26_trucks_tractors_tow_26",
       "path": "vehicles/trucks_tractors_tow/26_trucks_tractors_tow_26",
-      "name": "Truck / Tractor / Tow #26",
+      "name": "Farm Tractor #26",
       "group": "vehicles",
       "subgroup": "trucks_tractors_tow",
       "category": "Trucks Tractors Tow",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#D9480F",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 272,
-        "faces": 168,
+        "vertices": 656,
+        "faces": 436,
         "dimensions_m": [
           2.52,
-          3.4,
-          2.389
+          3.42,
+          2.434
         ]
       }
     },
     {
       "id": "01_military_vehicles_01",
       "path": "vehicles/military_vehicles/01_military_vehicles_01",
-      "name": "Tank / Missile Truck #01",
+      "name": "Battle Tank #01",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14314,42 +14463,44 @@
     {
       "id": "02_military_vehicles_02",
       "path": "vehicles/military_vehicles/02_military_vehicles_02",
-      "name": "Tank / Missile Truck #02",
+      "name": "Missile Truck #02",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 480,
-        "faces": 290,
+        "vertices": 1040,
+        "faces": 674,
         "dimensions_m": [
-          2.84,
+          2.834,
           7.0,
-          4.013
+          4.018
         ]
       }
     },
     {
       "id": "03_military_vehicles_03",
       "path": "vehicles/military_vehicles/03_military_vehicles_03",
-      "name": "Tank / Missile Truck #03",
+      "name": "Guided Missile #03",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
@@ -14368,23 +14519,24 @@
     {
       "id": "04_military_vehicles_04",
       "path": "vehicles/military_vehicles/04_military_vehicles_04",
-      "name": "Tank / Missile Truck #04",
+      "name": "Battle Tank #04",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14395,42 +14547,44 @@
     {
       "id": "05_military_vehicles_05",
       "path": "vehicles/military_vehicles/05_military_vehicles_05",
-      "name": "Tank / Missile Truck #05",
+      "name": "Missile Truck #05",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 480,
-        "faces": 290,
+        "vertices": 1040,
+        "faces": 674,
         "dimensions_m": [
-          2.84,
+          2.834,
           7.0,
-          4.013
+          4.018
         ]
       }
     },
     {
       "id": "06_military_vehicles_06",
       "path": "vehicles/military_vehicles/06_military_vehicles_06",
-      "name": "Tank / Missile Truck #06",
+      "name": "Guided Missile #06",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
@@ -14449,23 +14603,24 @@
     {
       "id": "07_military_vehicles_07",
       "path": "vehicles/military_vehicles/07_military_vehicles_07",
-      "name": "Tank / Missile Truck #07",
+      "name": "Battle Tank #07",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14476,42 +14631,44 @@
     {
       "id": "08_military_vehicles_08",
       "path": "vehicles/military_vehicles/08_military_vehicles_08",
-      "name": "Tank / Missile Truck #08",
+      "name": "Missile Truck #08",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 480,
-        "faces": 290,
+        "vertices": 1040,
+        "faces": 674,
         "dimensions_m": [
-          2.84,
+          2.834,
           7.0,
-          4.013
+          4.018
         ]
       }
     },
     {
       "id": "09_military_vehicles_09",
       "path": "vehicles/military_vehicles/09_military_vehicles_09",
-      "name": "Tank / Missile Truck #09",
+      "name": "Guided Missile #09",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
@@ -14530,23 +14687,24 @@
     {
       "id": "10_military_vehicles_10",
       "path": "vehicles/military_vehicles/10_military_vehicles_10",
-      "name": "Tank / Missile Truck #10",
+      "name": "Battle Tank #10",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14557,42 +14715,44 @@
     {
       "id": "11_military_vehicles_11",
       "path": "vehicles/military_vehicles/11_military_vehicles_11",
-      "name": "Tank / Missile Truck #11",
+      "name": "Missile Truck #11",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 480,
-        "faces": 290,
+        "vertices": 1040,
+        "faces": 674,
         "dimensions_m": [
-          2.84,
+          2.834,
           7.0,
-          4.013
+          4.018
         ]
       }
     },
     {
       "id": "12_military_vehicles_12",
       "path": "vehicles/military_vehicles/12_military_vehicles_12",
-      "name": "Tank / Missile Truck #12",
+      "name": "Guided Missile #12",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
@@ -14611,23 +14771,24 @@
     {
       "id": "13_military_vehicles_13",
       "path": "vehicles/military_vehicles/13_military_vehicles_13",
-      "name": "Tank / Missile Truck #13",
+      "name": "Battle Tank #13",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14638,42 +14799,44 @@
     {
       "id": "14_military_vehicles_14",
       "path": "vehicles/military_vehicles/14_military_vehicles_14",
-      "name": "Tank / Missile Truck #14",
+      "name": "Missile Truck #14",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 480,
-        "faces": 290,
+        "vertices": 1040,
+        "faces": 674,
         "dimensions_m": [
-          2.84,
+          2.834,
           7.0,
-          4.013
+          4.018
         ]
       }
     },
     {
       "id": "15_military_vehicles_15",
       "path": "vehicles/military_vehicles/15_military_vehicles_15",
-      "name": "Tank / Missile Truck #15",
+      "name": "Guided Missile #15",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
@@ -14692,23 +14855,24 @@
     {
       "id": "16_military_vehicles_16",
       "path": "vehicles/military_vehicles/16_military_vehicles_16",
-      "name": "Tank / Missile Truck #16",
+      "name": "Battle Tank #16",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14719,42 +14883,44 @@
     {
       "id": "17_military_vehicles_17",
       "path": "vehicles/military_vehicles/17_military_vehicles_17",
-      "name": "Tank / Missile Truck #17",
+      "name": "Missile Truck #17",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 480,
-        "faces": 290,
+        "vertices": 1040,
+        "faces": 674,
         "dimensions_m": [
-          2.84,
+          2.834,
           7.0,
-          4.013
+          4.018
         ]
       }
     },
     {
       "id": "18_military_vehicles_18",
       "path": "vehicles/military_vehicles/18_military_vehicles_18",
-      "name": "Tank / Missile Truck #18",
+      "name": "Guided Missile #18",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
@@ -14773,23 +14939,24 @@
     {
       "id": "19_military_vehicles_19",
       "path": "vehicles/military_vehicles/19_military_vehicles_19",
-      "name": "Tank / Missile Truck #19",
+      "name": "Battle Tank #19",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14800,42 +14967,44 @@
     {
       "id": "20_military_vehicles_20",
       "path": "vehicles/military_vehicles/20_military_vehicles_20",
-      "name": "Tank / Missile Truck #20",
+      "name": "Missile Truck #20",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 480,
-        "faces": 290,
+        "vertices": 1040,
+        "faces": 674,
         "dimensions_m": [
-          2.84,
+          2.834,
           7.0,
-          4.013
+          4.018
         ]
       }
     },
     {
       "id": "21_military_vehicles_21",
       "path": "vehicles/military_vehicles/21_military_vehicles_21",
-      "name": "Tank / Missile Truck #21",
+      "name": "Guided Missile #21",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#4F5B42",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
@@ -14854,23 +15023,24 @@
     {
       "id": "22_military_vehicles_22",
       "path": "vehicles/military_vehicles/22_military_vehicles_22",
-      "name": "Tank / Missile Truck #22",
+      "name": "Battle Tank #22",
       "group": "vehicles",
       "subgroup": "military_vehicles",
       "category": "Military Vehicles",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#8B8064",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 64,
-        "faces": 44,
+        "vertices": 160,
+        "faces": 140,
         "dimensions_m": [
           3.92,
           7.25,
@@ -14881,50 +15051,52 @@
     {
       "id": "01_aircraft_helicopters_01",
       "path": "vehicles/aircraft_helicopters/01_aircraft_helicopters_01",
-      "name": "Jet / Heli / Plane #01",
+      "name": "Fighter Jet #01",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "02_aircraft_helicopters_02",
       "path": "vehicles/aircraft_helicopters/02_aircraft_helicopters_02",
-      "name": "Jet / Heli / Plane #02",
+      "name": "Helicopter #02",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -14935,77 +15107,80 @@
     {
       "id": "03_aircraft_helicopters_03",
       "path": "vehicles/aircraft_helicopters/03_aircraft_helicopters_03",
-      "name": "Jet / Heli / Plane #03",
+      "name": "Airliner #03",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "04_aircraft_helicopters_04",
       "path": "vehicles/aircraft_helicopters/04_aircraft_helicopters_04",
-      "name": "Jet / Heli / Plane #04",
+      "name": "Fighter Jet #04",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "05_aircraft_helicopters_05",
       "path": "vehicles/aircraft_helicopters/05_aircraft_helicopters_05",
-      "name": "Jet / Heli / Plane #05",
+      "name": "Helicopter #05",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15016,77 +15191,80 @@
     {
       "id": "06_aircraft_helicopters_06",
       "path": "vehicles/aircraft_helicopters/06_aircraft_helicopters_06",
-      "name": "Jet / Heli / Plane #06",
+      "name": "Airliner #06",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "07_aircraft_helicopters_07",
       "path": "vehicles/aircraft_helicopters/07_aircraft_helicopters_07",
-      "name": "Jet / Heli / Plane #07",
+      "name": "Fighter Jet #07",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "08_aircraft_helicopters_08",
       "path": "vehicles/aircraft_helicopters/08_aircraft_helicopters_08",
-      "name": "Jet / Heli / Plane #08",
+      "name": "Helicopter #08",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15097,77 +15275,80 @@
     {
       "id": "09_aircraft_helicopters_09",
       "path": "vehicles/aircraft_helicopters/09_aircraft_helicopters_09",
-      "name": "Jet / Heli / Plane #09",
+      "name": "Airliner #09",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "10_aircraft_helicopters_10",
       "path": "vehicles/aircraft_helicopters/10_aircraft_helicopters_10",
-      "name": "Jet / Heli / Plane #10",
+      "name": "Fighter Jet #10",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "11_aircraft_helicopters_11",
       "path": "vehicles/aircraft_helicopters/11_aircraft_helicopters_11",
-      "name": "Jet / Heli / Plane #11",
+      "name": "Helicopter #11",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15178,77 +15359,80 @@
     {
       "id": "12_aircraft_helicopters_12",
       "path": "vehicles/aircraft_helicopters/12_aircraft_helicopters_12",
-      "name": "Jet / Heli / Plane #12",
+      "name": "Airliner #12",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "13_aircraft_helicopters_13",
       "path": "vehicles/aircraft_helicopters/13_aircraft_helicopters_13",
-      "name": "Jet / Heli / Plane #13",
+      "name": "Fighter Jet #13",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "14_aircraft_helicopters_14",
       "path": "vehicles/aircraft_helicopters/14_aircraft_helicopters_14",
-      "name": "Jet / Heli / Plane #14",
+      "name": "Helicopter #14",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15259,77 +15443,80 @@
     {
       "id": "15_aircraft_helicopters_15",
       "path": "vehicles/aircraft_helicopters/15_aircraft_helicopters_15",
-      "name": "Jet / Heli / Plane #15",
+      "name": "Airliner #15",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "16_aircraft_helicopters_16",
       "path": "vehicles/aircraft_helicopters/16_aircraft_helicopters_16",
-      "name": "Jet / Heli / Plane #16",
+      "name": "Fighter Jet #16",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E63946",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "17_aircraft_helicopters_17",
       "path": "vehicles/aircraft_helicopters/17_aircraft_helicopters_17",
-      "name": "Jet / Heli / Plane #17",
+      "name": "Helicopter #17",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#1D3557",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15340,77 +15527,80 @@
     {
       "id": "18_aircraft_helicopters_18",
       "path": "vehicles/aircraft_helicopters/18_aircraft_helicopters_18",
-      "name": "Jet / Heli / Plane #18",
+      "name": "Airliner #18",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#2A9D8F",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "19_aircraft_helicopters_19",
       "path": "vehicles/aircraft_helicopters/19_aircraft_helicopters_19",
-      "name": "Jet / Heli / Plane #19",
+      "name": "Fighter Jet #19",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F4A261",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "20_aircraft_helicopters_20",
       "path": "vehicles/aircraft_helicopters/20_aircraft_helicopters_20",
-      "name": "Jet / Heli / Plane #20",
+      "name": "Helicopter #20",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#E9C46A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15421,77 +15611,80 @@
     {
       "id": "21_aircraft_helicopters_21",
       "path": "vehicles/aircraft_helicopters/21_aircraft_helicopters_21",
-      "name": "Jet / Heli / Plane #21",
+      "name": "Airliner #21",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#457B9D",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "22_aircraft_helicopters_22",
       "path": "vehicles/aircraft_helicopters/22_aircraft_helicopters_22",
-      "name": "Jet / Heli / Plane #22",
+      "name": "Fighter Jet #22",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#F8F9FA",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "23_aircraft_helicopters_23",
       "path": "vehicles/aircraft_helicopters/23_aircraft_helicopters_23",
-      "name": "Jet / Heli / Plane #23",
+      "name": "Helicopter #23",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#212529",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15502,77 +15695,80 @@
     {
       "id": "24_aircraft_helicopters_24",
       "path": "vehicles/aircraft_helicopters/24_aircraft_helicopters_24",
-      "name": "Jet / Heli / Plane #24",
+      "name": "Airliner #24",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#6D597A",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "25_aircraft_helicopters_25",
       "path": "vehicles/aircraft_helicopters/25_aircraft_helicopters_25",
-      "name": "Jet / Heli / Plane #25",
+      "name": "Fighter Jet #25",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#38B000",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "26_aircraft_helicopters_26",
       "path": "vehicles/aircraft_helicopters/26_aircraft_helicopters_26",
-      "name": "Jet / Heli / Plane #26",
+      "name": "Helicopter #26",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#FF6D00",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15583,77 +15779,80 @@
     {
       "id": "27_aircraft_helicopters_27",
       "path": "vehicles/aircraft_helicopters/27_aircraft_helicopters_27",
-      "name": "Jet / Heli / Plane #27",
+      "name": "Airliner #27",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#00B4D8",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     },
     {
       "id": "28_aircraft_helicopters_28",
       "path": "vehicles/aircraft_helicopters/28_aircraft_helicopters_28",
-      "name": "Jet / Heli / Plane #28",
+      "name": "Fighter Jet #28",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#9B2226",
-          "#1C1F23",
-          "#8ECAE6"
+          "#ECEFF1",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 84,
-        "faces": 54,
+        "vertices": 296,
+        "faces": 264,
         "dimensions_m": [
           7.6,
           9.025,
-          2.272
+          2.261
         ]
       }
     },
     {
       "id": "29_aircraft_helicopters_29",
       "path": "vehicles/aircraft_helicopters/29_aircraft_helicopters_29",
-      "name": "Jet / Heli / Plane #29",
+      "name": "Helicopter #29",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#588157",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 172,
-        "faces": 118,
+        "vertices": 284,
+        "faces": 226,
         "dimensions_m": [
           8.2,
           10.8,
@@ -15664,27 +15863,28 @@
     {
       "id": "30_aircraft_helicopters_30",
       "path": "vehicles/aircraft_helicopters/30_aircraft_helicopters_30",
-      "name": "Jet / Heli / Plane #30",
+      "name": "Airliner #30",
       "group": "vehicles",
       "subgroup": "aircraft_helicopters",
       "category": "Aircraft Helicopters",
+      "quality": "v6.1-sculpted-bevel",
       "palette": {
         "primary": [
-          "#C0C0C0",
-          "#1C1F23",
-          "#8ECAE6"
+          "#455A64",
+          "#1A1D21",
+          "#7CC6E8"
         ]
       },
       "files": {
         "glb": "asset.glb"
       },
       "stats": {
-        "vertices": 108,
-        "faces": 66,
+        "vertices": 276,
+        "faces": 234,
         "dimensions_m": [
           13.2,
           12.85,
-          4.6
+          4.599
         ]
       }
     }

@@ -1,27 +1,28 @@
 {
   "id": "17_emergency_17",
   "path": "vehicles/emergency/17_emergency_17",
-  "name": "Emergency Vehicle #17",
+  "name": "Fire Brigade #17",
   "group": "vehicles",
   "subgroup": "emergency",
   "category": "Emergency",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#1D3557",
-      "#1C1F23",
-      "#8ECAE6"
+      "#D62828",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 344,
-    "faces": 222,
+    "vertices": 1028,
+    "faces": 744,
     "dimensions_m": [
-      2.732,
-      6.56,
-      2.538
+      2.86,
+      6.9,
+      2.603
     ]
   }
 }

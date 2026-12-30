@@ -1,23 +1,24 @@
 {
   "id": "16_military_vehicles_16",
   "path": "vehicles/military_vehicles/16_military_vehicles_16",
-  "name": "Tank / Missile Truck #16",
+  "name": "Battle Tank #16",
   "group": "vehicles",
   "subgroup": "military_vehicles",
   "category": "Military Vehicles",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#E63946",
-      "#1C1F23",
-      "#8ECAE6"
+      "#8B8064",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 64,
-    "faces": 44,
+    "vertices": 160,
+    "faces": 140,
     "dimensions_m": [
       3.92,
       7.25,

@@ -1,27 +1,28 @@
 {
   "id": "19_aircraft_helicopters_19",
   "path": "vehicles/aircraft_helicopters/19_aircraft_helicopters_19",
-  "name": "Jet / Heli / Plane #19",
+  "name": "Fighter Jet #19",
   "group": "vehicles",
   "subgroup": "aircraft_helicopters",
   "category": "Aircraft Helicopters",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#F4A261",
-      "#1C1F23",
-      "#8ECAE6"
+      "#ECEFF1",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 84,
-    "faces": 54,
+    "vertices": 296,
+    "faces": 264,
     "dimensions_m": [
       7.6,
       9.025,
-      2.272
+      2.261
     ]
   }
 }

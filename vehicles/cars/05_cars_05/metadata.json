@@ -1,27 +1,28 @@
 {
   "id": "05_cars_05",
   "path": "vehicles/cars/05_cars_05",
-  "name": "City Car / SUV #05",
+  "name": "Sedan #05",
   "group": "vehicles",
   "subgroup": "cars",
   "category": "Cars",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#E9C46A",
-      "#1C1F23",
-      "#8ECAE6"
+      "#D9A441",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 328,
-    "faces": 210,
+    "vertices": 1032,
+    "faces": 752,
     "dimensions_m": [
-      2.099,
-      4.333,
-      1.641
+      2.3,
+      4.9,
+      1.475
     ]
   }
 }

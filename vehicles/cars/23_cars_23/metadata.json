@@ -1,27 +1,28 @@
 {
   "id": "23_cars_23",
   "path": "vehicles/cars/23_cars_23",
-  "name": "City Car / SUV #23",
+  "name": "Hatchback #23",
   "group": "vehicles",
   "subgroup": "cars",
   "category": "Cars",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#212529",
-      "#1C1F23",
-      "#8ECAE6"
+      "#1F2428",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 328,
-    "faces": 210,
+    "vertices": 1074,
+    "faces": 793,
     "dimensions_m": [
-      2.078,
-      4.406,
-      1.641
+      2.22,
+      4.31,
+      1.525
     ]
   }
 }

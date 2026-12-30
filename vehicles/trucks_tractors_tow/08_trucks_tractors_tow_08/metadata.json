@@ -1,27 +1,28 @@
 {
   "id": "08_trucks_tractors_tow_08",
   "path": "vehicles/trucks_tractors_tow/08_trucks_tractors_tow_08",
-  "name": "Truck / Tractor / Tow #08",
+  "name": "Farm Tractor #08",
   "group": "vehicles",
   "subgroup": "trucks_tractors_tow",
   "category": "Trucks Tractors Tow",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#212529",
-      "#1C1F23",
-      "#8ECAE6"
+      "#1F2428",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 272,
-    "faces": 168,
+    "vertices": 656,
+    "faces": 436,
     "dimensions_m": [
       2.52,
-      3.4,
-      2.389
+      3.42,
+      2.434
     ]
   }
 }

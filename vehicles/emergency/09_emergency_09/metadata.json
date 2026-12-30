@@ -1,27 +1,28 @@
 {
   "id": "09_emergency_09",
   "path": "vehicles/emergency/09_emergency_09",
-  "name": "Emergency Vehicle #09",
+  "name": "Police Car #09",
   "group": "vehicles",
   "subgroup": "emergency",
   "category": "Emergency",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#6D597A",
-      "#1C1F23",
-      "#8ECAE6"
+      "#1D3557",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 336,
-    "faces": 216,
+    "vertices": 1020,
+    "faces": 738,
     "dimensions_m": [
-      2.281,
-      4.76,
-      1.67
+      2.4,
+      5.0,
+      1.874
     ]
   }
 }

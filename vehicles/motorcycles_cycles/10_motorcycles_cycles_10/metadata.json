@@ -1,27 +1,28 @@
 {
   "id": "10_motorcycles_cycles_10",
   "path": "vehicles/motorcycles_cycles/10_motorcycles_cycles_10",
-  "name": "Bike / Cycle #10",
+  "name": "Sport Bike #10",
   "group": "vehicles",
   "subgroup": "motorcycles_cycles",
   "category": "Motorcycles Cycles",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#38B000",
-      "#1C1F23",
-      "#8ECAE6"
+      "#2D6A4F",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 152,
-    "faces": 96,
+    "vertices": 316,
+    "faces": 202,
     "dimensions_m": [
       0.68,
-      1.88,
-      0.929
+      1.98,
+      0.951
     ]
   }
 }

@@ -5,23 +5,24 @@
   "group": "vehicles",
   "subgroup": "supercars",
   "category": "Supercars",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
       "#FF4500",
-      "#1C1F23",
-      "#8ECAE6"
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 352,
-    "faces": 228,
+    "vertices": 1014,
+    "faces": 733,
     "dimensions_m": [
-      2.202,
-      4.59,
-      1.337
+      2.46,
+      5.08,
+      1.315
     ]
   }
 }

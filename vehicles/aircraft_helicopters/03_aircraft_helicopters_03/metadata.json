@@ -1,27 +1,28 @@
 {
   "id": "03_aircraft_helicopters_03",
   "path": "vehicles/aircraft_helicopters/03_aircraft_helicopters_03",
-  "name": "Jet / Heli / Plane #03",
+  "name": "Airliner #03",
   "group": "vehicles",
   "subgroup": "aircraft_helicopters",
   "category": "Aircraft Helicopters",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#2A9D8F",
-      "#1C1F23",
-      "#8ECAE6"
+      "#455A64",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 108,
-    "faces": 66,
+    "vertices": 276,
+    "faces": 234,
     "dimensions_m": [
       13.2,
       12.85,
-      4.6
+      4.599
     ]
   }
 }

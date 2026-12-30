@@ -1,27 +1,28 @@
 {
   "id": "13_taxis_vans_13",
   "path": "vehicles/taxis_vans/13_taxis_vans_13",
-  "name": "Taxi / Van / Bus #13",
+  "name": "City Taxi #13",
   "group": "vehicles",
   "subgroup": "taxis_vans",
   "category": "Taxis Vans",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#9B2226",
-      "#1C1F23",
-      "#8ECAE6"
+      "#FFC107",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 328,
-    "faces": 210,
+    "vertices": 1012,
+    "faces": 732,
     "dimensions_m": [
-      2.281,
-      4.76,
-      1.69
+      2.4,
+      5.0,
+      1.894
     ]
   }
 }

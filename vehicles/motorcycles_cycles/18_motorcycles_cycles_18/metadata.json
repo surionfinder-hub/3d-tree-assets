@@ -1,27 +1,28 @@
 {
   "id": "18_motorcycles_cycles_18",
   "path": "vehicles/motorcycles_cycles/18_motorcycles_cycles_18",
-  "name": "Bike / Cycle #18",
+  "name": "Bicycle #18",
   "group": "vehicles",
   "subgroup": "motorcycles_cycles",
   "category": "Motorcycles Cycles",
+  "quality": "v6.1-sculpted-bevel",
   "palette": {
     "primary": [
-      "#2A9D8F",
-      "#1C1F23",
-      "#8ECAE6"
+      "#1B7F79",
+      "#1A1D21",
+      "#7CC6E8"
     ]
   },
   "files": {
     "glb": "asset.glb"
   },
   "stats": {
-    "vertices": 152,
-    "faces": 96,
+    "vertices": 316,
+    "faces": 202,
     "dimensions_m": [
       0.68,
-      1.92,
-      0.948
+      2.02,
+      0.971
     ]
   }
 }
