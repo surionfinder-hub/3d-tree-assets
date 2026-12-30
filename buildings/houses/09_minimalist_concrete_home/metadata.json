@@ -1,0 +1,29 @@
+{
+  "id": "09_minimalist_concrete_home",
+  "path": "buildings/houses/09_minimalist_concrete_home",
+  "name": "Minimalist Concrete Home",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#EDF2F4",
+      "#8D99AE",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 344,
+    "faces": 254,
+    "dimensions_m": [
+      10.159,
+      10.917,
+      11.65
+    ]
+  }
+}

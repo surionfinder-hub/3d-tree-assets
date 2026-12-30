@@ -1,0 +1,29 @@
+{
+  "id": "02_modern_cubic_villa",
+  "path": "buildings/houses/02_modern_cubic_villa",
+  "name": "Modern Cubic Villa",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 272,
+    "faces": 200,
+    "dimensions_m": [
+      13.39,
+      8.577,
+      8.15
+    ]
+  }
+}

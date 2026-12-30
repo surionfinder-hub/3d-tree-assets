@@ -1,0 +1,29 @@
+{
+  "id": "17_summit_corporate_spire",
+  "path": "buildings/skyscrapers/17_summit_corporate_spire",
+  "name": "Summit Corporate Spire",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#2EC4B6",
+      "#2D6A4F",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1436,
+    "faces": 1074,
+    "dimensions_m": [
+      18.016,
+      17.319,
+      57.655
+    ]
+  }
+}

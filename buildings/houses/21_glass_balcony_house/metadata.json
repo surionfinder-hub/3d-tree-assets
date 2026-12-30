@@ -1,0 +1,29 @@
+{
+  "id": "21_glass_balcony_house",
+  "path": "buildings/houses/21_glass_balcony_house",
+  "name": "Glass Balcony House",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 344,
+    "faces": 254,
+    "dimensions_m": [
+      8.938,
+      9.627,
+      11.65
+    ]
+  }
+}

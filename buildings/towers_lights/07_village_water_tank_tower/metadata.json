@@ -1,0 +1,29 @@
+{
+  "id": "07_village_water_tank_tower",
+  "path": "buildings/towers_lights/07_village_water_tank_tower",
+  "name": "Village Water Tank Tower",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#DCE1DE",
+      "#2D6A4F",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 152,
+    "faces": 92,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      17.125
+    ]
+  }
+}

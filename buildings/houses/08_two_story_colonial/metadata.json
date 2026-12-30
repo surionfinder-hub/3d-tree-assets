@@ -1,0 +1,29 @@
+{
+  "id": "08_two_story_colonial",
+  "path": "buildings/houses/08_two_story_colonial",
+  "name": "Two-Story Colonial",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#FAF0CA",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 272,
+    "faces": 200,
+    "dimensions_m": [
+      13.568,
+      10.506,
+      8.15
+    ]
+  }
+}

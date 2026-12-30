@@ -1,0 +1,29 @@
+{
+  "id": "05_apex_financial_tower",
+  "path": "buildings/skyscrapers/05_apex_financial_tower",
+  "name": "Apex Financial Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#2EC4B6",
+      "#2B2D42",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1772,
+    "faces": 1326,
+    "dimensions_m": [
+      15.25,
+      17.94,
+      68.071
+    ]
+  }
+}

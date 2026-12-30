@@ -1,0 +1,29 @@
+{
+  "id": "15_neon_retro_diner",
+  "path": "buildings/commercial/15_neon_retro_diner",
+  "name": "Neon Retro Diner",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#E6ECEF",
+      "#2B2D42",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 104,
+    "faces": 78,
+    "dimensions_m": [
+      10.8,
+      10.354,
+      4.62
+    ]
+  }
+}

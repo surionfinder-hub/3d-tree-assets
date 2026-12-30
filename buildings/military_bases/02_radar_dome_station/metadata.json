@@ -1,0 +1,29 @@
+{
+  "id": "02_radar_dome_station",
+  "path": "buildings/military_bases/02_radar_dome_station",
+  "name": "Radar Dome Station",
+  "group": "buildings",
+  "subgroup": "military_bases",
+  "category": "Military Bases",
+  "palette": {
+    "primary": [
+      "#6B705C",
+      "#3B4036",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 300,
+    "faces": 276,
+    "dimensions_m": [
+      11.0,
+      11.0,
+      11.725
+    ]
+  }
+}

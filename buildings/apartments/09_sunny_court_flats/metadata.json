@@ -1,0 +1,29 @@
+{
+  "id": "09_sunny_court_flats",
+  "path": "buildings/apartments/09_sunny_court_flats",
+  "name": "Sunny Court Flats",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#EDF2F4",
+      "#8D99AE",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 656,
+    "faces": 484,
+    "dimensions_m": [
+      12.203,
+      11.767,
+      14.75
+    ]
+  }
+}

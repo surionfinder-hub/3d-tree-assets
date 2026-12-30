@@ -1,0 +1,29 @@
+{
+  "id": "14_highway_patrol_station",
+  "path": "buildings/emergency_civic/14_highway_patrol_station",
+  "name": "Highway Patrol Station",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#DDE5EC",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 368,
+    "faces": 260,
+    "dimensions_m": [
+      14.5,
+      11.5,
+      9.045
+    ]
+  }
+}

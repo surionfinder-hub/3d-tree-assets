@@ -1,0 +1,29 @@
+{
+  "id": "19_silverline_flats",
+  "path": "buildings/apartments/19_silverline_flats",
+  "name": "Silverline Flats",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#EDF2F4",
+      "#8D99AE",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1240,
+    "faces": 922,
+    "dimensions_m": [
+      12.537,
+      12.101,
+      26.15
+    ]
+  }
+}

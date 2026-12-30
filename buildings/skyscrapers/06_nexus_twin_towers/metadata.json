@@ -1,0 +1,29 @@
+{
+  "id": "06_nexus_twin_towers",
+  "path": "buildings/skyscrapers/06_nexus_twin_towers",
+  "name": "Nexus Twin Towers",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#C97B63",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1296,
+    "faces": 968,
+    "dimensions_m": [
+      16.115,
+      18.171,
+      50.525
+    ]
+  }
+}

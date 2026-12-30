@@ -1,0 +1,29 @@
+{
+  "id": "11_blue_coastal_villa",
+  "path": "buildings/houses/11_blue_coastal_villa",
+  "name": "Blue Coastal Villa",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 256,
+    "faces": 188,
+    "dimensions_m": [
+      10.613,
+      10.652,
+      8.75
+    ]
+  }
+}

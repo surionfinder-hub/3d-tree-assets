@@ -1,0 +1,29 @@
+{
+  "id": "12_metro_hotel_block",
+  "path": "buildings/commercial/12_metro_hotel_block",
+  "name": "Metro Hotel Block",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 288,
+    "faces": 216,
+    "dimensions_m": [
+      16.6,
+      13.1,
+      7.16
+    ]
+  }
+}

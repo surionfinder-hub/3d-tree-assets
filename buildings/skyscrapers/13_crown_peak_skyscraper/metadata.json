@@ -1,0 +1,29 @@
+{
+  "id": "13_crown_peak_skyscraper",
+  "path": "buildings/skyscrapers/13_crown_peak_skyscraper",
+  "name": "Crown Peak Skyscraper",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#6EC1E4",
+      "#3D5A80",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1604,
+    "faces": 1200,
+    "dimensions_m": [
+      17.856,
+      18.269,
+      75.015
+    ]
+  }
+}

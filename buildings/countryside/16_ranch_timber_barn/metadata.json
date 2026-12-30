@@ -1,0 +1,29 @@
+{
+  "id": "16_ranch_timber_barn",
+  "path": "buildings/countryside/16_ranch_timber_barn",
+  "name": "Ranch Timber Barn",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#B23A2E",
+      "#4A4E54",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 184,
+    "faces": 175,
+    "dimensions_m": [
+      12.03,
+      9.9,
+      10.1
+    ]
+  }
+}

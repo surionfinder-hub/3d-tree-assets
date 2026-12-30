@@ -1,0 +1,29 @@
+{
+  "id": "04_metro_residence_a",
+  "path": "buildings/apartments/04_metro_residence_a",
+  "name": "Metro Residence A",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 776,
+    "faces": 574,
+    "dimensions_m": [
+      13.527,
+      12.675,
+      17.6
+    ]
+  }
+}

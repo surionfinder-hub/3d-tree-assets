@@ -1,0 +1,29 @@
+{
+  "id": "12_emerald_office_tower",
+  "path": "buildings/skyscrapers/12_emerald_office_tower",
+  "name": "Emerald Office Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1352,
+    "faces": 1014,
+    "dimensions_m": [
+      15.448,
+      14.419,
+      46.4
+    ]
+  }
+}

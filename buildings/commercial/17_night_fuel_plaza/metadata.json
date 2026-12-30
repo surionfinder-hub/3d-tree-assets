@@ -1,0 +1,29 @@
+{
+  "id": "17_night_fuel_plaza",
+  "path": "buildings/commercial/17_night_fuel_plaza",
+  "name": "Night Fuel Plaza",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#DCE1DE",
+      "#E63946",
+      "#FFFFFF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 252,
+    "faces": 178,
+    "dimensions_m": [
+      15.0,
+      12.0,
+      8.02
+    ]
+  }
+}

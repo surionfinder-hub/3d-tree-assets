@@ -1,0 +1,29 @@
+{
+  "id": "13_cliffside_lighthouse",
+  "path": "buildings/towers_lights/13_cliffside_lighthouse",
+  "name": "Cliffside Lighthouse",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#F8F9FA",
+      "#D62828",
+      "#FFF3B0"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 272,
+    "faces": 156,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      19.225
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "06_downtown_loft_flats",
+  "path": "buildings/apartments/06_downtown_loft_flats",
+  "name": "Downtown Loft Flats",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#F2E9E4",
+      "#C97B63",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1352,
+    "faces": 1006,
+    "dimensions_m": [
+      13.736,
+      12.875,
+      29.0
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "01_full_army_base_compound",
+  "path": "buildings/military_bases/01_full_army_base_compound",
+  "name": "Full Army Base Compound",
+  "group": "buildings",
+  "subgroup": "military_bases",
+  "category": "Military Bases",
+  "palette": {
+    "primary": [
+      "#5C6352",
+      "#3B4036",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 614,
+    "faces": 480,
+    "dimensions_m": [
+      26.0,
+      22.0,
+      8.85
+    ]
+  }
+}

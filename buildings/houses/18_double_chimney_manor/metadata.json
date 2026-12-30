@@ -1,0 +1,29 @@
+{
+  "id": "18_double_chimney_manor",
+  "path": "buildings/houses/18_double_chimney_manor",
+  "name": "Double Chimney Manor",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#FAF0CA",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 360,
+    "faces": 266,
+    "dimensions_m": [
+      12.444,
+      10.077,
+      9.59
+    ]
+  }
+}

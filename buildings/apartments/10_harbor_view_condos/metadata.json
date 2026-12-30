@@ -1,0 +1,29 @@
+{
+  "id": "10_harbor_view_condos",
+  "path": "buildings/apartments/10_harbor_view_condos",
+  "name": "Harbor View Condos",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#E5E5E5",
+      "#1D3557",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1200,
+    "faces": 892,
+    "dimensions_m": [
+      11.977,
+      11.585,
+      26.15
+    ]
+  }
+}

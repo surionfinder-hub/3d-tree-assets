@@ -1,0 +1,29 @@
+{
+  "id": "09_intercity_bus_terminal",
+  "path": "buildings/airport_transport/09_intercity_bus_terminal",
+  "name": "Intercity Bus Terminal",
+  "group": "buildings",
+  "subgroup": "airport_transport",
+  "category": "Airport Transport",
+  "palette": {
+    "primary": [
+      "#E9ECEF",
+      "#343A40",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 72,
+    "faces": 54,
+    "dimensions_m": [
+      18.0,
+      11.0,
+      10.05
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "02_twin_metro_skybridge",
+  "path": "buildings/skyscrapers/02_twin_metro_skybridge",
+  "name": "Twin Metro Skybridge",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1776,
+    "faces": 1328,
+    "dimensions_m": [
+      16.242,
+      15.445,
+      62.925
+    ]
+  }
+}

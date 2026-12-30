@@ -1,0 +1,29 @@
+{
+  "id": "20_hypermarket_center",
+  "path": "buildings/commercial/20_hypermarket_center",
+  "name": "Hypermarket Center",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#E5E5E5",
+      "#1D3557",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 288,
+    "faces": 216,
+    "dimensions_m": [
+      16.6,
+      13.1,
+      7.16
+    ]
+  }
+}

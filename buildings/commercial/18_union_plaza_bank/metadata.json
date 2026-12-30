@@ -1,0 +1,29 @@
+{
+  "id": "18_union_plaza_bank",
+  "path": "buildings/commercial/18_union_plaza_bank",
+  "name": "Union Plaza Bank",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#FAF0CA",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 280,
+    "faces": 194,
+    "dimensions_m": [
+      14.5,
+      12.2,
+      7.95
+    ]
+  }
+}

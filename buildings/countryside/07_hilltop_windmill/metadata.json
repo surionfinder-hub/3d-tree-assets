@@ -1,0 +1,29 @@
+{
+  "id": "07_hilltop_windmill",
+  "path": "buildings/countryside/07_hilltop_windmill",
+  "name": "Hilltop Windmill",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#DCE1DE",
+      "#2D6A4F",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 182,
+    "faces": 164,
+    "dimensions_m": [
+      10.5,
+      9.5,
+      13.552
+    ]
+  }
+}

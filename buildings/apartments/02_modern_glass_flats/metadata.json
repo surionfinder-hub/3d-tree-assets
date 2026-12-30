@@ -1,0 +1,29 @@
+{
+  "id": "02_modern_glass_flats",
+  "path": "buildings/apartments/02_modern_glass_flats",
+  "name": "Modern Glass Flats",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 776,
+    "faces": 574,
+    "dimensions_m": [
+      12.729,
+      11.001,
+      17.6
+    ]
+  }
+}

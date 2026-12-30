@@ -1,0 +1,29 @@
+{
+  "id": "11_prism_round_tower",
+  "path": "buildings/skyscrapers/11_prism_round_tower",
+  "name": "Prism Round Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#2EC4B6",
+      "#B84A39",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1572,
+    "faces": 1136,
+    "dimensions_m": [
+      16.594,
+      16.516,
+      55.275
+    ]
+  }
+}

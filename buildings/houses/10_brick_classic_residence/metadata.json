@@ -1,0 +1,29 @@
+{
+  "id": "10_brick_classic_residence",
+  "path": "buildings/houses/10_brick_classic_residence",
+  "name": "Brick Classic Residence",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#E5E5E5",
+      "#1D3557",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 190,
+    "faces": 139,
+    "dimensions_m": [
+      11.541,
+      9.692,
+      5.35
+    ]
+  }
+}

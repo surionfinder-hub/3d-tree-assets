@@ -1,0 +1,29 @@
+{
+  "id": "15_helix_glass_tower",
+  "path": "buildings/skyscrapers/15_helix_glass_tower",
+  "name": "Helix Glass Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#90E0EF",
+      "#2B2D42",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1892,
+    "faces": 1376,
+    "dimensions_m": [
+      14.22,
+      16.505,
+      64.575
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "02_first_national_bank",
+  "path": "buildings/commercial/02_first_national_bank",
+  "name": "First National Bank",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 280,
+    "faces": 194,
+    "dimensions_m": [
+      14.5,
+      12.2,
+      7.95
+    ]
+  }
+}

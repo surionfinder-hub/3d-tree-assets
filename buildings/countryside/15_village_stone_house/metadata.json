@@ -1,0 +1,29 @@
+{
+  "id": "15_village_stone_house",
+  "path": "buildings/countryside/15_village_stone_house",
+  "name": "Village Stone House",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#E6ECEF",
+      "#2B2D42",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 160,
+    "faces": 114,
+    "dimensions_m": [
+      10.5,
+      9.5,
+      5.82
+    ]
+  }
+}

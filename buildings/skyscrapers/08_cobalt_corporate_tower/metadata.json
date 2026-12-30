@@ -1,0 +1,29 @@
+{
+  "id": "08_cobalt_corporate_tower",
+  "path": "buildings/skyscrapers/08_cobalt_corporate_tower",
+  "name": "Cobalt Corporate Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1688,
+    "faces": 1266,
+    "dimensions_m": [
+      14.575,
+      16.317,
+      68.1
+    ]
+  }
+}

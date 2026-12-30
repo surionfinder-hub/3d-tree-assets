@@ -1,0 +1,29 @@
+{
+  "id": "17_midtown_suites",
+  "path": "buildings/apartments/17_midtown_suites",
+  "name": "Midtown Suites",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#DCE1DE",
+      "#2D6A4F",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1192,
+    "faces": 886,
+    "dimensions_m": [
+      12.457,
+      11.175,
+      26.15
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "06_medical_care_center",
+  "path": "buildings/emergency_civic/06_medical_care_center",
+  "name": "Medical Care Center",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#F8F9FA",
+      "#C97B63",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 608,
+    "faces": 450,
+    "dimensions_m": [
+      16.0,
+      13.0,
+      13.57
+    ]
+  }
+}

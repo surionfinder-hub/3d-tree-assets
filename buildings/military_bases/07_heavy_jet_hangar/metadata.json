@@ -1,0 +1,29 @@
+{
+  "id": "07_heavy_jet_hangar",
+  "path": "buildings/military_bases/07_heavy_jet_hangar",
+  "name": "Heavy Jet Hangar",
+  "group": "buildings",
+  "subgroup": "military_bases",
+  "category": "Military Bases",
+  "palette": {
+    "primary": [
+      "#5C6352",
+      "#3B4036",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 72,
+    "faces": 48,
+    "dimensions_m": [
+      16.0,
+      18.0,
+      13.6
+    ]
+  }
+}

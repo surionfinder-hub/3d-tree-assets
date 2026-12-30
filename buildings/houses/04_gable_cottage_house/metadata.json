@@ -1,0 +1,29 @@
+{
+  "id": "04_gable_cottage_house",
+  "path": "buildings/houses/04_gable_cottage_house",
+  "name": "Gable Cottage House",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 190,
+    "faces": 139,
+    "dimensions_m": [
+      12.492,
+      9.361,
+      5.35
+    ]
+  }
+}

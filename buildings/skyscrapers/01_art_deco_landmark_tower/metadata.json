@@ -1,0 +1,29 @@
+{
+  "id": "01_art_deco_landmark_tower",
+  "path": "buildings/skyscrapers/01_art_deco_landmark_tower",
+  "name": "Art-Deco Landmark Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#6EC1E4",
+      "#B84A39",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1700,
+    "faces": 1272,
+    "dimensions_m": [
+      15.274,
+      14.059,
+      64.599
+    ]
+  }
+}

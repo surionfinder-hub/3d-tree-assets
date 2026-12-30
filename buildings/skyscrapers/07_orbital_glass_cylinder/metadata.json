@@ -1,0 +1,29 @@
+{
+  "id": "07_orbital_glass_cylinder",
+  "path": "buildings/skyscrapers/07_orbital_glass_cylinder",
+  "name": "Orbital Glass Cylinder",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#6EC1E4",
+      "#2D6A4F",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1852,
+    "faces": 1346,
+    "dimensions_m": [
+      17.581,
+      16.491,
+      83.175
+    ]
+  }
+}

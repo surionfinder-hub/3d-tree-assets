@@ -1,0 +1,29 @@
+{
+  "id": "20_grand_court_condos",
+  "path": "buildings/apartments/20_grand_court_condos",
+  "name": "Grand Court Condos",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#E5E5E5",
+      "#1D3557",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1240,
+    "faces": 922,
+    "dimensions_m": [
+      16.169,
+      11.239,
+      26.15
+    ]
+  }
+}

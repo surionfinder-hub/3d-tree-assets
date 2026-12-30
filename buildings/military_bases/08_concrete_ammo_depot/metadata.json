@@ -1,0 +1,29 @@
+{
+  "id": "08_concrete_ammo_depot",
+  "path": "buildings/military_bases/08_concrete_ammo_depot",
+  "name": "Concrete Ammo Depot",
+  "group": "buildings",
+  "subgroup": "military_bases",
+  "category": "Military Bases",
+  "palette": {
+    "primary": [
+      "#6B705C",
+      "#3B4036",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 48,
+    "faces": 36,
+    "dimensions_m": [
+      13.0,
+      9.5,
+      5.0
+    ]
+  }
+}

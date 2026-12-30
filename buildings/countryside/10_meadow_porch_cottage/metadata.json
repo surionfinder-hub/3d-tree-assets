@@ -1,0 +1,29 @@
+{
+  "id": "10_meadow_porch_cottage",
+  "path": "buildings/countryside/10_meadow_porch_cottage",
+  "name": "Meadow Porch Cottage",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#E5E5E5",
+      "#1D3557",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 160,
+    "faces": 114,
+    "dimensions_m": [
+      10.5,
+      9.5,
+      5.82
+    ]
+  }
+}

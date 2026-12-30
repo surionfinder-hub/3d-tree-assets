@@ -1,0 +1,29 @@
+{
+  "id": "19_meridian_round_tower",
+  "path": "buildings/skyscrapers/19_meridian_round_tower",
+  "name": "Meridian Round Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#6EC1E4",
+      "#8D99AE",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1908,
+    "faces": 1388,
+    "dimensions_m": [
+      15.255,
+      16.03,
+      80.075
+    ]
+  }
+}

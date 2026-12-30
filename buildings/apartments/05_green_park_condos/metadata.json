@@ -1,0 +1,29 @@
+{
+  "id": "05_green_park_condos",
+  "path": "buildings/apartments/05_green_park_condos",
+  "name": "Green Park Condos",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#E6ECEF",
+      "#2B2D42",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1048,
+    "faces": 778,
+    "dimensions_m": [
+      14.793,
+      12.221,
+      23.3
+    ]
+  }
+}

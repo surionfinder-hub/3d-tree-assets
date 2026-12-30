@@ -1,0 +1,29 @@
+{
+  "id": "11_downtown_police_hq",
+  "path": "buildings/emergency_civic/11_downtown_police_hq",
+  "name": "Downtown Police HQ",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#DDE5EC",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 368,
+    "faces": 260,
+    "dimensions_m": [
+      14.5,
+      11.5,
+      9.045
+    ]
+  }
+}

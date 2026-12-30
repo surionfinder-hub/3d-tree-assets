@@ -1,0 +1,29 @@
+{
+  "id": "14_terrace_roof_villa",
+  "path": "buildings/houses/14_terrace_roof_villa",
+  "name": "Terrace Roof Villa",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 272,
+    "faces": 200,
+    "dimensions_m": [
+      13.717,
+      10.416,
+      8.15
+    ]
+  }
+}

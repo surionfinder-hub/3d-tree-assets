@@ -1,0 +1,29 @@
+{
+  "id": "01_city_brick_apartments",
+  "path": "buildings/apartments/01_city_brick_apartments",
+  "name": "City Brick Apartments",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 880,
+    "faces": 652,
+    "dimensions_m": [
+      14.678,
+      10.895,
+      20.45
+    ]
+  }
+}

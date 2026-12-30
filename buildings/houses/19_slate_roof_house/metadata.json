@@ -1,0 +1,29 @@
+{
+  "id": "19_slate_roof_house",
+  "path": "buildings/houses/19_slate_roof_house",
+  "name": "Slate Roof House",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#EDF2F4",
+      "#8D99AE",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 174,
+    "faces": 127,
+    "dimensions_m": [
+      9.782,
+      10.43,
+      5.85
+    ]
+  }
+}

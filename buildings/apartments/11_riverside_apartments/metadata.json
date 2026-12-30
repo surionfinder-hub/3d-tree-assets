@@ -1,0 +1,29 @@
+{
+  "id": "11_riverside_apartments",
+  "path": "buildings/apartments/11_riverside_apartments",
+  "name": "Riverside Apartments",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 648,
+    "faces": 478,
+    "dimensions_m": [
+      14.159,
+      12.346,
+      14.75
+    ]
+  }
+}

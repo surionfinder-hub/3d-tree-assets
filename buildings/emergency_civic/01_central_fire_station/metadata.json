@@ -1,0 +1,29 @@
+{
+  "id": "01_central_fire_station",
+  "path": "buildings/emergency_civic/01_central_fire_station",
+  "name": "Central Fire Station",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#ECEFF1",
+      "#C1121F",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 192,
+    "faces": 144,
+    "dimensions_m": [
+      15.0,
+      12.0,
+      13.15
+    ]
+  }
+}

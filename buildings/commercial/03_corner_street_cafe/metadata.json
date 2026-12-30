@@ -1,0 +1,29 @@
+{
+  "id": "03_corner_street_cafe",
+  "path": "buildings/commercial/03_corner_street_cafe",
+  "name": "Corner Street Cafe",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#D8E2DC",
+      "#3D5A80",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 104,
+    "faces": 78,
+    "dimensions_m": [
+      10.8,
+      10.354,
+      4.62
+    ]
+  }
+}

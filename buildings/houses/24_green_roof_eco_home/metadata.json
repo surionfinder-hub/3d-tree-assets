@@ -1,0 +1,29 @@
+{
+  "id": "24_green_roof_eco_home",
+  "path": "buildings/houses/24_green_roof_eco_home",
+  "name": "Green Roof Eco Home",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 360,
+    "faces": 266,
+    "dimensions_m": [
+      12.466,
+      9.6,
+      9.59
+    ]
+  }
+}

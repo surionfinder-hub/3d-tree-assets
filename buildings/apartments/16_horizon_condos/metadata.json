@@ -1,0 +1,29 @@
+{
+  "id": "16_horizon_condos",
+  "path": "buildings/apartments/16_horizon_condos",
+  "name": "Horizon Condos",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#F2E9E4",
+      "#C97B63",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1016,
+    "faces": 754,
+    "dimensions_m": [
+      14.974,
+      12.156,
+      23.3
+    ]
+  }
+}

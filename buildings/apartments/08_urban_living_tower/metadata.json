@@ -1,0 +1,29 @@
+{
+  "id": "08_urban_living_tower",
+  "path": "buildings/apartments/08_urban_living_tower",
+  "name": "Urban Living Tower",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#FAF0CA",
+      "#D95D39",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1320,
+    "faces": 982,
+    "dimensions_m": [
+      14.72,
+      10.784,
+      29.0
+    ]
+  }
+}

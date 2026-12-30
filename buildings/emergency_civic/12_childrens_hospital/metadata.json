@@ -1,0 +1,29 @@
+{
+  "id": "12_childrens_hospital",
+  "path": "buildings/emergency_civic/12_childrens_hospital",
+  "name": "Children's Hospital",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#F8F9FA",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 608,
+    "faces": 450,
+    "dimensions_m": [
+      16.0,
+      13.0,
+      13.57
+    ]
+  }
+}

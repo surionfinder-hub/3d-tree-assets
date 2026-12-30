@@ -1,0 +1,29 @@
+{
+  "id": "01_highway_petrol_pump",
+  "path": "buildings/commercial/01_highway_petrol_pump",
+  "name": "Highway Petrol Pump",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#E63946",
+      "#FFFFFF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 252,
+    "faces": 178,
+    "dimensions_m": [
+      15.0,
+      12.0,
+      8.02
+    ]
+  }
+}

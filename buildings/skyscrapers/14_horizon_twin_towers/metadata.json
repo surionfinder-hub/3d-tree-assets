@@ -1,0 +1,29 @@
+{
+  "id": "14_horizon_twin_towers",
+  "path": "buildings/skyscrapers/14_horizon_twin_towers",
+  "name": "Horizon Twin Towers",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1752,
+    "faces": 1310,
+    "dimensions_m": [
+      17.967,
+      15.902,
+      72.225
+    ]
+  }
+}

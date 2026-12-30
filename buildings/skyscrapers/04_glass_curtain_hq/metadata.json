@@ -1,0 +1,29 @@
+{
+  "id": "04_glass_curtain_hq",
+  "path": "buildings/skyscrapers/04_glass_curtain_hq",
+  "name": "Glass Curtain HQ",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1688,
+    "faces": 1266,
+    "dimensions_m": [
+      15.275,
+      16.805,
+      55.7
+    ]
+  }
+}

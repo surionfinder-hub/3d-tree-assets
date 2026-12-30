@@ -1,0 +1,29 @@
+{
+  "id": "06_highway_light_mast",
+  "path": "buildings/towers_lights/06_highway_light_mast",
+  "name": "Highway Light Mast",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#F2E9E4",
+      "#C97B63",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 144,
+    "faces": 100,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      17.9
+    ]
+  }
+}

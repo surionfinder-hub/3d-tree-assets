@@ -1,0 +1,29 @@
+{
+  "id": "18_university_hospital",
+  "path": "buildings/emergency_civic/18_university_hospital",
+  "name": "University Hospital",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#F8F9FA",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 608,
+    "faces": 450,
+    "dimensions_m": [
+      16.0,
+      13.0,
+      13.57
+    ]
+  }
+}

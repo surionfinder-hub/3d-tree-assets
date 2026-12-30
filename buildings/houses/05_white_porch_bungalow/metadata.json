@@ -1,0 +1,29 @@
+{
+  "id": "05_white_porch_bungalow",
+  "path": "buildings/houses/05_white_porch_bungalow",
+  "name": "White Porch Bungalow",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#E6ECEF",
+      "#2B2D42",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 256,
+    "faces": 188,
+    "dimensions_m": [
+      9.863,
+      10.963,
+      8.75
+    ]
+  }
+}

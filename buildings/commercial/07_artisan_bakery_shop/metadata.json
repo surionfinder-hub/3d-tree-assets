@@ -1,0 +1,29 @@
+{
+  "id": "07_artisan_bakery_shop",
+  "path": "buildings/commercial/07_artisan_bakery_shop",
+  "name": "Artisan Bakery Shop",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#DCE1DE",
+      "#2D6A4F",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 104,
+    "faces": 78,
+    "dimensions_m": [
+      10.8,
+      10.354,
+      4.62
+    ]
+  }
+}

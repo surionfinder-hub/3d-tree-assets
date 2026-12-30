@@ -1,0 +1,29 @@
+{
+  "id": "06_contemporary_townhouse",
+  "path": "buildings/houses/06_contemporary_townhouse",
+  "name": "Contemporary Townhouse",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#F2E9E4",
+      "#C97B63",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 360,
+    "faces": 266,
+    "dimensions_m": [
+      12.449,
+      10.771,
+      9.59
+    ]
+  }
+}

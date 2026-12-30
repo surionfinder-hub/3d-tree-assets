@@ -1,0 +1,29 @@
+{
+  "id": "11_roast_coffee_house",
+  "path": "buildings/commercial/11_roast_coffee_house",
+  "name": "Roast Coffee House",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 104,
+    "faces": 78,
+    "dimensions_m": [
+      10.8,
+      10.354,
+      4.62
+    ]
+  }
+}

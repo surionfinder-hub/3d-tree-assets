@@ -1,0 +1,29 @@
+{
+  "id": "03_municipal_water_tower",
+  "path": "buildings/towers_lights/03_municipal_water_tower",
+  "name": "Municipal Water Tower",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#D8E2DC",
+      "#3D5A80",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 152,
+    "faces": 92,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      17.125
+    ]
+  }
+}

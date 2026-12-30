@@ -1,0 +1,29 @@
+{
+  "id": "18_lakeside_cabin",
+  "path": "buildings/countryside/18_lakeside_cabin",
+  "name": "Lakeside Cabin",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#FAF0CA",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 102,
+    "faces": 77,
+    "dimensions_m": [
+      10.5,
+      9.5,
+      5.72
+    ]
+  }
+}

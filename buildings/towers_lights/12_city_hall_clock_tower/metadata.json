@@ -1,0 +1,29 @@
+{
+  "id": "12_city_hall_clock_tower",
+  "path": "buildings/towers_lights/12_city_hall_clock_tower",
+  "name": "City Hall Clock Tower",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 104,
+    "faces": 66,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      24.0
+    ]
+  }
+}

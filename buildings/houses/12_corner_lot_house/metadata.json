@@ -1,0 +1,29 @@
+{
+  "id": "12_corner_lot_house",
+  "path": "buildings/houses/12_corner_lot_house",
+  "name": "Corner Lot House",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 360,
+    "faces": 266,
+    "dimensions_m": [
+      12.101,
+      8.505,
+      9.59
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "19_golden_wheat_silos",
+  "path": "buildings/countryside/19_golden_wheat_silos",
+  "name": "Golden Wheat Silos",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#EDF2F4",
+      "#8D99AE",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 316,
+    "faces": 310,
+    "dimensions_m": [
+      10.5,
+      9.5,
+      11.52
+    ]
+  }
+}

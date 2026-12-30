@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3D Assets Pack v3.0 — 76 Assets (Trees, Terrains, Roads, Props, Animated Figures)</title>
+  <title>3D Assets Pack v5.0 — 236 Assets (Buildings, Figures, Trees, Terrains, Roads, Props)</title>
   <style>
     :root {
       --bg: #0d1117;
@@ -37,8 +37,9 @@
     }
     .search:focus { border-color: var(--accent); }
     .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-top: 8px; }
-    .subtabs { display: none; grid-template-columns: repeat(5, 1fr); gap: 4px; margin-top: 6px; }
-    .subtabs.show { display: grid; }
+    .subtabs { display: none; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+    .subtabs.show { display: flex; }
+    .subtabs .tab { padding: 4px 7px; font-size: 10.5px; }
     .tab {
       font-size: 11px; font-weight: 600; padding: 5px 2px; border-radius: 7px;
       border: 1px solid var(--border); background: transparent; color: var(--muted);
@@ -146,8 +147,8 @@
     <aside class="sidebar">
       <div class="sidebar-header">
         <div class="title">
-          <span>3D Assets Pack v4.1</span>
-          <span class="badge" id="countBadge">76</span>
+          <span>3D Assets Pack v5.0</span>
+          <span class="badge" id="countBadge">236</span>
         </div>
         <input id="search" class="search" type="text" placeholder="Search (indian, cow, llama, oak, road...)" />
         <div class="tabs" id="tabs"></div>
@@ -284,20 +285,34 @@
     const elSpeedVal = document.getElementById('speedVal');
 
     const GROUPS = [
-      { id: 'all', label: 'All' },
+      { id: 'buildings', label: 'Buildings' },
       { id: 'figures', label: 'Figures' },
       { id: 'trees', label: 'Trees' },
       { id: 'terrains', label: 'Terrain' },
       { id: 'roads', label: 'Roads' },
       { id: 'props', label: 'Props' },
     ];
-    const SUBGROUPS = [
-      { id: 'all', label: 'All' },
-      { id: 'men', label: 'Men' },
-      { id: 'women', label: 'Women' },
-      { id: 'children', label: 'Kids' },
-      { id: 'animals', label: 'Animals' },
-    ];
+    const SUBGROUPS_BY_GROUP = {
+      figures: [
+        { id: 'all', label: 'All' },
+        { id: 'men', label: 'Men' },
+        { id: 'women', label: 'Women' },
+        { id: 'children', label: 'Kids' },
+        { id: 'animals', label: 'Animals' },
+      ],
+      buildings: [
+        { id: 'all', label: 'All' },
+        { id: 'houses', label: 'Houses' },
+        { id: 'countryside', label: 'Farm' },
+        { id: 'apartments', label: 'Apts' },
+        { id: 'skyscrapers', label: 'Sky' },
+        { id: 'commercial', label: 'Shops' },
+        { id: 'emergency_civic', label: 'Civic' },
+        { id: 'towers_lights', label: 'Towers' },
+        { id: 'military_bases', label: 'Army' },
+        { id: 'airport_transport', label: 'Air' },
+      ],
+    };
 
     function resize() {
       const rect = canvas.parentElement.getBoundingClientRect();
@@ -418,7 +433,7 @@
       clearStage();
 
       const cols = Math.min(6, Math.max(2, Math.ceil(Math.sqrt(filtered.length))));
-      const spacing = activeGroup === 'figures' ? 2.8 : 7.6;
+      const spacing = activeGroup === 'figures' ? 2.8 : (activeGroup === 'buildings' ? 24.0 : 7.6);
       const rows = Math.ceil(filtered.length / cols);
 
       await Promise.all(filtered.map(async (a, i) => {
@@ -450,9 +465,10 @@
         b.onclick = () => { activeGroup = g.id; activeSubgroup = 'all'; applyFilter(); };
         elTabs.appendChild(b);
       });
-      elSubtabs.classList.toggle('show', activeGroup === 'figures');
+      const subList = SUBGROUPS_BY_GROUP[activeGroup] || [];
+      elSubtabs.classList.toggle('show', subList.length > 0);
       elSubtabs.innerHTML = '';
-      SUBGROUPS.forEach(sg => {
+      subList.forEach(sg => {
         const b = document.createElement('button');
         b.className = 'tab' + (sg.id === activeSubgroup ? ' active' : '');
         b.textContent = sg.label;
@@ -464,8 +480,8 @@
     function applyFilter() {
       const q = elSearch.value.trim().toLowerCase();
       filtered = allAssets.filter(a => {
-        const mg = activeGroup === 'all' || a.group === activeGroup;
-        const msg = activeGroup !== 'figures' || activeSubgroup === 'all' || a.subgroup === activeSubgroup;
+        const mg = a.group === activeGroup;
+        const msg = !SUBGROUPS_BY_GROUP[activeGroup] || activeSubgroup === 'all' || a.subgroup === activeSubgroup;
         const mq = !q || a.name.toLowerCase().includes(q) || a.group.toLowerCase().includes(q) || (a.subgroup || '').toLowerCase().includes(q) || a.id.toLowerCase().includes(q);
         return mg && msg && mq;
       });
@@ -558,12 +574,12 @@
       renderer.render(scene, camera);
     })();
 
-    fetch('./assets_v3.json')
+    fetch('./assets_v5.json')
       .then(r => r.json())
       .then(data => {
         allAssets = data.assets;
-        // Start on Figures tab so users immediately see animated v3.0 characters!
-        activeGroup = 'figures';
+        // Start on Buildings tab so users immediately explore v5.0 architecture!
+        activeGroup = 'buildings';
         applyFilter();
       })
       .catch(err => {

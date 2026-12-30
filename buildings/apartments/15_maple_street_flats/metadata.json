@@ -1,0 +1,29 @@
+{
+  "id": "15_maple_street_flats",
+  "path": "buildings/apartments/15_maple_street_flats",
+  "name": "Maple Street Flats",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#E6ECEF",
+      "#2B2D42",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 928,
+    "faces": 688,
+    "dimensions_m": [
+      14.825,
+      10.864,
+      20.45
+    ]
+  }
+}

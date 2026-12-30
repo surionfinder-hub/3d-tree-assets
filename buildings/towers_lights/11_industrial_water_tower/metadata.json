@@ -1,0 +1,29 @@
+{
+  "id": "11_industrial_water_tower",
+  "path": "buildings/towers_lights/11_industrial_water_tower",
+  "name": "Industrial Water Tower",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 152,
+    "faces": 92,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      17.125
+    ]
+  }
+}

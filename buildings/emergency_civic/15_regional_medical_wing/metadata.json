@@ -1,0 +1,29 @@
+{
+  "id": "15_regional_medical_wing",
+  "path": "buildings/emergency_civic/15_regional_medical_wing",
+  "name": "Regional Medical Wing",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#F8F9FA",
+      "#2B2D42",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 608,
+    "faces": 450,
+    "dimensions_m": [
+      16.0,
+      13.0,
+      13.57
+    ]
+  }
+}

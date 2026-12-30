@@ -1,0 +1,29 @@
+{
+  "id": "02_classic_windmill",
+  "path": "buildings/countryside/02_classic_windmill",
+  "name": "Classic Windmill",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 182,
+    "faces": 164,
+    "dimensions_m": [
+      10.5,
+      9.5,
+      13.552
+    ]
+  }
+}

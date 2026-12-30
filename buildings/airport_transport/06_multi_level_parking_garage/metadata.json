@@ -1,0 +1,29 @@
+{
+  "id": "06_multi_level_parking_garage",
+  "path": "buildings/airport_transport/06_multi_level_parking_garage",
+  "name": "Multi-Level Parking Garage",
+  "group": "buildings",
+  "subgroup": "airport_transport",
+  "category": "Airport Transport",
+  "palette": {
+    "primary": [
+      "#E9ECEF",
+      "#343A40",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 72,
+    "faces": 54,
+    "dimensions_m": [
+      18.0,
+      11.0,
+      10.05
+    ]
+  }
+}

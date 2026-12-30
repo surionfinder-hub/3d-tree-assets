@@ -1,0 +1,29 @@
+{
+  "id": "04_grand_clock_tower",
+  "path": "buildings/towers_lights/04_grand_clock_tower",
+  "name": "Grand Clock Tower",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 104,
+    "faces": 66,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      24.0
+    ]
+  }
+}

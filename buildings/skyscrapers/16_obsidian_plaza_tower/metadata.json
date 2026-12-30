@@ -1,0 +1,29 @@
+{
+  "id": "16_obsidian_plaza_tower",
+  "path": "buildings/skyscrapers/16_obsidian_plaza_tower",
+  "name": "Obsidian Plaza Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#C97B63",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1800,
+    "faces": 1350,
+    "dimensions_m": [
+      15.141,
+      17.368,
+      58.8
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "03_balcony_terrace_block",
+  "path": "buildings/apartments/03_balcony_terrace_block",
+  "name": "Balcony Terrace Block",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#D8E2DC",
+      "#3D5A80",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 912,
+    "faces": 676,
+    "dimensions_m": [
+      16.27,
+      11.848,
+      20.45
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "09_emergency_trauma_center",
+  "path": "buildings/emergency_civic/09_emergency_trauma_center",
+  "name": "Emergency Trauma Center",
+  "group": "buildings",
+  "subgroup": "emergency_civic",
+  "category": "Emergency Civic",
+  "palette": {
+    "primary": [
+      "#F8F9FA",
+      "#8D99AE",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 608,
+    "faces": 450,
+    "dimensions_m": [
+      16.0,
+      13.0,
+      13.57
+    ]
+  }
+}

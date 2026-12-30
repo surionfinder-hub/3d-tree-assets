@@ -1,0 +1,29 @@
+{
+  "id": "22_archway_entry_home",
+  "path": "buildings/houses/22_archway_entry_home",
+  "name": "Archway Entry Home",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 190,
+    "faces": 139,
+    "dimensions_m": [
+      12.593,
+      8.889,
+      5.35
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "18_crestview_apartments",
+  "path": "buildings/apartments/18_crestview_apartments",
+  "name": "Crestview Apartments",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#FAF0CA",
+      "#D95D39",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 616,
+    "faces": 454,
+    "dimensions_m": [
+      16.33,
+      12.165,
+      14.75
+    ]
+  }
+}

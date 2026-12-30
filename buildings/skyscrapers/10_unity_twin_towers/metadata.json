@@ -1,0 +1,29 @@
+{
+  "id": "10_unity_twin_towers",
+  "path": "buildings/skyscrapers/10_unity_twin_towers",
+  "name": "Unity Twin Towers",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#1D3557",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1728,
+    "faces": 1292,
+    "dimensions_m": [
+      16.213,
+      18.433,
+      66.025
+    ]
+  }
+}

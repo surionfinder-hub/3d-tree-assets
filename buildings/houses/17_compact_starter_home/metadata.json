@@ -1,0 +1,29 @@
+{
+  "id": "17_compact_starter_home",
+  "path": "buildings/houses/17_compact_starter_home",
+  "name": "Compact Starter Home",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#DCE1DE",
+      "#2D6A4F",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 256,
+    "faces": 188,
+    "dimensions_m": [
+      9.694,
+      9.44,
+      8.75
+    ]
+  }
+}

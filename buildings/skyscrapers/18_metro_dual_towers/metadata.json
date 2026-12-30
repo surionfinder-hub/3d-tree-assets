@@ -1,0 +1,29 @@
+{
+  "id": "18_metro_dual_towers",
+  "path": "buildings/skyscrapers/18_metro_dual_towers",
+  "name": "Metro Dual Towers",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1768,
+    "faces": 1322,
+    "dimensions_m": [
+      15.422,
+      14.464,
+      72.225
+    ]
+  }
+}

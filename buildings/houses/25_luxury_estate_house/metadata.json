@@ -1,0 +1,29 @@
+{
+  "id": "25_luxury_estate_house",
+  "path": "buildings/houses/25_luxury_estate_house",
+  "name": "Luxury Estate House",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#E6ECEF",
+      "#2B2D42",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 174,
+    "faces": 127,
+    "dimensions_m": [
+      10.991,
+      9.682,
+      5.85
+    ]
+  }
+}

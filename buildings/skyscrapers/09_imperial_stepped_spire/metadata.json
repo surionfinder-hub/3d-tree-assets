@@ -1,0 +1,29 @@
+{
+  "id": "09_imperial_stepped_spire",
+  "path": "buildings/skyscrapers/09_imperial_stepped_spire",
+  "name": "Imperial Stepped Spire",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#90E0EF",
+      "#8D99AE",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1748,
+    "faces": 1308,
+    "dimensions_m": [
+      16.626,
+      17.179,
+      71.543
+    ]
+  }
+}

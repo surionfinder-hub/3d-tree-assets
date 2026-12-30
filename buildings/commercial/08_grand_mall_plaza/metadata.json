@@ -1,0 +1,29 @@
+{
+  "id": "08_grand_mall_plaza",
+  "path": "buildings/commercial/08_grand_mall_plaza",
+  "name": "Grand Mall Plaza",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#FAF0CA",
+      "#D95D39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 288,
+    "faces": 216,
+    "dimensions_m": [
+      16.6,
+      13.1,
+      7.16
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "01_suburban_family_house",
+  "path": "buildings/houses/01_suburban_family_house",
+  "name": "Suburban Family House",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#F4F1EA",
+      "#B84A39",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 174,
+    "faces": 127,
+    "dimensions_m": [
+      10.932,
+      10.167,
+      5.85
+    ]
+  }
+}

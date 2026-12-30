@@ -1,0 +1,29 @@
+{
+  "id": "10_arena_floodlight_pylon",
+  "path": "buildings/towers_lights/10_arena_floodlight_pylon",
+  "name": "Arena Floodlight Pylon",
+  "group": "buildings",
+  "subgroup": "towers_lights",
+  "category": "Towers Lights",
+  "palette": {
+    "primary": [
+      "#E5E5E5",
+      "#1D3557",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 144,
+    "faces": 100,
+    "dimensions_m": [
+      8.0,
+      8.0,
+      17.9
+    ]
+  }
+}

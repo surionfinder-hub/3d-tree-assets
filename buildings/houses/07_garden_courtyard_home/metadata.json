@@ -1,0 +1,29 @@
+{
+  "id": "07_garden_courtyard_home",
+  "path": "buildings/houses/07_garden_courtyard_home",
+  "name": "Garden Courtyard Home",
+  "group": "buildings",
+  "subgroup": "houses",
+  "category": "Houses",
+  "palette": {
+    "primary": [
+      "#DCE1DE",
+      "#2D6A4F",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 174,
+    "faces": 127,
+    "dimensions_m": [
+      9.64,
+      9.019,
+      5.85
+    ]
+  }
+}

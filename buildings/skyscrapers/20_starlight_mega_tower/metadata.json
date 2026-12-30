@@ -1,0 +1,29 @@
+{
+  "id": "20_starlight_mega_tower",
+  "path": "buildings/skyscrapers/20_starlight_mega_tower",
+  "name": "Starlight Mega Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#3B4252",
+      "#1D3557",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1728,
+    "faces": 1296,
+    "dimensions_m": [
+      15.289,
+      16.184,
+      58.8
+    ]
+  }
+}

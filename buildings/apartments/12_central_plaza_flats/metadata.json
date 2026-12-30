@@ -1,0 +1,29 @@
+{
+  "id": "12_central_plaza_flats",
+  "path": "buildings/apartments/12_central_plaza_flats",
+  "name": "Central Plaza Flats",
+  "group": "buildings",
+  "subgroup": "apartments",
+  "category": "Apartments",
+  "palette": {
+    "primary": [
+      "#E8DEC8",
+      "#4E342E",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 920,
+    "faces": 682,
+    "dimensions_m": [
+      16.091,
+      12.059,
+      20.45
+    ]
+  }
+}

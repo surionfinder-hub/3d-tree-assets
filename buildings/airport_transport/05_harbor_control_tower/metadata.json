@@ -1,0 +1,29 @@
+{
+  "id": "05_harbor_control_tower",
+  "path": "buildings/airport_transport/05_harbor_control_tower",
+  "name": "Harbor Control Tower",
+  "group": "buildings",
+  "subgroup": "airport_transport",
+  "category": "Airport Transport",
+  "palette": {
+    "primary": [
+      "#E9ECEF",
+      "#343A40",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 144,
+    "faces": 86,
+    "dimensions_m": [
+      10.0,
+      10.0,
+      30.975
+    ]
+  }
+}

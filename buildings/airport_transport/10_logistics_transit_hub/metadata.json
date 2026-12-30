@@ -1,0 +1,29 @@
+{
+  "id": "10_logistics_transit_hub",
+  "path": "buildings/airport_transport/10_logistics_transit_hub",
+  "name": "Logistics Transit Hub",
+  "group": "buildings",
+  "subgroup": "airport_transport",
+  "category": "Airport Transport",
+  "palette": {
+    "primary": [
+      "#E9ECEF",
+      "#343A40",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 144,
+    "faces": 96,
+    "dimensions_m": [
+      26.0,
+      17.05,
+      8.45
+    ]
+  }
+}

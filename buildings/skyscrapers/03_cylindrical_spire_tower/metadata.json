@@ -1,0 +1,29 @@
+{
+  "id": "03_cylindrical_spire_tower",
+  "path": "buildings/skyscrapers/03_cylindrical_spire_tower",
+  "name": "Cylindrical Spire Tower",
+  "group": "buildings",
+  "subgroup": "skyscrapers",
+  "category": "Skyscrapers",
+  "palette": {
+    "primary": [
+      "#90E0EF",
+      "#3D5A80",
+      "#B8F2FF"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 1908,
+    "faces": 1388,
+    "dimensions_m": [
+      14.56,
+      16.285,
+      67.675
+    ]
+  }
+}

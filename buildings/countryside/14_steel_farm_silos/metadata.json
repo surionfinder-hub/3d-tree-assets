@@ -1,0 +1,29 @@
+{
+  "id": "14_steel_farm_silos",
+  "path": "buildings/countryside/14_steel_farm_silos",
+  "name": "Steel Farm Silos",
+  "group": "buildings",
+  "subgroup": "countryside",
+  "category": "Countryside",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 316,
+    "faces": 310,
+    "dimensions_m": [
+      10.5,
+      9.5,
+      11.52
+    ]
+  }
+}

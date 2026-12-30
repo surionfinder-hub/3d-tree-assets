@@ -1,0 +1,29 @@
+{
+  "id": "12_field_barracks_bunker",
+  "path": "buildings/military_bases/12_field_barracks_bunker",
+  "name": "Field Barracks Bunker",
+  "group": "buildings",
+  "subgroup": "military_bases",
+  "category": "Military Bases",
+  "palette": {
+    "primary": [
+      "#6B705C",
+      "#3B4036",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 48,
+    "faces": 36,
+    "dimensions_m": [
+      13.0,
+      9.5,
+      5.0
+    ]
+  }
+}

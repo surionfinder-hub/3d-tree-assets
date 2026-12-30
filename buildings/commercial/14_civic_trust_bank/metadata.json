@@ -1,0 +1,29 @@
+{
+  "id": "14_civic_trust_bank",
+  "path": "buildings/commercial/14_civic_trust_bank",
+  "name": "Civic Trust Bank",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 280,
+    "faces": 194,
+    "dimensions_m": [
+      14.5,
+      12.2,
+      7.95
+    ]
+  }
+}

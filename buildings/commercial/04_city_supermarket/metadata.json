@@ -1,0 +1,29 @@
+{
+  "id": "04_city_supermarket",
+  "path": "buildings/commercial/04_city_supermarket",
+  "name": "City Supermarket",
+  "group": "buildings",
+  "subgroup": "commercial",
+  "category": "Commercial",
+  "palette": {
+    "primary": [
+      "#FFE5D9",
+      "#9D4EDD",
+      "#FFE599"
+    ]
+  },
+  "files": {
+    "glb": "asset.glb",
+    "obj": "asset.obj",
+    "mtl": "asset.mtl"
+  },
+  "stats": {
+    "vertices": 288,
+    "faces": 216,
+    "dimensions_m": [
+      16.6,
+      13.1,
+      7.16
+    ]
+  }
+}
